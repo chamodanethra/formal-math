@@ -1,0 +1,1113 @@
+{
+  "status": "ALL_PASSED",
+  "total_elapsed_sec": 64.505,
+  "modules": {
+    "mldsa_core_self_test": {
+      "ntt_exact": true,
+      "rounding_identities_exact": true,
+      "exact_unwrapped_identity_coords_checked": 71040,
+      "exact_unwrapped_identity_mismatches": 0,
+      "avg_sign_attempts": {
+        "ML-DSA-44": 3.73,
+        "ML-DSA-65": 4.27,
+        "ML-DSA-87": 4.8,
+        "ML-DSA-TOY-32": 3.2
+      },
+      "elapsed_sec": 2.421
+    },
+    "script_01_lattice_security_estimator": {
+      "schemes": {
+        "ML-DSA-44": {
+          "nist_category": 2,
+          "target_bits": 128,
+          "dims": {
+            "k": 4,
+            "l": 4,
+            "n": 256,
+            "q": 8380417,
+            "eta": 2
+          },
+          "mlwe_primal_full_t": {
+            "beta": 424,
+            "m": 984,
+            "dim": 2009,
+            "sigma_s": 1.4142,
+            "sigma_e": 1.4142,
+            "costs": {
+              "c_core_svp_bdgl16": 124.01,
+              "c_gates_agps20": 140.41,
+              "c_gates_dim": 137.98,
+              "q_core_svp_laarhoven16": 112.49,
+              "q_core_svp_cl21": 108.67,
+              "q_gates_maxdepth40": 125.07,
+              "q_gates_maxdepth64": 125.07,
+              "q_gates_maxdepth96": 125.07
+            }
+          },
+          "mlwe_primal_t1_only": {
+            "beta": 911,
+            "m": 920,
+            "dim": 1945,
+            "sigma_s": 1.4142,
+            "sigma_e": 2364.8271,
+            "costs": {
+              "c_core_svp_bdgl16": 266.45,
+              "c_gates_agps20": 282.85,
+              "c_gates_dim": 280.37,
+              "q_core_svp_laarhoven16": 241.69,
+              "q_core_svp_cl21": 233.49,
+              "q_gates_maxdepth40": 258.85,
+              "q_gates_maxdepth64": 249.89,
+              "q_gates_maxdepth96": 249.89
+            }
+          },
+          "hybrid_primal_mitm": {
+            "per_guess_kannan_usvp": {
+              "k_guess": 0,
+              "beta": 424,
+              "c_gates": 140.41
+            },
+            "single_bkz_gvw17_babai_mitm": {
+              "k_guess": 112,
+              "beta": 485,
+              "m": 1024,
+              "dim": 1936,
+              "c_bkz_gates": 158.25,
+              "mitm_gates": 155.87,
+              "c_hybrid_gates": 158.51
+            }
+          },
+          "dual_and_matzov": {
+            "albrecht_dual": {
+              "beta": 426,
+              "m": 1024,
+              "dim": 2048,
+              "c_core_svp": 124.6,
+              "q_core_svp": 113.02
+            },
+            "matzov_optimistic_c_gates": 133.91,
+            "ducas_pulles_corrected_c_gates": 143.21,
+            "dp_clawback_bits": 9.3
+          },
+          "msis_forgery": {
+            "l2_box_lower_bound_euf": {
+              "beta": 387,
+              "m_sub": 1969,
+              "costs": {
+                "c_core_svp_bdgl16": 113.19,
+                "c_gates_agps20": 129.59,
+                "c_gates_dim": 127.13,
+                "q_core_svp_laarhoven16": 102.67,
+                "q_core_svp_cl21": 99.19,
+                "q_gates_maxdepth40": 115.59,
+                "q_gates_maxdepth64": 115.59,
+                "q_gates_maxdepth96": 115.59
+              }
+            },
+            "linf_spec_calibrated_euf": {
+              "beta": 427,
+              "m_sub": 2033,
+              "costs": {
+                "c_core_svp_bdgl16": 124.89,
+                "c_gates_agps20": 141.29,
+                "c_gates_dim": 138.88,
+                "q_core_svp_laarhoven16": 113.28,
+                "q_core_svp_cl21": 109.44,
+                "q_gates_maxdepth40": 125.84,
+                "q_gates_maxdepth64": 125.84,
+                "q_gates_maxdepth96": 125.84
+              }
+            },
+            "linf_spec_suf_cma_bound": {
+              "beta": 377,
+              "m_sub": 1985,
+              "costs": {
+                "c_core_svp_bdgl16": 110.26,
+                "c_gates_agps20": 126.66,
+                "c_gates_dim": 124.22,
+                "q_core_svp_laarhoven16": 100.02,
+                "q_core_svp_cl21": 96.63,
+                "q_gates_maxdepth40": 113.03,
+                "q_gates_maxdepth64": 113.03,
+                "q_gates_maxdepth96": 113.03
+              }
+            },
+            "qrom_tightness_gap_note": "ML-DSA EUF-CMA/SUF-CMA reduces tightly to SelfTargetMSIS in ROM (and via Measure-Rewind in QROM with sqrt(Q_H) / Q_H loss to plain MSIS); SelfTargetMSIS remains an interactive hardness assumption."
+          },
+          "paper1_plus_t0_synergy": {
+            "t1_only_baseline": {
+              "regime": "Without t0 (t1-only)",
+              "omega": 1672.19,
+              "sigma_eff": 2364.83,
+              "list_decoding_rank_k_star": 45,
+              "exponent_pairs_k_choose_2": 990,
+              "paper1_baseline_log2_steps": 184627455210.0,
+              "our_tightened_log2_steps": 27820782.0,
+              "practically_relevant": false
+            },
+            "post_blackbox_t0_recovery": {
+              "regime": "After Black-Box t0 Recovery",
+              "omega": 1.0,
+              "sigma_eff": 1.41,
+              "list_decoding_rank_k_star": 9,
+              "exponent_pairs_k_choose_2": 36,
+              "paper1_baseline_log2_steps": 6713725644.0,
+              "our_tightened_log2_steps": 1011664.8,
+              "practically_relevant": false
+            },
+            "cm_reduction_factor": 6636.32,
+            "cq_tight": 167.0
+          },
+          "bottleneck_c_core_svp": 124.01,
+          "bottleneck_q_core_svp": 112.49,
+          "t0_hardness_gap_bits": 142.44
+        },
+        "ML-DSA-65": {
+          "nist_category": 3,
+          "target_bits": 192,
+          "dims": {
+            "k": 6,
+            "l": 5,
+            "n": 256,
+            "q": 8380417,
+            "eta": 4
+          },
+          "mlwe_primal_full_t": {
+            "beta": 624,
+            "m": 1320,
+            "dim": 2601,
+            "sigma_s": 2.582,
+            "sigma_e": 2.582,
+            "costs": {
+              "c_core_svp_bdgl16": 182.51,
+              "c_gates_agps20": 198.91,
+              "c_gates_dim": 196.85,
+              "q_core_svp_laarhoven16": 165.55,
+              "q_core_svp_cl21": 159.93,
+              "q_gates_maxdepth40": 176.33,
+              "q_gates_maxdepth64": 176.33,
+              "q_gates_maxdepth96": 176.33
+            }
+          },
+          "mlwe_primal_t1_only": {
+            "beta": 1271,
+            "m": 1288,
+            "dim": 2569,
+            "sigma_s": 2.582,
+            "sigma_e": 2364.8281,
+            "costs": {
+              "c_core_svp_bdgl16": 371.74,
+              "c_gates_agps20": 388.14,
+              "c_gates_dim": 386.07,
+              "q_core_svp_laarhoven16": 337.2,
+              "q_core_svp_cl21": 325.76,
+              "q_gates_maxdepth40": 364.14,
+              "q_gates_maxdepth64": 342.16,
+              "q_gates_maxdepth96": 342.16
+            }
+          },
+          "hybrid_primal_mitm": {
+            "per_guess_kannan_usvp": {
+              "k_guess": 0,
+              "beta": 624,
+              "c_gates": 198.91
+            },
+            "single_bkz_gvw17_babai_mitm": {
+              "k_guess": 128,
+              "beta": 754,
+              "m": 1536,
+              "dim": 2688,
+              "c_bkz_gates": 236.93,
+              "mitm_gates": 229.66,
+              "c_hybrid_gates": 236.94
+            }
+          },
+          "dual_and_matzov": {
+            "albrecht_dual": {
+              "beta": 649,
+              "m": 1480,
+              "dim": 2760,
+              "c_core_svp": 189.82,
+              "q_core_svp": 172.18
+            },
+            "matzov_optimistic_c_gates": 192.41,
+            "ducas_pulles_corrected_c_gates": 201.71,
+            "dp_clawback_bits": 9.3
+          },
+          "msis_forgery": {
+            "l2_box_lower_bound_euf": {
+              "beta": 576,
+              "m_sub": 2801,
+              "costs": {
+                "c_core_svp_bdgl16": 168.47,
+                "c_gates_agps20": 184.87,
+                "c_gates_dim": 182.92,
+                "q_core_svp_laarhoven16": 152.81,
+                "q_core_svp_cl21": 147.63,
+                "q_gates_maxdepth40": 164.03,
+                "q_gates_maxdepth64": 164.03,
+                "q_gates_maxdepth96": 164.03
+              }
+            },
+            "linf_spec_calibrated_euf": {
+              "beta": 631,
+              "m_sub": 2801,
+              "costs": {
+                "c_core_svp_bdgl16": 184.55,
+                "c_gates_agps20": 200.95,
+                "c_gates_dim": 199.01,
+                "q_core_svp_laarhoven16": 167.4,
+                "q_core_svp_cl21": 161.73,
+                "q_gates_maxdepth40": 178.13,
+                "q_gates_maxdepth64": 178.13,
+                "q_gates_maxdepth96": 178.13
+              }
+            },
+            "linf_spec_suf_cma_bound": {
+              "beta": 563,
+              "m_sub": 2785,
+              "costs": {
+                "c_core_svp_bdgl16": 164.67,
+                "c_gates_agps20": 181.07,
+                "c_gates_dim": 179.11,
+                "q_core_svp_laarhoven16": 149.36,
+                "q_core_svp_cl21": 144.3,
+                "q_gates_maxdepth40": 160.7,
+                "q_gates_maxdepth64": 160.7,
+                "q_gates_maxdepth96": 160.7
+              }
+            },
+            "qrom_tightness_gap_note": "ML-DSA EUF-CMA/SUF-CMA reduces tightly to SelfTargetMSIS in ROM (and via Measure-Rewind in QROM with sqrt(Q_H) / Q_H loss to plain MSIS); SelfTargetMSIS remains an interactive hardness assumption."
+          },
+          "paper1_plus_t0_synergy": {
+            "t1_only_baseline": {
+              "regime": "Without t0 (t1-only)",
+              "omega": 915.89,
+              "sigma_eff": 2364.83,
+              "list_decoding_rank_k_star": 111,
+              "exponent_pairs_k_choose_2": 6105,
+              "paper1_baseline_log2_steps": 1138535973795.0,
+              "our_tightened_log2_steps": 171561489.0,
+              "practically_relevant": false
+            },
+            "post_blackbox_t0_recovery": {
+              "regime": "After Black-Box t0 Recovery",
+              "omega": 1.0,
+              "sigma_eff": 2.58,
+              "list_decoding_rank_k_star": 12,
+              "exponent_pairs_k_choose_2": 66,
+              "paper1_baseline_log2_steps": 12308497014.0,
+              "our_tightened_log2_steps": 1854718.8,
+              "practically_relevant": false
+            },
+            "cm_reduction_factor": 6636.32,
+            "cq_tight": 167.0
+          },
+          "bottleneck_c_core_svp": 182.51,
+          "bottleneck_q_core_svp": 165.55,
+          "t0_hardness_gap_bits": 189.23
+        },
+        "ML-DSA-87": {
+          "nist_category": 5,
+          "target_bits": 256,
+          "dims": {
+            "k": 8,
+            "l": 7,
+            "n": 256,
+            "q": 8380417,
+            "eta": 2
+          },
+          "mlwe_primal_full_t": {
+            "beta": 863,
+            "m": 1712,
+            "dim": 3505,
+            "sigma_s": 1.4142,
+            "sigma_e": 1.4142,
+            "costs": {
+              "c_core_svp_bdgl16": 252.41,
+              "c_gates_agps20": 268.81,
+              "c_gates_dim": 267.19,
+              "q_core_svp_laarhoven16": 228.95,
+              "q_core_svp_cl21": 221.19,
+              "q_gates_maxdepth40": 244.81,
+              "q_gates_maxdepth64": 237.59,
+              "q_gates_maxdepth96": 237.59
+            }
+          },
+          "mlwe_primal_t1_only": {
+            "beta": 1718,
+            "m": 1536,
+            "dim": 3329,
+            "sigma_s": 1.4142,
+            "sigma_e": 2364.8271,
+            "costs": {
+              "c_core_svp_bdgl16": 502.48,
+              "c_gates_agps20": 518.88,
+              "c_gates_dim": 517.18,
+              "q_core_svp_laarhoven16": 455.79,
+              "q_core_svp_cl21": 440.32,
+              "q_gates_maxdepth40": 494.88,
+              "q_gates_maxdepth64": 470.88,
+              "q_gates_maxdepth96": 456.72
+            }
+          },
+          "hybrid_primal_mitm": {
+            "per_guess_kannan_usvp": {
+              "k_guess": 0,
+              "beta": 863,
+              "c_gates": 268.81
+            },
+            "single_bkz_gvw17_babai_mitm": {
+              "k_guess": 136,
+              "beta": 1093,
+              "m": 1968,
+              "dim": 3624,
+              "c_bkz_gates": 336.08,
+              "mitm_gates": 185.6,
+              "c_hybrid_gates": 336.08
+            }
+          },
+          "dual_and_matzov": {
+            "albrecht_dual": {
+              "beta": 919,
+              "m": 1856,
+              "dim": 3648,
+              "c_core_svp": 268.79,
+              "q_core_svp": 243.81
+            },
+            "matzov_optimistic_c_gates": 262.31,
+            "ducas_pulles_corrected_c_gates": 271.61,
+            "dp_clawback_bits": 9.3
+          },
+          "msis_forgery": {
+            "l2_box_lower_bound_euf": {
+              "beta": 828,
+              "m_sub": 3705,
+              "costs": {
+                "c_core_svp_bdgl16": 242.17,
+                "c_gates_agps20": 258.57,
+                "c_gates_dim": 257.03,
+                "q_core_svp_laarhoven16": 219.67,
+                "q_core_svp_cl21": 212.22,
+                "q_gates_maxdepth40": 234.57,
+                "q_gates_maxdepth64": 228.62,
+                "q_gates_maxdepth96": 228.62
+              }
+            },
+            "linf_spec_calibrated_euf": {
+              "beta": 900,
+              "m_sub": 3833,
+              "costs": {
+                "c_core_svp_bdgl16": 263.23,
+                "c_gates_agps20": 279.63,
+                "c_gates_dim": 278.14,
+                "q_core_svp_laarhoven16": 238.77,
+                "q_core_svp_cl21": 230.67,
+                "q_gates_maxdepth40": 255.63,
+                "q_gates_maxdepth64": 247.07,
+                "q_gates_maxdepth96": 247.07
+              }
+            },
+            "linf_spec_suf_cma_bound": {
+              "beta": 810,
+              "m_sub": 3705,
+              "costs": {
+                "c_core_svp_bdgl16": 236.91,
+                "c_gates_agps20": 253.31,
+                "c_gates_dim": 251.76,
+                "q_core_svp_laarhoven16": 214.89,
+                "q_core_svp_cl21": 207.6,
+                "q_gates_maxdepth40": 229.31,
+                "q_gates_maxdepth64": 224.0,
+                "q_gates_maxdepth96": 224.0
+              }
+            },
+            "qrom_tightness_gap_note": "ML-DSA EUF-CMA/SUF-CMA reduces tightly to SelfTargetMSIS in ROM (and via Measure-Rewind in QROM with sqrt(Q_H) / Q_H loss to plain MSIS); SelfTargetMSIS remains an interactive hardness assumption."
+          },
+          "paper1_plus_t0_synergy": {
+            "t1_only_baseline": {
+              "regime": "Without t0 (t1-only)",
+              "omega": 1672.19,
+              "sigma_eff": 2364.83,
+              "list_decoding_rank_k_star": 77,
+              "exponent_pairs_k_choose_2": 2926,
+              "paper1_baseline_log2_steps": 545676700954.0,
+              "our_tightened_log2_steps": 82225866.8,
+              "practically_relevant": false
+            },
+            "post_blackbox_t0_recovery": {
+              "regime": "After Black-Box t0 Recovery",
+              "omega": 1.0,
+              "sigma_eff": 1.41,
+              "list_decoding_rank_k_star": 16,
+              "exponent_pairs_k_choose_2": 120,
+              "paper1_baseline_log2_steps": 22379085480.0,
+              "our_tightened_log2_steps": 3372216.0,
+              "practically_relevant": false
+            },
+            "cm_reduction_factor": 6636.32,
+            "cq_tight": 167.0
+          },
+          "bottleneck_c_core_svp": 252.41,
+          "bottleneck_q_core_svp": 228.95,
+          "t0_hardness_gap_bits": 250.07
+        }
+      },
+      "elapsed_sec": 2.229
+    },
+    "script_02_honest_signature_t0_and_bias_audit": {
+      "elapsed_sec": 37.853,
+      "toy_exact_t0_recovery": {
+        "params": "ML-DSA-TOY-32",
+        "coords_verified_exact": 204800,
+        "mismatches": 0,
+        "checkpoints": [
+          {
+            "N": 200,
+            "theoretical_ols_se": 13.6899,
+            "ols": {
+              "rmse": 13.915,
+              "exact_match_count": 3,
+              "total_coeffs": 64,
+              "exact_match_pct": 4.69,
+              "pearson_r": 0.93262
+            },
+            "polytope_mle": {
+              "rmse": 3.3623,
+              "exact_match_count": 6,
+              "total_coeffs": 64,
+              "exact_match_pct": 9.38,
+              "pearson_r": 0.99614
+            }
+          },
+          {
+            "N": 500,
+            "theoretical_ols_se": 8.6583,
+            "ols": {
+              "rmse": 8.7534,
+              "exact_match_count": 4,
+              "total_coeffs": 64,
+              "exact_match_pct": 6.25,
+              "pearson_r": 0.97256
+            },
+            "polytope_mle": {
+              "rmse": 1.5073,
+              "exact_match_count": 20,
+              "total_coeffs": 64,
+              "exact_match_pct": 31.25,
+              "pearson_r": 0.99919
+            }
+          },
+          {
+            "N": 1000,
+            "theoretical_ols_se": 6.1223,
+            "ols": {
+              "rmse": 6.1102,
+              "exact_match_count": 4,
+              "total_coeffs": 64,
+              "exact_match_pct": 6.25,
+              "pearson_r": 0.987
+            },
+            "polytope_mle": {
+              "rmse": 0.6604,
+              "exact_match_count": 37,
+              "total_coeffs": 64,
+              "exact_match_pct": 57.81,
+              "pearson_r": 0.99985
+            }
+          },
+          {
+            "N": 2000,
+            "theoretical_ols_se": 4.3291,
+            "ols": {
+              "rmse": 4.3737,
+              "exact_match_count": 5,
+              "total_coeffs": 64,
+              "exact_match_pct": 7.81,
+              "pearson_r": 0.99343
+            },
+            "polytope_mle": {
+              "rmse": 0.1861,
+              "exact_match_count": 64,
+              "total_coeffs": 64,
+              "exact_match_pct": 100.0,
+              "pearson_r": 0.99999
+            }
+          },
+          {
+            "N": 3200,
+            "theoretical_ols_se": 3.4225,
+            "ols": {
+              "rmse": 3.9596,
+              "exact_match_count": 8,
+              "total_coeffs": 64,
+              "exact_match_pct": 12.5,
+              "pearson_r": 0.99481
+            },
+            "polytope_mle": {
+              "rmse": 0.0272,
+              "exact_match_count": 64,
+              "total_coeffs": 64,
+              "exact_match_pct": 100.0,
+              "pearson_r": 1.0
+            }
+          }
+        ],
+        "final_N": 3200,
+        "final_ols": {
+          "rmse": 3.9596,
+          "exact_match_count": 8,
+          "total_coeffs": 64,
+          "exact_match_pct": 12.5,
+          "pearson_r": 0.99481
+        },
+        "final_polytope_mle": {
+          "rmse": 0.0272,
+          "exact_match_count": 64,
+          "total_coeffs": 64,
+          "exact_match_pct": 100.0,
+          "pearson_r": 1.0
+        }
+      },
+      "mldsa44_live_t0_and_bias_audit": {
+        "params": "ML-DSA-44",
+        "N_sigs": 600,
+        "coords_verified_exact": 614400,
+        "mismatches": 0,
+        "empirical_rmse": 339.46,
+        "theoretical_ols_se": 359.1356,
+        "rmse_ratio_emp_over_theo": 0.9452,
+        "pearson_r_t0_vs_est": 0.99003,
+        "effective_bits_recovered_per_coeff": 2.8,
+        "theoretical_bits_recovered": 2.719,
+        "rejection_stats_summary": {
+          "attempts": 2635,
+          "rej_z": 1200,
+          "rej_r0": 826,
+          "rej_ct0": 0,
+          "rej_wt": 9
+        },
+        "bias_audit": {
+          "z_vs_cs1_sample_size": 76800,
+          "corr_z_cs1": 0.00416,
+          "corr_wt_h_vs_ct0_l1_single_key": 0.212,
+          "coord_sample_size": 51200,
+          "corr_h_bit_vs_abs_ct0_coord": 0.1966,
+          "corr_h_bit_vs_abs_cs1_coord": 0.0098,
+          "corr_h_bit_vs_abs_cs2_coord": 0.0005,
+          "decompose_q_minus_1_corner_prob": 1.1932580443192743e-07,
+          "decompose_q_minus_1_asymmetry_bits": 23.0,
+          "statistical_distinguish_sigs_needed_approx": 70231389093889
+        },
+        "full_t0_recovery_scaling": {
+          "ML-DSA-44": {
+            "gamma2_minus_beta": 95154,
+            "tau": 39,
+            "se_at_100k_sigs": 27.82,
+            "bits_recovered_at_100k_sigs": 6.41,
+            "sigs_for_10bit_t0_ols": 14510070,
+            "sigs_for_full_13bit_exact_ols": 1238192645,
+            "log2_sigs_full_13bit_ols": 30.21
+          },
+          "ML-DSA-65": {
+            "gamma2_minus_beta": 261692,
+            "tau": 49,
+            "se_at_100k_sigs": 68.25,
+            "bits_recovered_at_100k_sigs": 5.11,
+            "sigs_for_10bit_t0_ols": 87350386,
+            "sigs_for_full_13bit_exact_ols": 7453899631,
+            "log2_sigs_full_13bit_ols": 32.8
+          },
+          "ML-DSA-87": {
+            "gamma2_minus_beta": 261768,
+            "tau": 60,
+            "se_at_100k_sigs": 61.7,
+            "bits_recovered_at_100k_sigs": 5.26,
+            "sigs_for_10bit_t0_ols": 71377589,
+            "sigs_for_full_13bit_exact_ols": 6090887629,
+            "log2_sigs_full_13bit_ols": 32.5
+          }
+        }
+      }
+    },
+    "script_03_algebraic_and_subfield_attacks": {
+      "elapsed_sec": 2.453,
+      "subfield_descent": {
+        "eta_2": {
+          "empirical_r2_mean_l2": 516.9,
+          "empirical_r2_mean_linf": 122.8,
+          "empirical_r4_mean_l2": 257608.7,
+          "empirical_r4_mean_linf": 82765.1,
+          "empirical_r8_mean_l2": 47719686602.7,
+          "empirical_r8_mean_linf": 16851387122.8,
+          "empirical_r8_exceeds_q": true,
+          "theory_ladder": {
+            "index_r2": {
+              "sub_dim": 128,
+              "predicted_spectral_norm_approx": 512.0,
+              "log2_norm": 9.0,
+              "exceeds_q": false,
+              "norm_over_q": 0.0
+            },
+            "index_r4": {
+              "sub_dim": 64,
+              "predicted_spectral_norm_approx": 262144.0,
+              "log2_norm": 18.0,
+              "exceeds_q": false,
+              "norm_over_q": 0.03
+            },
+            "index_r8": {
+              "sub_dim": 32,
+              "predicted_spectral_norm_approx": 68719476736.0,
+              "log2_norm": 36.0,
+              "exceeds_q": true,
+              "norm_over_q": 8200.01
+            },
+            "index_r16": {
+              "sub_dim": 16,
+              "predicted_spectral_norm_approx": 4.72236648286965e+21,
+              "log2_norm": 72.0,
+              "exceeds_q": true,
+              "norm_over_q": 563500179390792.9
+            }
+          },
+          "norm_and_trace_descent_blocker": "1) MLWE t = A*s1 + s2 is a multi-term inner product, so relative norm is non-linear and does not yield a subfield LWE sample at r=2,4; 2) at r >= 8 even a single polynomial norm overflows q = 8,380,417 by >1000x; 3) linear trace descent preserves linearity only modulo uniform cross-coset terms (std ~ q/sqrt(12))."
+        },
+        "eta_4": {
+          "empirical_r2_mean_l2": 1632.8,
+          "empirical_r2_mean_linf": 416.1,
+          "empirical_r4_mean_l2": 2757525.4,
+          "empirical_r4_mean_linf": 807525.9,
+          "empirical_r8_mean_l2": 3229871934446.3,
+          "empirical_r8_mean_linf": 1156248248162.6,
+          "empirical_r8_exceeds_q": true,
+          "theory_ladder": {
+            "index_r2": {
+              "sub_dim": 128,
+              "predicted_spectral_norm_approx": 1706.7,
+              "log2_norm": 10.74,
+              "exceeds_q": false,
+              "norm_over_q": 0.0
+            },
+            "index_r4": {
+              "sub_dim": 64,
+              "predicted_spectral_norm_approx": 2912711.1,
+              "log2_norm": 21.47,
+              "exceeds_q": false,
+              "norm_over_q": 0.35
+            },
+            "index_r8": {
+              "sub_dim": 32,
+              "predicted_spectral_norm_approx": 8483886016790.1,
+              "log2_norm": 42.95,
+              "exceeds_q": true,
+              "norm_over_q": 1012346.52
+            },
+            "index_r16": {
+              "sub_dim": 16,
+              "predicted_spectral_norm_approx": 7.197632194588696e+25,
+              "log2_norm": 85.9,
+              "exceeds_q": true,
+              "norm_over_q": 8.588632516244354e+18
+            }
+          },
+          "norm_and_trace_descent_blocker": "1) MLWE t = A*s1 + s2 is a multi-term inner product, so relative norm is non-linear and does not yield a subfield LWE sample at r=2,4; 2) at r >= 8 even a single polynomial norm overflows q = 8,380,417 by >1000x; 3) linear trace descent preserves linearity only modulo uniform cross-coset terms (std ~ q/sqrt(12))."
+        }
+      },
+      "ntt_zero_slots": {
+        "total_slots_checked": 3840000,
+        "total_zeros_observed": 1,
+        "total_expected_zeros": 0.4582,
+        "nibble_chi2_df15": 23.3,
+        "single_sig_zero_prob": 3.055e-05,
+        "secret_leakage_on_zero_slot": "ZERO: if c_hat[j] == 0 mod q, then z_hat[j] = y_hat[j] + 0*s1_hat[j] = y_hat[j], revealing only 1 coordinate of the ephemeral mask y and zero information about s1.",
+        "per_scheme": {
+          "ML-DSA-44": {
+            "challenges": 5000,
+            "ntt_slots_checked": 1280000,
+            "zero_slots_observed": 0,
+            "expected_zeros": 0.1527,
+            "single_sig_noninvertible_prob": 3.055e-05
+          },
+          "ML-DSA-65": {
+            "challenges": 5000,
+            "ntt_slots_checked": 1280000,
+            "zero_slots_observed": 0,
+            "expected_zeros": 0.1527,
+            "single_sig_noninvertible_prob": 3.055e-05
+          },
+          "ML-DSA-87": {
+            "challenges": 5000,
+            "ntt_slots_checked": 1280000,
+            "zero_slots_observed": 1,
+            "expected_zeros": 0.1527,
+            "single_sig_noninvertible_prob": 3.055e-05
+          }
+        }
+      },
+      "galois_automorphisms": {
+        "automorphisms_verified": 256,
+        "all_exact_l2_linf_isometries": true,
+        "all_exact_ring_homomorphisms": true,
+        "ideal_lattice_max_speedup_bits": 8.0,
+        "module_lattice_effective_gain_bits_upper_bound": "4.0 to 7.0 bits (sub-asymptotic; preserves 2^O(d) exponential scaling)"
+      },
+      "paper3_sivp_equivalence": {
+        "ML-DSA-44": {
+          "k_lwe": 1024,
+          "m_samples_available": 1024,
+          "sigma_s": 1.4142,
+          "alpha": 4.22999e-07,
+          "ell_alpha": 21.173,
+          "ell_q": 22.999,
+          "alpha_times_q": 3.545,
+          "theorem20_1_N_star": 2224.6,
+          "theorem20_1_vartheta": 0.004759,
+          "theorem20_1_dual_rhf_2_pow_vartheta": 1.003304,
+          "remark18_7_alpha_q_required_min_n3p5": 519300000000.0,
+          "hypotheses_met_for_concrete_mldsa": false,
+          "failure_reasons": [
+            "Module-LWE vs unstructured LWE: Paper 3 explicitly excludes Module-LWE (p. 7).",
+            "Sample deficit: ML-DSA publishes m=1024 < N_*=2225.",
+            "Modulus size (Remark 18.7): alpha*q=3.54 << ~O~(n_star^3.5)=5.19e+11.",
+            "Polynomial degree overhead: Paper 3 explicitly notes reductions give no meaningful concrete bounds (p. 5)."
+          ]
+        },
+        "ML-DSA-65": {
+          "k_lwe": 1280,
+          "m_samples_available": 1536,
+          "sigma_s": 2.582,
+          "alpha": 7.722869e-07,
+          "ell_alpha": 20.304,
+          "ell_q": 22.999,
+          "alpha_times_q": 6.472,
+          "theorem20_1_N_star": 2899.7,
+          "theorem20_1_vartheta": 0.003501,
+          "theorem20_1_dual_rhf_2_pow_vartheta": 1.00243,
+          "remark18_7_alpha_q_required_min_n3p5": 1313000000000.0,
+          "hypotheses_met_for_concrete_mldsa": false,
+          "failure_reasons": [
+            "Module-LWE vs unstructured LWE: Paper 3 explicitly excludes Module-LWE (p. 7).",
+            "Sample deficit: ML-DSA publishes m=1536 < N_*=2900.",
+            "Modulus size (Remark 18.7): alpha*q=6.47 << ~O~(n_star^3.5)=1.31e+12.",
+            "Polynomial degree overhead: Paper 3 explicitly notes reductions give no meaningful concrete bounds (p. 5)."
+          ]
+        },
+        "ML-DSA-87": {
+          "k_lwe": 1792,
+          "m_samples_available": 2048,
+          "sigma_s": 1.4142,
+          "alpha": 4.22999e-07,
+          "ell_alpha": 21.173,
+          "ell_q": 22.999,
+          "alpha_times_q": 3.545,
+          "theorem20_1_N_star": 3893.1,
+          "theorem20_1_vartheta": 0.002719,
+          "theorem20_1_dual_rhf_2_pow_vartheta": 1.001887,
+          "remark18_7_alpha_q_required_min_n3p5": 3681000000000.0,
+          "hypotheses_met_for_concrete_mldsa": false,
+          "failure_reasons": [
+            "Module-LWE vs unstructured LWE: Paper 3 explicitly excludes Module-LWE (p. 7).",
+            "Sample deficit: ML-DSA publishes m=2048 < N_*=3893.",
+            "Modulus size (Remark 18.7): alpha*q=3.54 << ~O~(n_star^3.5)=3.68e+12.",
+            "Polynomial degree overhead: Paper 3 explicitly notes reductions give no meaningful concrete bounds (p. 5)."
+          ]
+        }
+      }
+    },
+    "script_04_implementation_invariants_and_fragility": {
+      "elapsed_sec": 19.549,
+      "invariant1_nonce_freshness": {
+        "challenge_pairs_tested": 500,
+        "delta_c_invertible_count": 500,
+        "delta_c_invertible_pct": 100.0,
+        "theoretical_invertible_pct": 99.99695,
+        "hedged_unique_masks_30": 30,
+        "zero_rng_distinct_msg_unique_masks_30": 30
+      },
+      "invariant2_aabbcc_rank_collapse": {
+        "rank_collapse_by_dimension": {
+          "ML-DSA-TOY-32": {
+            "m_1": {
+              "equations": 16,
+              "unknowns_per_poly": 32,
+              "exact_fq_rank": 16
+            },
+            "m_2": {
+              "equations": 32,
+              "unknowns_per_poly": 32,
+              "exact_fq_rank": 32
+            },
+            "m_3": {
+              "equations": 48,
+              "unknowns_per_poly": 32,
+              "exact_fq_rank": 32
+            }
+          },
+          "ML-DSA-44": {
+            "m_1": {
+              "equations": 128,
+              "unknowns_per_poly": 256,
+              "exact_fq_rank": 128
+            },
+            "m_2": {
+              "equations": 256,
+              "unknowns_per_poly": 256,
+              "exact_fq_rank": 256
+            },
+            "m_3": {
+              "equations": 384,
+              "unknowns_per_poly": 256,
+              "exact_fq_rank": 256
+            }
+          }
+        },
+        "defensive_expand_mask_self_test": {
+          "compliant_tested": 50,
+          "false_positives": 0,
+          "aabbcc_buggy_tested": 50,
+          "false_negatives": 0,
+          "detection_rate_pct": 100.0
+        }
+      },
+      "invariant3_side_channel_snr": {
+        "sample_coords": 25600,
+        "signal_std_cs1": 8.77,
+        "leak_levels": {
+          "b_0_bits": {
+            "bits_leaked": 0,
+            "empirical_noise_std": 75721.84,
+            "empirical_snr": 1.3404e-08,
+            "empirical_corr_zres_cs1": -0.00118,
+            "theoretical_sigs_for_exact_s1": 2349383820
+          },
+          "b_1_bits": {
+            "bits_leaked": 1,
+            "empirical_noise_std": 37873.06,
+            "empirical_snr": 5.3582e-08,
+            "empirical_corr_zres_cs1": -0.00235,
+            "theoretical_sigs_for_exact_s1": 587345955
+          },
+          "b_2_bits": {
+            "bits_leaked": 2,
+            "empirical_noise_std": 18860.55,
+            "empirical_snr": 2.1606e-07,
+            "empirical_corr_zres_cs1": 0.00112,
+            "theoretical_sigs_for_exact_s1": 146836489
+          },
+          "b_4_bits": {
+            "bits_leaked": 4,
+            "empirical_noise_std": 4739.27,
+            "empirical_snr": 3.4218e-06,
+            "empirical_corr_zres_cs1": -0.00207,
+            "theoretical_sigs_for_exact_s1": 9177281
+          },
+          "b_8_bits": {
+            "bits_leaked": 8,
+            "empirical_noise_std": 295.16,
+            "empirical_snr": 0.00088221,
+            "empirical_corr_zres_cs1": 0.03008,
+            "theoretical_sigs_for_exact_s1": 35849
+          },
+          "b_12_bits": {
+            "bits_leaked": 12,
+            "empirical_noise_std": 20.49,
+            "empirical_snr": 0.18301,
+            "empirical_corr_zres_cs1": 0.42318,
+            "theoretical_sigs_for_exact_s1": 140
+          }
+        }
+      },
+      "invariant4_rejection_sampling": {
+        "honest_sigs": 400,
+        "total_attempts": 1738,
+        "mean_attempts_per_sig": 4.345,
+        "overall_rejection_rate_pct": 76.99,
+        "rejection_breakdown": {
+          "rej_z": 804,
+          "rej_r0": 530,
+          "rej_ct0": 0,
+          "rej_wt": 4
+        },
+        "honest_corr_z_vs_cs1": -0.00118,
+        "faulted_disable_z_reject_sigs": 450,
+        "faulted_sigs_exceeding_bound": 205,
+        "faulted_boundary_coords_count": 269,
+        "faulted_boundary_corr_z_vs_cs1": 0.08881,
+        "faulted_boundary_mean_sgn_z_times_cs1": 0.8141,
+        "hard_gamma1_violations_count": 11,
+        "hard_violation_sign_match_pct": 100.0
+      },
+      "invariant5_canonical_hints_wycheproof": {
+        "trials_per_class": 20,
+        "classes": {
+          "1_unsorted_indices": {
+            "tested": 20,
+            "strict_rejected": 20,
+            "permissive_accepted": 20
+          },
+          "2_duplicate_index": {
+            "tested": 20,
+            "strict_rejected": 20,
+            "permissive_accepted": 0
+          },
+          "3_nonzero_trailing_padding": {
+            "tested": 20,
+            "strict_rejected": 20,
+            "permissive_accepted": 20
+          },
+          "4_overflow_weight_gt_omega": {
+            "tested": 20,
+            "strict_rejected": 20,
+            "permissive_accepted": 0
+          },
+          "5_nonmonotonic_poly_counters": {
+            "tested": 20,
+            "strict_rejected": 20,
+            "permissive_accepted": 0
+          }
+        }
+      }
+    },
+    "script_05_migration_risk_and_hybrid_analysis": {
+      "scheme_comparison_matrix": {
+        "ML-DSA-44": {
+          "standard": "FIPS 204",
+          "security_category": 2,
+          "pk_bytes": 1312,
+          "sig_bytes": 2420,
+          "pk_plus_sig_bytes": 3732,
+          "classical_assumption": "None (lattice only)",
+          "pq_assumption": "MLWE + MSIS + SelfTargetMSIS over Z_q[X]/(X^256+1)",
+          "mlwe_c_core_svp_bits": 124.01,
+          "mlwe_c_agps20_gates": 140.41,
+          "mlwe_q_core_svp_bits": 112.49,
+          "mlwe_q_maxdepth64_gates": 125.07,
+          "msis_l2_lower_bound_c_svp": 113.19,
+          "msis_linf_spec_c_svp": 124.89,
+          "paper1_post_t0_log2_steps": 1011664.8,
+          "honest_t0_exact_ols_log2_sigs": 30.21,
+          "paper3_sivp_dual_rhf": 1.003304,
+          "headroom_c_gates_vs_target": 12.41,
+          "headroom_c_core_svp_vs_target": -3.99
+        },
+        "ML-DSA-65": {
+          "standard": "FIPS 204",
+          "security_category": 3,
+          "pk_bytes": 1952,
+          "sig_bytes": 3309,
+          "pk_plus_sig_bytes": 5261,
+          "classical_assumption": "None (lattice only)",
+          "pq_assumption": "MLWE + MSIS + SelfTargetMSIS over Z_q[X]/(X^256+1)",
+          "mlwe_c_core_svp_bits": 182.51,
+          "mlwe_c_agps20_gates": 198.91,
+          "mlwe_q_core_svp_bits": 165.55,
+          "mlwe_q_maxdepth64_gates": 176.33,
+          "msis_l2_lower_bound_c_svp": 168.47,
+          "msis_linf_spec_c_svp": 184.55,
+          "paper1_post_t0_log2_steps": 1854718.8,
+          "honest_t0_exact_ols_log2_sigs": 32.8,
+          "paper3_sivp_dual_rhf": 1.00243,
+          "headroom_c_gates_vs_target": 6.91,
+          "headroom_c_core_svp_vs_target": -9.49
+        },
+        "ML-DSA-87": {
+          "standard": "FIPS 204",
+          "security_category": 5,
+          "pk_bytes": 2592,
+          "sig_bytes": 4627,
+          "pk_plus_sig_bytes": 7219,
+          "classical_assumption": "None (lattice only)",
+          "pq_assumption": "MLWE + MSIS + SelfTargetMSIS over Z_q[X]/(X^256+1)",
+          "mlwe_c_core_svp_bits": 252.41,
+          "mlwe_c_agps20_gates": 268.81,
+          "mlwe_q_core_svp_bits": 228.95,
+          "mlwe_q_maxdepth64_gates": 237.59,
+          "msis_l2_lower_bound_c_svp": 242.17,
+          "msis_linf_spec_c_svp": 263.23,
+          "paper1_post_t0_log2_steps": 3372216.0,
+          "honest_t0_exact_ols_log2_sigs": 32.5,
+          "paper3_sivp_dual_rhf": 1.001887,
+          "headroom_c_gates_vs_target": 12.81,
+          "headroom_c_core_svp_vs_target": -3.59
+        },
+        "Hybrid_Ed25519_plus_ML-DSA-65": {
+          "standard": "Composite (RFC 8032 + FIPS 204)",
+          "security_category": 3,
+          "pk_bytes": 1984,
+          "sig_bytes": 3373,
+          "pk_plus_sig_bytes": 5357,
+          "classical_assumption": "Curve25519 ECDLP (~128 bits classical)",
+          "pq_assumption": "MLWE + MSIS + SelfTargetMSIS over Z_q[X]/(X^256+1)",
+          "classical_attack_requires_both": true,
+          "quantum_security_bits": 176.33,
+          "recommendation": "RECOMMENDED default for TLS, API auth, and general enterprise PQC migration."
+        },
+        "SLH-DSA-SHA2-128s": {
+          "standard": "FIPS 205 (Hash-Based)",
+          "security_category": 1,
+          "pk_bytes": 32,
+          "sig_bytes": 7856,
+          "pk_plus_sig_bytes": 7888,
+          "classical_assumption": "None",
+          "pq_assumption": "SHA-256 second-preimage / PRF security only (zero lattice structure)",
+          "classical_bits": 128,
+          "quantum_bits_grover_preimage": 64,
+          "recommendation": "RECOMMENDED offline trust anchors / Root CA certificates / firmware fallback."
+        },
+        "SLH-DSA-SHA2-192s": {
+          "standard": "FIPS 205 (Hash-Based)",
+          "security_category": 3,
+          "pk_bytes": 48,
+          "sig_bytes": 16224,
+          "pk_plus_sig_bytes": 16272,
+          "classical_assumption": "None",
+          "pq_assumption": "SHA-256 / SHA-512 hash security only",
+          "classical_bits": 192,
+          "recommendation": "RECOMMENDED high-assurance long-lived root certificates (>= 20-year lifetime)."
+        }
+      },
+      "implementation_risk_summary": {
+        "nonce_reuse_invertibility_pct": 100.0,
+        "aabbcc_full_rank_m256_sigs_needed": 3,
+        "aabbcc_full_rank_verified_m3": 256,
+        "msb_leak_4bit_exact_s1_sigs": 9177281,
+        "msb_leak_8bit_exact_s1_sigs": 35849,
+        "rejection_bypass_boundary_corr": 0.08881,
+        "wycheproof_noncanonical_hint_classes_rejected_strict": 5,
+        "wycheproof_classes_accepted_permissive": 2
+      },
+      "asset_recommendations": {
+        "tls_api_interactive_auth": {
+          "choice": "Hybrid Ed25519 + ML-DSA-65 (or ML-DSA-65 when pure PQ required)",
+          "rationale": "Avoids ML-DSA-44's thin 112.5-bit Q-SVP / 124.0-bit C-SVP margin and protects against classical regression or single-implementation nonce bugs."
+        },
+        "code_and_firmware_signing": {
+          "choice": "ML-DSA-87 (or dual ML-DSA-87 + SLH-DSA-SHA2-192s)",
+          "rationale": "Verification latency dominates; bandwidth is negligible vs binaries; ML-DSA-87 delivers 252.4-bit C-SVP / 229.0-bit Q-SVP headroom."
+        },
+        "root_ca_and_long_term_trust_anchors": {
+          "choice": "SLH-DSA-SHA2-192s or dual-signed Root (ML-DSA-87 + SLH-DSA)",
+          "rationale": "Removes all structured lattice & SelfTargetMSIS assumptions on 15-30 year root keys where signing happens rarely offline."
+        },
+        "ml_dsa_44_status": {
+          "choice": "DISCOURAGED for new long-lived infrastructure unless strictly bandwidth-constrained",
+          "rationale": "LWE C-SVP is 124.0 bits (slightly under 128 before gate factor +16.4), l2-box MSIS lower bound is 113.2 bits, Q-SVP is 112.5 bits, and t0 OLS drops fastest among the 3 sets."
+        }
+      },
+      "hardening_checklist": [
+        "1. Clarify scope: migrate BOTH confidentiality (ML-KEM / FIPS 203 for key encapsulation/encryption) AND authentication (ML-DSA / FIPS 204 for signatures).",
+        "2. Standardize on ML-DSA-65 or ML-DSA-87 (avoid solo ML-DSA-44 for 10+ year infrastructure).",
+        "3. Prefer Composite Hybrid signatures (Ed25519 + ML-DSA-65 with strict domain separation) during 2026-2030 transition.",
+        "4. Mandate FIPS 204 hedged signing (rho'' = H(K || rnd || mu)) with hardware/CSPRNG rnd, never pure unhedged RNG or bare deterministic-without-K.",
+        "5. Enforce power-on & runtime ExpandMask health checks (lag-1 pair repetition rate & variance) to prevent Bernstein-2026 'AABBCC' rank collapse.",
+        "6. Run NIST ACVP + Wycheproof-style negative HintBitUnpack conformance tests (reject unsorted indices, duplicates, non-zero trailing padding, counter non-monotonicity).",
+        "7. Implement constant-time NTT, masked arithmetic, and zero secret-dependent branching in Decompose/LowBits/rejection checks.",
+        "8. Deploy redundant fault-injection re-checks on ||z||_inf < gamma1 - beta and ||r0||_inf < gamma2 - beta before signature emission.",
+        "9. Rotate high-volume signing keys well before 2^30 signatures under a single key if stealth full-t0 statistical recovery must be bounded, while recognizing FIPS 204 already budgets public t0.",
+        "10. Maintain crypto-agility with SLH-DSA (FIPS 205) for offline root CAs and immutable boot firmware."
+      ],
+      "elapsed_sec": 0.0
+    }
+  }
+}
