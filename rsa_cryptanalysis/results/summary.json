@@ -1,0 +1,2808 @@
+{
+  "status": "ALL_PASSED",
+  "total_elapsed_sec": 20.231,
+  "modules": {
+    "rsa_core_self_test": {
+      "module": "rsa_core",
+      "status": "PASSED",
+      "seed": 42,
+      "rsa_bits": 2048,
+      "modulus_bit_length": 2048,
+      "p_bit_length": 1024,
+      "q_bit_length": 1024,
+      "e": 65537,
+      "deterministic_keygen": true,
+      "keygen_sec": 0.2607,
+      "crt_trials": 10,
+      "direct_decrypt_sec": 0.1695,
+      "garner_crt_decrypt_sec": 0.0476,
+      "garner_crt_speedup": 3.56,
+      "textbook_sign_verify_ok": true,
+      "oaep_sha256_roundtrip_ok": true,
+      "oaep_tamper_rejected": true,
+      "oaep_wrong_label_rejected": true,
+      "lll_4d_verified": true,
+      "lll_wiener_2048bit_verified": true,
+      "lll_coppersmith_max_entry_bits": 2188,
+      "lll_coppersmith_sec": 0.3151,
+      "lll_coppersmith_verified": true,
+      "lll_coppersmith_root_recovered": true,
+      "float64_overflow_guard_confirmed": true,
+      "elapsed_sec": 1.349
+    },
+    "script_01_gnfs_gpu_and_ai_limits": {
+      "module": "01_gnfs_gpu_and_ai_limits",
+      "seed": 42,
+      "elapsed_sec": 5.135,
+      "task_1_dickman_de_bruijn": {
+        "domain": [
+          0,
+          30
+        ],
+        "method": "Chebyshev-Gauss-Lobatto (N=44/interval) Volterra quadrature + scipy.integrate.quad cross-check",
+        "max_ode_relative_residual": 2.1755245712361917e-13,
+        "max_tabulated_relative_error_2_to_10": 1.068233079897085e-13,
+        "verification_rho_2_to_10": [
+          {
+            "u": 2,
+            "computed_rho": 0.3068528194400547,
+            "tabulated_rho": 0.3068528194400547,
+            "abs_error": 0.0,
+            "rel_error": 0.0,
+            "scipy_quad_crosscheck": 0.3068528194400547,
+            "quad_rel_diff": 0.0
+          },
+          {
+            "u": 3,
+            "computed_rho": 0.04860838829113148,
+            "tabulated_rho": 0.0486083882911316,
+            "abs_error": 1.1796119636642288e-16,
+            "rel_error": 2.4267662540036206e-15,
+            "scipy_quad_crosscheck": 0.04860838829113162,
+            "quad_rel_diff": 2.8550191223572077e-15
+          },
+          {
+            "u": 4,
+            "computed_rho": 0.004910925647760828,
+            "tabulated_rho": 0.0049109256477608,
+            "abs_error": 2.7755575615628914e-17,
+            "rel_error": 5.651801229832186e-15,
+            "scipy_quad_crosscheck": 0.004910925647760818,
+            "quad_rel_diff": 1.9428066727548028e-15
+          },
+          {
+            "u": 5,
+            "computed_rho": 0.0003547247004560379,
+            "tabulated_rho": 0.000354724700456,
+            "abs_error": 3.789286592836838e-17,
+            "rel_error": 1.068233079897085e-13
+          },
+          {
+            "u": 6,
+            "computed_rho": 1.964969635395516e-05,
+            "tabulated_rho": 1.96496963539554e-05,
+            "abs_error": 2.371692252312041e-19,
+            "rel_error": 1.2069867185681114e-14
+          },
+          {
+            "u": 7,
+            "computed_rho": 8.745669953293819e-07,
+            "tabulated_rho": 8.745669953294e-07,
+            "abs_error": 1.810532924756067e-20,
+            "rel_error": 2.0702049521936757e-14
+          },
+          {
+            "u": 8,
+            "computed_rho": 3.232069304226075e-08,
+            "tabulated_rho": 3.2320693042261e-08,
+            "abs_error": 2.514629062161204e-22,
+            "rel_error": 7.780244869357209e-15
+          },
+          {
+            "u": 9,
+            "computed_rho": 1.0162482827378277e-09,
+            "tabulated_rho": 1.0162482827378e-09,
+            "abs_error": 2.771055052052643e-23,
+            "rel_error": 2.7267500463443307e-14
+          },
+          {
+            "u": 10,
+            "computed_rho": 2.7701718377259094e-11,
+            "tabulated_rho": 2.770171837726e-11,
+            "abs_error": 9.04728794979874e-25,
+            "rel_error": 3.265966329809182e-14,
+            "scipy_quad_crosscheck": 2.77017183772591e-11,
+            "quad_rel_diff": 2.33283309272092e-16
+          }
+        ],
+        "selected_values": {
+          "1": 1.0,
+          "2": 0.3068528194400547,
+          "5": 0.0003547247004560379,
+          "10": 2.7701718377259094e-11,
+          "15": 7.589908004297732e-20,
+          "20": 2.4617828287647048e-29,
+          "25": 1.6658044236714017e-39,
+          "30": 3.269044325081375e-50
+        }
+      },
+      "task_2_gnfs_gpu_scaling": {
+        "gnfs_constant_c": 1.9229994270765445,
+        "calibration_records": {
+          "rsa260_862b_gpu_yr": 13.5,
+          "rsa896_896b_gpu_yr": 30.0,
+          "empirical_ratio_896_over_862": 2.2222,
+          "theoretical_L_ratio_896_over_862": 2.5919,
+          "dickman_ratio_896_over_862": 2.4033,
+          "relative_agreement_pct": 14.26
+        },
+        "assumptions": {
+          "sparse_matrix_bytes_per_row": 800,
+          "gpu_power_watts": 700,
+          "gpu_hourly_cost_usd": 2.0
+        },
+        "bit_length_table": [
+          {
+            "bits": 512,
+            "d_asymp": 5.66,
+            "d_opt": 5,
+            "log2_B_opt": 30.5,
+            "log2_matrix_dim_M": 27.1,
+            "matrix_dim_M_sci": "1.437e+8",
+            "matrix_memory_exabytes": 1.1492368683259669e-07,
+            "matrix_memory_tb": 0.11492368683259668,
+            "u_r": 3.706,
+            "u_a": 7.34,
+            "log2_W_dickman": 55.944,
+            "log2_L_N_gnfs": 63.929,
+            "proj_gpu_yr_L_calib": 0.00012004730158709882,
+            "proj_gpu_yr_dickman_calib": 0.0002044294400831823,
+            "energy_mwh_L_calib": 0.73613005333209,
+            "cost_usd_L_calib": 2.1032287238059713
+          },
+          {
+            "bits": 768,
+            "d_asymp": 6.336,
+            "d_opt": 5,
+            "log2_B_opt": 36.75,
+            "log2_matrix_dim_M": 33.08,
+            "matrix_dim_M_sci": "9.074e+9",
+            "matrix_memory_exabytes": 7.259212651871563e-06,
+            "matrix_memory_tb": 7.259212651871563,
+            "u_r": 4.4,
+            "u_a": 8.068,
+            "log2_W_dickman": 67.919,
+            "log2_L_N_gnfs": 76.512,
+            "proj_gpu_yr_L_calib": 0.7365679843758569,
+            "proj_gpu_yr_dickman_calib": 0.822957935258923,
+            "energy_mwh_L_calib": 4516.634880192754,
+            "cost_usd_L_calib": 12904.671086265012
+          },
+          {
+            "bits": 795,
+            "d_asymp": 6.398,
+            "d_opt": 5,
+            "log2_B_opt": 37.25,
+            "log2_matrix_dim_M": 33.56,
+            "matrix_dim_M_sci": "1.266e+10",
+            "matrix_memory_exabytes": 1.012827729336102e-05,
+            "matrix_memory_tb": 10.12827729336102,
+            "u_r": 4.478,
+            "u_a": 8.164,
+            "log2_W_dickman": 69.084,
+            "log2_L_N_gnfs": 77.682,
+            "proj_gpu_yr_L_calib": 1.6573641207443865,
+            "proj_gpu_yr_dickman_calib": 1.8453450413133803,
+            "energy_mwh_L_calib": 10162.95678840458,
+            "cost_usd_L_calib": 29037.019395441654
+          },
+          {
+            "bits": 829,
+            "d_asymp": 6.474,
+            "d_opt": 5,
+            "log2_B_opt": 38.0,
+            "log2_matrix_dim_M": 34.28,
+            "matrix_dim_M_sci": "2.087e+10",
+            "matrix_memory_exabytes": 1.6697473397812446e-05,
+            "matrix_memory_tb": 16.697473397812445,
+            "u_r": 4.558,
+            "u_a": 8.246,
+            "log2_W_dickman": 70.516,
+            "log2_L_N_gnfs": 79.122,
+            "proj_gpu_yr_L_calib": 4.496774676716674,
+            "proj_gpu_yr_dickman_calib": 4.979119343934163,
+            "energy_mwh_L_calib": 27574.222317626645,
+            "cost_usd_L_calib": 78783.49233607613
+          },
+          {
+            "bits": 862,
+            "d_asymp": 6.545,
+            "d_opt": 6,
+            "log2_B_opt": 38.75,
+            "log2_matrix_dim_M": 35.0,
+            "matrix_dim_M_sci": "3.442e+10",
+            "matrix_memory_exabytes": 2.7538174447099872e-05,
+            "matrix_memory_tb": 27.538174447099873,
+            "u_r": 4.098,
+            "u_a": 8.702,
+            "log2_W_dickman": 71.842,
+            "log2_L_N_gnfs": 80.486,
+            "proj_gpu_yr_L_calib": 11.57460131294205,
+            "proj_gpu_yr_dickman_calib": 12.482981020672863,
+            "energy_mwh_L_calib": 70975.45525096066,
+            "cost_usd_L_calib": 202787.0150027447
+          },
+          {
+            "bits": 896,
+            "d_asymp": 6.617,
+            "d_opt": 6,
+            "log2_B_opt": 39.5,
+            "log2_matrix_dim_M": 35.72,
+            "matrix_dim_M_sci": "5.679e+10",
+            "matrix_memory_exabytes": 4.543413401462844e-05,
+            "matrix_memory_tb": 45.43413401462844,
+            "u_r": 4.159,
+            "u_a": 8.75,
+            "log2_W_dickman": 73.107,
+            "log2_L_N_gnfs": 81.86,
+            "proj_gpu_yr_L_calib": 30.0,
+            "proj_gpu_yr_dickman_calib": 30.0,
+            "energy_mwh_L_calib": 183960.0,
+            "cost_usd_L_calib": 525600.0
+          },
+          {
+            "bits": 1024,
+            "d_asymp": 6.871,
+            "d_opt": 6,
+            "log2_B_opt": 41.75,
+            "log2_matrix_dim_M": 37.9,
+            "matrix_dim_M_sci": "2.556e+11",
+            "matrix_memory_exabytes": 0.00020447506775092143,
+            "matrix_memory_tb": 204.47506775092143,
+            "u_r": 4.429,
+            "u_a": 9.055,
+            "log2_W_dickman": 77.715,
+            "log2_L_N_gnfs": 86.766,
+            "proj_gpu_yr_L_calib": 899.4445889975323,
+            "proj_gpu_yr_dickman_calib": 731.5895185630914,
+            "energy_mwh_L_calib": 5515394.219732868,
+            "cost_usd_L_calib": 15758269.199236766
+          },
+          {
+            "bits": 1536,
+            "d_asymp": 7.71,
+            "d_opt": 7,
+            "log2_B_opt": 50.25,
+            "log2_matrix_dim_M": 46.13,
+            "matrix_dim_M_sci": "7.688e+13",
+            "matrix_memory_exabytes": 0.06150575268902929,
+            "matrix_memory_tb": 61505.75268902929,
+            "u_r": 4.75,
+            "u_a": 10.324,
+            "log2_W_dickman": 93.927,
+            "log2_L_N_gnfs": 103.371,
+            "proj_gpu_yr_L_calib": 89655614.47762026,
+            "proj_gpu_yr_dickman_calib": 55534870.62230847,
+            "energy_mwh_L_calib": 549768227976.7675,
+            "cost_usd_L_calib": 1570766365647.907
+          },
+          {
+            "bits": 2048,
+            "d_asymp": 8.372,
+            "d_opt": 7,
+            "log2_B_opt": 56.75,
+            "log2_matrix_dim_M": 52.45,
+            "matrix_dim_M_sci": "6.162e+15",
+            "matrix_memory_exabytes": 4.929250732821077,
+            "matrix_memory_tb": 4929250.732821077,
+            "u_r": 5.451,
+            "u_a": 11.089,
+            "log2_W_dickman": 107.042,
+            "log2_L_N_gnfs": 116.884,
+            "proj_gpu_yr_L_calib": 1048083352605.6095,
+            "proj_gpu_yr_dickman_calib": 492690465099.5355,
+            "energy_mwh_L_calib": 6426847118177597.0,
+            "cost_usd_L_calib": 1.836242033765028e+16
+          },
+          {
+            "bits": 3072,
+            "d_asymp": 9.411,
+            "d_opt": 8,
+            "log2_B_opt": 67.75,
+            "log2_matrix_dim_M": 63.2,
+            "matrix_dim_M_sci": "1.057e+19",
+            "matrix_memory_exabytes": 8456.047781127714,
+            "matrix_memory_tb": 8456047781.127714,
+            "u_r": 5.984,
+            "u_a": 12.604,
+            "log2_W_dickman": 128.541,
+            "log2_L_N_gnfs": 138.736,
+            "proj_gpu_yr_L_calib": 3.9673753267562327e+18,
+            "proj_gpu_yr_dickman_calib": 1.4602191320884518e+18,
+            "energy_mwh_L_calib": 2.4327945503669217e+22,
+            "cost_usd_L_calib": 6.95084157247692e+22
+          },
+          {
+            "bits": 4096,
+            "d_asymp": 10.232,
+            "d_opt": 9,
+            "log2_B_opt": 75.0,
+            "log2_matrix_dim_M": 70.3,
+            "matrix_dim_M_sci": "1.453e+21",
+            "matrix_memory_exabytes": 1162740.8565071027,
+            "matrix_memory_tb": 1162740856507.1028,
+            "u_r": 6.441,
+            "u_a": 14.276,
+            "log2_W_dickman": 146.999,
+            "log2_L_N_gnfs": 156.497,
+            "proj_gpu_yr_L_calib": 8.812457612975976e+23,
+            "proj_gpu_yr_dickman_calib": 5.258110326758051e+23,
+            "energy_mwh_L_calib": 5.403799008276869e+27,
+            "cost_usd_L_calib": 1.543942573793391e+28
+          }
+        ],
+        "rsa_1024_projection": {
+          "bits": 1024,
+          "d_opt": 6,
+          "log2_B_opt": 41.75,
+          "log2_matrix_dim_M": 37.9,
+          "matrix_dim_M_sci": "2.556e+11",
+          "matrix_memory_tb": 204.47506775092143,
+          "matrix_memory_exabytes": 0.00020447506775092143,
+          "gpu_years_L_calib_from_rsa896": 899.4445889975323,
+          "gpu_years_dickman_calib_from_rsa896": 731.5895185630914,
+          "days_on_10k_gpus_L_calib": 32.852213613134865,
+          "days_on_50k_gpus_L_calib": 6.570442722626973,
+          "energy_gwh_L_calib": 5515.394219732868,
+          "energy_joules_L_calib": 1.9855419191038324e+16,
+          "cost_usd_L_calib": 15758269.199236766
+        },
+        "rsa_2048_projection": {
+          "bits": 2048,
+          "d_opt": 7,
+          "log2_B_opt": 56.75,
+          "log2_matrix_dim_M": 52.45,
+          "matrix_dim_M_sci": "6.162e+15",
+          "matrix_memory_tb": 4929250.732821077,
+          "matrix_memory_exabytes": 4.929250732821077,
+          "gpu_years_L_calib_from_rsa896": 1048083352605.6095,
+          "gpu_years_dickman_calib_from_rsa896": 492690465099.5355,
+          "days_on_10k_gpus_L_calib": 38281244453.91988,
+          "days_on_50k_gpus_L_calib": 7656248890.783977,
+          "energy_gwh_L_calib": 6426847118177.597,
+          "energy_joules_L_calib": 2.3136649625439348e+25,
+          "cost_usd_L_calib": 1.836242033765028e+16
+        }
+      },
+      "task_3_qs_poly_and_ai_barrier": {
+        "mini_quadratic_sieve_factors": [
+          {
+            "bits": 44,
+            "N": 13506895156591,
+            "factors": [
+              3250631,
+              4155161
+            ],
+            "verified": true,
+            "fb_size": 86,
+            "relations": 106,
+            "elapsed_sec": 0.0034
+          },
+          {
+            "bits": 50,
+            "N": 918338073849167,
+            "factors": [
+              28202249,
+              32562583
+            ],
+            "verified": true,
+            "fb_size": 146,
+            "relations": 166,
+            "elapsed_sec": 0.0077
+          },
+          {
+            "bits": 56,
+            "N": 57403859420053121,
+            "factors": [
+              225288667,
+              254801363
+            ],
+            "verified": true,
+            "fb_size": 234,
+            "relations": 254,
+            "elapsed_sec": 0.0134
+          }
+        ],
+        "gnfs_poly_optimizer_2048b": {
+          "modulus_bits": 2048,
+          "degree": 6,
+          "baseline_monic_base_m": {
+            "m_bits": 342,
+            "coeff_bit_lengths": [
+              339,
+              339,
+              341,
+              337,
+              340,
+              1,
+              1
+            ],
+            "alpha": 0.5091,
+            "murphy_E": 2.0577021731138505e-18
+          },
+          "optimized_tilt": {
+            "a_d": 30,
+            "k1": -1,
+            "k0": 6,
+            "m_bits": 341,
+            "coeff_bit_lengths": [
+              344,
+              341,
+              340,
+              338,
+              338,
+              1,
+              5
+            ],
+            "alpha": -2.2331,
+            "murphy_E": 3.2930217467335992e-18,
+            "poly_eval_m_equals_N": true
+          },
+          "alpha_improvement": -2.7422,
+          "E_ratio_improvement": 1.6003393444204717
+        },
+        "ai_snfs_barrier_proof": {
+          "hadamard_sylvester_bound": "Res(f, g) = k*N implies ||f||_inf * ||g||_inf^d >= N / C_d, forcing M_f * M_g^d >= Omega(N)",
+          "gnfs_c": 1.922999,
+          "snfs_c": 1.526286,
+          "log2_ops_2048b_gnfs": 116.88,
+          "log2_ops_2048b_snfs_oracle_floor": 92.77,
+          "snfs_2048b_ops_approx": "2^92.8 (~2^93)",
+          "alpha_theoretical_floor_d6_p10k": -39.81,
+          "sparse_snfs_cunningham_log2_count": 109,
+          "sparse_snfs_cunningham_log2_density": -1938,
+          "sparse_snfs_density_below_2_minus_1900": true,
+          "general_sparse_monic_d6_log2_density": -1651.7,
+          "general_sparse_ax_minus_b_d6_log2_density": -1310.3
+        }
+      },
+      "task_4_sklearn_ml_limits": {
+        "exp_a_smoothness_prediction": {
+          "smoothness_bound_B": 700,
+          "sieve_cutoff_prime": 31,
+          "n_samples": 12000,
+          "raw_positive_count": 595,
+          "raw_roc_auc": 0.7425,
+          "post_sieve_positive_count": 170,
+          "post_sieve_conditioned_roc_auc": 0.4845,
+          "interpretation": "Conditioning out small-prime sieve divisibility eliminates all learnable signal (ROC-AUC -> ~0.50)."
+        },
+        "exp_b_middle_prime_bit_prediction": {
+          "n_samples_per_bitlength": 3000,
+          "bit_length_sweep": [
+            {
+              "N_bits": 24,
+              "p_bits": 12,
+              "middle_bit_index": 6,
+              "middle_bit_acc": 0.52,
+              "middle_bit_roc_auc": 0.5247,
+              "msb_minus_1_bit_index": 10,
+              "msb_minus_1_acc": 0.9344,
+              "msb_minus_1_roc_auc": 0.9857
+            },
+            {
+              "N_bits": 32,
+              "p_bits": 16,
+              "middle_bit_index": 8,
+              "middle_bit_acc": 0.5111,
+              "middle_bit_roc_auc": 0.5102,
+              "msb_minus_1_bit_index": 14,
+              "msb_minus_1_acc": 0.9156,
+              "msb_minus_1_roc_auc": 0.978
+            },
+            {
+              "N_bits": 40,
+              "p_bits": 20,
+              "middle_bit_index": 10,
+              "middle_bit_acc": 0.5322,
+              "middle_bit_roc_auc": 0.507,
+              "msb_minus_1_bit_index": 18,
+              "msb_minus_1_acc": 0.91,
+              "msb_minus_1_roc_auc": 0.9714
+            },
+            {
+              "N_bits": 48,
+              "p_bits": 24,
+              "middle_bit_index": 12,
+              "middle_bit_acc": 0.4667,
+              "middle_bit_roc_auc": 0.4751,
+              "msb_minus_1_bit_index": 22,
+              "msb_minus_1_acc": 0.9244,
+              "msb_minus_1_roc_auc": 0.9775
+            },
+            {
+              "N_bits": 56,
+              "p_bits": 28,
+              "middle_bit_index": 14,
+              "middle_bit_acc": 0.5044,
+              "middle_bit_roc_auc": 0.5128,
+              "msb_minus_1_bit_index": 26,
+              "msb_minus_1_acc": 0.9233,
+              "msb_minus_1_roc_auc": 0.9755
+            },
+            {
+              "N_bits": 64,
+              "p_bits": 32,
+              "middle_bit_index": 16,
+              "middle_bit_acc": 0.4989,
+              "middle_bit_roc_auc": 0.4994,
+              "msb_minus_1_bit_index": 30,
+              "msb_minus_1_acc": 0.9311,
+              "msb_minus_1_roc_auc": 0.9812
+            }
+          ],
+          "interpretation": "Carry propagation in p*q diffuses middle bits of p to ~0.50 random guessing, while magnitude ordering p<q leaves MSB-1 > 0.90."
+        }
+      }
+    },
+    "script_02_formal_math_2026_bridges": {
+      "track": "02_formal_math_2026_bridges",
+      "status": "PASSED",
+      "runtime_seconds": 0.1753,
+      "sources_verified": [
+        "/Users/chamodanethra/Learning/Mathematics/formal-math/eth/MainResults.lean",
+        "/Users/chamodanethra/Learning/Mathematics/formal-math/3sum-apsp/EndStatement.lean",
+        "/Users/chamodanethra/Learning/Mathematics/formal-math/zeta23/README.md",
+        "/Users/chamodanethra/Learning/Mathematics/formal-math/zeta23/Challenge.lean"
+      ],
+      "eth_bridge": {
+        "lean_definitions": {
+          "source": "eth/MainResults.lean",
+          "IsKCNF_k3": "All clauses len <= 3, Nodup",
+          "AllOccur": "Every variable 0..n-1 appears in >= 1 clause (implies n <= 3*m)",
+          "timeMin": "floor(2^(C * min(k*m/sqrt(log2 m), k^2*n*log2(log2 n)/sqrt(log2 n))))"
+        },
+        "tseitin_small_semiprimes": [
+          {
+            "N": 15,
+            "b": 4,
+            "wp": 2,
+            "wq": 3,
+            "n": 20,
+            "m": 62,
+            "is_kcnf_3": true,
+            "nodup_clauses": true,
+            "all_occur": true,
+            "satisfiable": true,
+            "numSat": 1,
+            "recovered_factors": [
+              [
+                3,
+                5
+              ]
+            ],
+            "dpll_time_s": 5e-05
+          },
+          {
+            "N": 77,
+            "b": 7,
+            "wp": 4,
+            "wq": 6,
+            "n": 91,
+            "m": 338,
+            "is_kcnf_3": true,
+            "nodup_clauses": true,
+            "all_occur": true,
+            "satisfiable": true,
+            "numSat": 1,
+            "recovered_factors": [
+              [
+                7,
+                11
+              ]
+            ],
+            "dpll_time_s": 0.00033
+          },
+          {
+            "N": 221,
+            "b": 8,
+            "wp": 4,
+            "wq": 7,
+            "n": 106,
+            "m": 396,
+            "is_kcnf_3": true,
+            "nodup_clauses": true,
+            "all_occur": true,
+            "satisfiable": true,
+            "numSat": 1,
+            "recovered_factors": [
+              [
+                13,
+                17
+              ]
+            ],
+            "dpll_time_s": 0.00038
+          },
+          {
+            "N": 10403,
+            "b": 14,
+            "wp": 7,
+            "wq": 13,
+            "n": 355,
+            "m": 1407,
+            "is_kcnf_3": true,
+            "nodup_clauses": true,
+            "all_occur": true,
+            "satisfiable": true,
+            "numSat": 1,
+            "recovered_factors": [
+              [
+                101,
+                103
+              ]
+            ],
+            "dpll_time_s": 0.00806
+          },
+          {
+            "N": 17,
+            "b": 5,
+            "wp": 3,
+            "wq": 4,
+            "n": 44,
+            "m": 154,
+            "is_kcnf_3": true,
+            "nodup_clauses": true,
+            "all_occur": true,
+            "satisfiable": false,
+            "numSat": 0,
+            "recovered_factors": [],
+            "dpll_time_s": 0.00017
+          },
+          {
+            "N": 105,
+            "b": 7,
+            "wp": 4,
+            "wq": 6,
+            "n": 91,
+            "m": 338,
+            "is_kcnf_3": true,
+            "nodup_clauses": true,
+            "all_occur": true,
+            "satisfiable": true,
+            "numSat": 3,
+            "recovered_factors": [
+              [
+                5,
+                21
+              ],
+              [
+                3,
+                35
+              ],
+              [
+                7,
+                15
+              ]
+            ],
+            "dpll_time_s": 0.00041
+          }
+        ],
+        "compiler_closed_form_crosschecks": [
+          {
+            "b": 16,
+            "n": 470,
+            "m": 1880,
+            "exact_match": true
+          },
+          {
+            "b": 32,
+            "n": 1966,
+            "m": 8112,
+            "exact_match": true
+          },
+          {
+            "b": 64,
+            "n": 8030,
+            "m": 33632,
+            "exact_match": true
+          },
+          {
+            "b": 128,
+            "n": 32446,
+            "m": 136896,
+            "exact_match": true
+          }
+        ],
+        "multiplier_scaling_to_2048": [
+          {
+            "b": 16,
+            "schoolbook_asym": {
+              "n": 470,
+              "m": 1880,
+              "expM": 1710.15,
+              "expN": 4472.28,
+              "timeMin_C1_log2": 1710.15
+            },
+            "schoolbook_balanced": {
+              "n": 254,
+              "m": 1001,
+              "timeMin_C1_log2": 951.19
+            },
+            "karatsuba_c16": {
+              "n": 535,
+              "m": 2149,
+              "expM": 1937.74,
+              "expN": 5086.1,
+              "timeMin_C1_log2": 1937.74
+            },
+            "optimal_b_log_b": {
+              "n": 408,
+              "m": 1376,
+              "timeMin_C1_log2": 1278.43
+            },
+            "info_floor": {
+              "n": 16,
+              "m": 6,
+              "timeMin_C1_log2": 11.2
+            },
+            "idealized_m_eq_b": {
+              "n": 16,
+              "m": 16,
+              "timeMin_C1_log2": 24.0
+            },
+            "gnfs_log2": 11.11
+          },
+          {
+            "b": 32,
+            "schoolbook_asym": {
+              "n": 1966,
+              "m": 8112,
+              "expM": 6753.27,
+              "expN": 18464.05,
+              "timeMin_C1_log2": 6753.27
+            },
+            "schoolbook_balanced": {
+              "n": 1022,
+              "m": 4185,
+              "timeMin_C1_log2": 3619.64
+            },
+            "karatsuba_c16": {
+              "n": 2103,
+              "m": 8685,
+              "expM": 7203.04,
+              "expN": 19736.25,
+              "timeMin_C1_log2": 7203.04
+            },
+            "optimal_b_log_b": {
+              "n": 1008,
+              "m": 3424,
+              "timeMin_C1_log2": 2997.74
+            },
+            "info_floor": {
+              "n": 32,
+              "m": 11,
+              "timeMin_C1_log2": 17.74
+            },
+            "idealized_m_eq_b": {
+              "n": 32,
+              "m": 32,
+              "timeMin_C1_log2": 42.93
+            },
+            "gnfs_log2": 16.57
+          },
+          {
+            "b": 64,
+            "schoolbook_asym": {
+              "n": 8030,
+              "m": 33632,
+              "expM": 26018.69,
+              "expN": 74190.05,
+              "timeMin_C1_log2": 26018.69
+            },
+            "schoolbook_balanced": {
+              "n": 4094,
+              "m": 17081,
+              "timeMin_C1_log2": 13665.96
+            },
+            "karatsuba_c16": {
+              "n": 7211,
+              "m": 30397,
+              "expM": 23630.92,
+              "expN": 66710.59,
+              "timeMin_C1_log2": 23630.92
+            },
+            "optimal_b_log_b": {
+              "n": 2400,
+              "m": 8192,
+              "timeMin_C1_log2": 6816.16
+            },
+            "info_floor": {
+              "n": 64,
+              "m": 22,
+              "timeMin_C1_log2": 31.25
+            },
+            "idealized_m_eq_b": {
+              "n": 64,
+              "m": 64,
+              "timeMin_C1_log2": 78.38
+            },
+            "gnfs_log2": 23.88
+          },
+          {
+            "b": 128,
+            "schoolbook_asym": {
+              "n": 32446,
+              "m": 136896,
+              "expM": 99423.23,
+              "expN": 294607.11,
+              "timeMin_C1_log2": 99423.23
+            },
+            "schoolbook_balanced": {
+              "n": 16382,
+              "m": 68985,
+              "timeMin_C1_log2": 51619.53
+            },
+            "karatsuba_c16": {
+              "n": 23287,
+              "m": 99189,
+              "expM": 73039.58,
+              "expN": 212326.8,
+              "timeMin_C1_log2": 73039.58
+            },
+            "optimal_b_log_b": {
+              "n": 5568,
+              "m": 19072,
+              "timeMin_C1_log2": 15173.31
+            },
+            "info_floor": {
+              "n": 128,
+              "m": 43,
+              "timeMin_C1_log2": 55.38
+            },
+            "idealized_m_eq_b": {
+              "n": 128,
+              "m": 128,
+              "timeMin_C1_log2": 145.14
+            },
+            "gnfs_log2": 33.65
+          },
+          {
+            "b": 256,
+            "schoolbook_asym": {
+              "n": 130430,
+              "m": 552320,
+              "expM": 379383.21,
+              "expN": 1163793.62,
+              "timeMin_C1_log2": 379383.21
+            },
+            "schoolbook_balanced": {
+              "n": 65534,
+              "m": 277241,
+              "timeMin_C1_log2": 195600.57
+            },
+            "karatsuba_c16": {
+              "n": 72997,
+              "m": 312859,
+              "expM": 219673.25,
+              "expN": 656084.03,
+              "timeMin_C1_log2": 219673.25
+            },
+            "optimal_b_log_b": {
+              "n": 12672,
+              "m": 43520,
+              "timeMin_C1_log2": 33259.63
+            },
+            "info_floor": {
+              "n": 256,
+              "m": 86,
+              "timeMin_C1_log2": 101.77
+            },
+            "idealized_m_eq_b": {
+              "n": 256,
+              "m": 256,
+              "timeMin_C1_log2": 271.53
+            },
+            "gnfs_log2": 46.66
+          },
+          {
+            "b": 512,
+            "schoolbook_asym": {
+              "n": 523006,
+              "m": 2218752,
+              "expM": 1449710.04,
+              "expN": 4587355.8,
+              "timeMin_C1_log2": 1449710.04
+            },
+            "schoolbook_balanced": {
+              "n": 262142,
+              "m": 1111545,
+              "timeMin_C1_log2": 744083.61
+            },
+            "karatsuba_c16": {
+              "n": 224937,
+              "m": 967715,
+              "expM": 651050.11,
+              "expN": 1993504.33,
+              "timeMin_C1_log2": 651050.11
+            },
+            "optimal_b_log_b": {
+              "n": 28416,
+              "m": 97792,
+              "timeMin_C1_log2": 72055.31
+            },
+            "info_floor": {
+              "n": 512,
+              "m": 171,
+              "timeMin_C1_log2": 188.36
+            },
+            "idealized_m_eq_b": {
+              "n": 512,
+              "m": 512,
+              "timeMin_C1_log2": 512.0
+            },
+            "gnfs_log2": 63.93
+          },
+          {
+            "b": 1024,
+            "schoolbook_asym": {
+              "n": 2094590,
+              "m": 8893952,
+              "expM": 5553372.49,
+              "expN": 18068906.16,
+              "timeMin_C1_log2": 5553372.49
+            },
+            "schoolbook_balanced": {
+              "n": 1048574,
+              "m": 4451321,
+              "timeMin_C1_log2": 2841538.73
+            },
+            "karatsuba_c16": {
+              "n": 686201,
+              "m": 2959215,
+              "expM": 1914745.41,
+              "expN": 5998946.11,
+              "timeMin_C1_log2": 1914745.41
+            },
+            "optimal_b_log_b": {
+              "n": 62976,
+              "m": 217088,
+              "timeMin_C1_log2": 154677.87
+            },
+            "info_floor": {
+              "n": 1024,
+              "m": 342,
+              "timeMin_C1_log2": 353.63
+            },
+            "idealized_m_eq_b": {
+              "n": 1024,
+              "m": 1024,
+              "timeMin_C1_log2": 971.45
+            },
+            "gnfs_log2": 86.77
+          },
+          {
+            "b": 2048,
+            "schoolbook_asym": {
+              "n": 8383486,
+              "m": 35613696,
+              "expM": 21331589.08,
+              "expN": 71168332.55,
+              "timeMin_C1_log2": 21331589.08
+            },
+            "schoolbook_balanced": {
+              "n": 4194302,
+              "m": 17815545,
+              "timeMin_C1_log2": 10890111.26
+            },
+            "karatsuba_c16": {
+              "n": 2080551,
+              "m": 8986077,
+              "expM": 5609089.33,
+              "expN": 17949221.88,
+              "timeMin_C1_log2": 5609089.33
+            },
+            "optimal_b_log_b": {
+              "n": 138240,
+              "m": 477184,
+              "timeMin_C1_log2": 329600.67
+            },
+            "info_floor": {
+              "n": 2048,
+              "m": 683,
+              "timeMin_C1_log2": 667.75
+            },
+            "idealized_m_eq_b": {
+              "n": 2048,
+              "m": 2048,
+              "timeMin_C1_log2": 1852.49
+            },
+            "gnfs_log2": 116.88
+          }
+        ],
+        "rsa2048_summary": {
+          "idealized_m2048_C1_log2": 1852.4857,
+          "info_floor_m683_C1_log2": 667.75,
+          "schoolbook_asym_C1_log2": 21331589.08,
+          "schoolbook_bal_C1_log2": 10890111.26,
+          "gnfs_2048_log2": 116.88
+        },
+        "eth_tower_constants": {
+          "recursion_rule": "K_{j+1} = 9 * K_j^16, rate contraction e(9K^16) <= 0.9 e(K) + O(1/K)",
+          "K0": 2,
+          "K1_exact": 589824,
+          "K2_digits": 94,
+          "log2_K1": 19.17,
+          "log2_K2": 309.889,
+          "log2_K3": 4961.39,
+          "n_lower_bound_in_ArithDefs": "K^17 <= n < K^(17 * C0)",
+          "tower_crossover_levels": [
+            {
+              "target_rate_shrinkage": 0.1,
+              "recursion_depth_ell": 22,
+              "log10_of_log2_K_ell": 26.57,
+              "log10_of_log2_n_crossover": 27.8
+            },
+            {
+              "target_rate_shrinkage": 0.05,
+              "recursion_depth_ell": 29,
+              "log10_of_log2_K_ell": 35.0,
+              "log10_of_log2_n_crossover": 36.23
+            },
+            {
+              "target_rate_shrinkage": 0.01,
+              "recursion_depth_ell": 44,
+              "log10_of_log2_K_ell": 53.06,
+              "log10_of_log2_n_crossover": 54.29
+            }
+          ]
+        },
+        "circuit_sat_threshold_alpha": {
+          "gnfs_b_exponent": "1/3",
+          "eth_alpha_exponent": 1.0,
+          "eth_sublinear_saving": "log2(log2 n) / sqrt(log2 n) (subpolynomial, NOT n^alpha with alpha < 1)",
+          "required_alpha_optimal_mult_gamma_1": 0.333333,
+          "required_alpha_karatsuba_gamma_log2_3": 0.21031,
+          "required_alpha_schoolbook_gamma_2": 0.166667,
+          "numerical_check_at_b2048": {
+            "2048_pow_1_3": 12.6992,
+            "ideal_m2048_eth_exponent_C1": 1852.4857,
+            "schoolbook_asym_eth_exponent_C1": 21331589.08,
+            "schoolbook_bal_eth_exponent_C1": 10890111.26,
+            "gnfs_2048_log2_ops": 116.88
+          }
+        }
+      },
+      "three_sum_apsp_bridge": {
+        "lean_exponents": {
+          "Theorem_19_ExactTriangle": 2.9983,
+          "Theorem_22_3SUM": 1.9992,
+          "Theorem_22_MinPlus": 2.99942,
+          "Theorem_22_APSP": 2.99942,
+          "eps_T": 0.0017
+        },
+        "residue_collision_3sum_factoring": {
+          "split_model": "b/2-bit factor space split into 3 lists of size M = 2^(b/6)",
+          "naive_log2_coeff": 0.333333,
+          "avw_log2_coeff": 0.3332,
+          "naive_rsa2048_log2_ops": 682.6667,
+          "avw_rsa2048_log2_ops": 682.3936,
+          "bits_saved_at_2048": 0.2731,
+          "excess_over_gnfs_log2_ops": 565.51,
+          "excess_over_pollard_rho_log2_ops": 170.3936
+        },
+        "gnfs_3lp_graph_pruning": {
+          "algorithm": "Sparse bucket degree-peeling + Union-Find / BFS cycle merge",
+          "sparse_complexity": "O(V + E) linear in relations E",
+          "typical_rsa2048_log2_E": 55.0,
+          "dense_apsp_log2_ops": 164.97,
+          "dense_exact_triangle_log2_ops": 164.91,
+          "speedup_factor_over_O_E": 1.0,
+          "verdict": "Already O(E) linear; subcubic dense matrix APSP/Triangle (M^2.99942 / M^2.9983) is strictly slower than O(E) and gives 0 speedup."
+        },
+        "corollary_39_k_clique_factoring": [
+          {
+            "k": 3,
+            "exponent": 2.9983,
+            "effective_b_coeff": 0.499717,
+            "rsa2048_log2_ops": 1023.42
+          },
+          {
+            "k": 6,
+            "exponent": 5.9966,
+            "effective_b_coeff": 0.499717,
+            "rsa2048_log2_ops": 1023.42
+          },
+          {
+            "k": 9,
+            "exponent": 8.9949,
+            "effective_b_coeff": 0.499717,
+            "rsa2048_log2_ops": 1023.42
+          },
+          {
+            "k": 12,
+            "exponent": 11.9932,
+            "effective_b_coeff": 0.499717,
+            "rsa2048_log2_ops": 1023.42
+          }
+        ]
+      },
+      "zeta23_bridge": {
+        "zeta23_verified_theorems": {
+          "Theorem_A_B_critical_line_simple": "2/3 = 0.666667",
+          "Theorem_C_distinct": "5/6 = 0.833333",
+          "cMT_Montgomery_Taylor": 0.7532961,
+          "Theorem_D_simple_on_line": 0.6725007,
+          "Theorem_D_distinct": 0.8362504
+        },
+        "gnfs_analytic_constants": {
+          "c_gnfs": 1.9229994,
+          "beta_smoothness": 0.9614997,
+          "delta_degree": 1.4422496,
+          "alpha_norm_sum": 2.7734451,
+          "dickman_integral_identity_error_at_u5": 2.079e-06
+        },
+        "hildebrand_theorem_analysis": {
+          "unconditional_1986_range": "ln(y) >= (ln ln x)^(5/3 + eps)  <=>  u <= ln(x) / (ln ln x)^(5/3 + eps)",
+          "conditional_RH_1984_range": "ln(y) >= (2 + eps) * ln ln x  <=>  u <= ln(x) / ((2 + eps) * ln ln x)",
+          "gnfs_operating_regime": "ln(B) = Theta((ln N)^(1/3) (ln ln N)^(2/3)), u = Theta((ln N / ln ln N)^(1/3))",
+          "asymptotic_separation": "ln(B) / (ln ln X)^(5/3) = Theta((ln N)^(1/3) / ln ln N) -> infinity",
+          "gnfs_constant_change_zeta23": 0.0,
+          "gnfs_constant_change_full_RH": 0.0,
+          "explanation": "Because GNFS operates at u ~ (ln N / ln ln N)^(1/3) and ln B ~ (ln N)^(1/3)(ln ln N)^(2/3), it lies strictly inside Hildebrand's (1986) UNCONDITIONAL smoothness range ln y >= (ln ln x)^(5/3+eps). Psi(X, B) = X * rho(u) * (1 + O(ln(u+1)/ln B)) already holds without any zero-free region hypothesis. Neither zeta23 (67.25% simple on-line) nor even full RH (100% on-line) alters Dickman's rho(u) or the GNFS constant (64/9)^(1/3) = 1.9229994."
+        },
+        "rsa_bit_ladder": [
+          {
+            "b": 512,
+            "ln_N": 354.891,
+            "ln_ln_N": 5.8718,
+            "gnfs_ln_B": 22.156,
+            "gnfs_ln_X": 250.808,
+            "hildebrand_uncond_min_ln_B": 17.266,
+            "hildebrand_rh_min_ln_B": 11.049,
+            "margin_ln_B_over_uncond": 1.2833,
+            "u_gnfs_scale": 3.9244,
+            "u_gnfs_combined": 11.32,
+            "u_hildebrand_uncond_max": 14.527,
+            "u_hildebrand_rh_max": 22.699,
+            "inside_unconditional_hildebrand_range": true,
+            "dickman_rho_at_u_scale": 0.00591545,
+            "gnfs_log2_ops": 63.929,
+            "delta_c_from_zeta23": 0.0,
+            "delta_c_from_full_RH": 0.0
+          },
+          {
+            "b": 768,
+            "ln_N": 532.337,
+            "ln_ln_N": 6.2773,
+            "gnfs_ln_B": 26.517,
+            "gnfs_ln_X": 336.048,
+            "hildebrand_uncond_min_ln_B": 18.816,
+            "hildebrand_rh_min_ln_B": 11.635,
+            "margin_ln_B_over_uncond": 1.4093,
+            "u_gnfs_scale": 4.3934,
+            "u_gnfs_combined": 12.6729,
+            "u_hildebrand_uncond_max": 17.86,
+            "u_hildebrand_rh_max": 28.884,
+            "inside_unconditional_hildebrand_range": true,
+            "dickman_rho_at_u_scale": 0.001809985,
+            "gnfs_log2_ops": 76.512,
+            "delta_c_from_zeta23": 0.0,
+            "delta_c_from_full_RH": 0.0
+          },
+          {
+            "b": 896,
+            "ln_N": 621.06,
+            "ln_ln_N": 6.4314,
+            "gnfs_ln_B": 28.37,
+            "gnfs_ln_X": 375.443,
+            "hildebrand_uncond_min_ln_B": 19.418,
+            "hildebrand_rh_min_ln_B": 11.856,
+            "margin_ln_B_over_uncond": 1.4611,
+            "u_gnfs_scale": 4.5878,
+            "u_gnfs_combined": 13.2336,
+            "u_hildebrand_uncond_max": 19.335,
+            "u_hildebrand_rh_max": 31.666,
+            "inside_unconditional_hildebrand_range": true,
+            "dickman_rho_at_u_scale": 0.001085453,
+            "gnfs_log2_ops": 81.86,
+            "delta_c_from_zeta23": 0.0,
+            "delta_c_from_full_RH": 0.0
+          },
+          {
+            "b": 1024,
+            "ln_N": 709.783,
+            "ln_ln_N": 6.565,
+            "gnfs_ln_B": 30.071,
+            "gnfs_ln_X": 413.219,
+            "hildebrand_uncond_min_ln_B": 19.944,
+            "hildebrand_rh_min_ln_B": 12.048,
+            "margin_ln_B_over_uncond": 1.5078,
+            "u_gnfs_scale": 4.7639,
+            "u_gnfs_combined": 13.7415,
+            "u_hildebrand_uncond_max": 20.719,
+            "u_hildebrand_rh_max": 34.298,
+            "inside_unconditional_hildebrand_range": true,
+            "dickman_rho_at_u_scale": 0.0006765326,
+            "gnfs_log2_ops": 86.766,
+            "delta_c_from_zeta23": 0.0,
+            "delta_c_from_full_RH": 0.0
+          },
+          {
+            "b": 2048,
+            "ln_N": 1419.565,
+            "ln_ln_N": 7.2581,
+            "gnfs_ln_B": 40.509,
+            "gnfs_ln_X": 678.262,
+            "hildebrand_uncond_min_ln_B": 22.752,
+            "hildebrand_rh_min_ln_B": 13.039,
+            "margin_ln_B_over_uncond": 1.7804,
+            "u_gnfs_scale": 5.8047,
+            "u_gnfs_combined": 16.7436,
+            "u_hildebrand_uncond_max": 29.811,
+            "u_hildebrand_rh_max": 52.018,
+            "inside_unconditional_hildebrand_range": true,
+            "dickman_rho_at_u_scale": 3.477432e-05,
+            "gnfs_log2_ops": 116.884,
+            "delta_c_from_zeta23": 0.0,
+            "delta_c_from_full_RH": 0.0
+          },
+          {
+            "b": 4096,
+            "ln_N": 2839.131,
+            "ln_ln_N": 7.9513,
+            "gnfs_ln_B": 54.238,
+            "gnfs_ln_X": 1109.912,
+            "hildebrand_uncond_min_ln_B": 25.689,
+            "hildebrand_rh_min_ln_B": 14.024,
+            "margin_ln_B_over_uncond": 2.1114,
+            "u_gnfs_scale": 7.0944,
+            "u_gnfs_combined": 20.4638,
+            "u_hildebrand_uncond_max": 43.206,
+            "u_hildebrand_rh_max": 79.143,
+            "inside_unconditional_hildebrand_range": true,
+            "dickman_rho_at_u_scale": 2.981263e-07,
+            "gnfs_log2_ops": 156.497,
+            "delta_c_from_zeta23": 0.0,
+            "delta_c_from_full_RH": 0.0
+          }
+        ]
+      }
+    },
+    "script_03_schnorr_lattice_and_svp": {
+      "script": "03_schnorr_lattice_and_svp.py",
+      "status": "PASSED",
+      "elapsed_seconds": 3.525,
+      "seed": 42,
+      "empirical_schnorr_lll": {
+        "lll_verified_samples": "7/7",
+        "all_lll_verified": true,
+        "semiprime_experiments": [
+          {
+            "bits": 24,
+            "factor_base_size_n": 15,
+            "p_n": 47,
+            "trials": 45,
+            "unique_candidates": 307,
+            "unique_smooth_relations": 9,
+            "smooth_yield_per_candidate": 0.029316,
+            "smooth_yield_per_trial": 0.2,
+            "best_diff_bits": 5,
+            "median_trial_best_bits": 11,
+            "empirical_dickman_u": 0.7359,
+            "dickman_rho_at_best_u": 1.0,
+            "ratio_best_diff_bits_to_N_bits": 0.2083
+          },
+          {
+            "bits": 32,
+            "factor_base_size_n": 20,
+            "p_n": 71,
+            "trials": 45,
+            "unique_candidates": 424,
+            "unique_smooth_relations": 5,
+            "smooth_yield_per_candidate": 0.011792,
+            "smooth_yield_per_trial": 0.111111,
+            "best_diff_bits": 6,
+            "median_trial_best_bits": 19,
+            "empirical_dickman_u": 0.8824,
+            "dickman_rho_at_best_u": 1.0,
+            "ratio_best_diff_bits_to_N_bits": 0.1875
+          },
+          {
+            "bits": 40,
+            "factor_base_size_n": 24,
+            "p_n": 89,
+            "trials": 40,
+            "unique_candidates": 389,
+            "unique_smooth_relations": 0,
+            "smooth_yield_per_candidate": 0.0,
+            "smooth_yield_per_trial": 0.0,
+            "best_diff_bits": 19,
+            "median_trial_best_bits": 28,
+            "empirical_dickman_u": 2.7874,
+            "dickman_rho_at_best_u": 0.075405,
+            "ratio_best_diff_bits_to_N_bits": 0.475
+          },
+          {
+            "bits": 48,
+            "factor_base_size_n": 28,
+            "p_n": 107,
+            "trials": 35,
+            "unique_candidates": 389,
+            "unique_smooth_relations": 0,
+            "smooth_yield_per_candidate": 0.0,
+            "smooth_yield_per_trial": 0.0,
+            "best_diff_bits": 21,
+            "median_trial_best_bits": 37,
+            "empirical_dickman_u": 3.0084,
+            "dickman_rho_at_best_u": 0.047865,
+            "ratio_best_diff_bits_to_N_bits": 0.4375
+          },
+          {
+            "bits": 64,
+            "factor_base_size_n": 24,
+            "p_n": 89,
+            "trials": 30,
+            "unique_candidates": 298,
+            "unique_smooth_relations": 0,
+            "smooth_yield_per_candidate": 0.0,
+            "smooth_yield_per_trial": 0.0,
+            "best_diff_bits": 37,
+            "median_trial_best_bits": 48,
+            "empirical_dickman_u": 5.6573,
+            "dickman_rho_at_best_u": 5.4615e-05,
+            "ratio_best_diff_bits_to_N_bits": 0.5781
+          },
+          {
+            "bits": 96,
+            "factor_base_size_n": 26,
+            "p_n": 101,
+            "trials": 25,
+            "unique_candidates": 152,
+            "unique_smooth_relations": 0,
+            "smooth_yield_per_candidate": 0.0,
+            "smooth_yield_per_trial": 0.0,
+            "best_diff_bits": 61,
+            "median_trial_best_bits": 76,
+            "empirical_dickman_u": 9.018,
+            "dickman_rho_at_best_u": 9.5932e-10,
+            "ratio_best_diff_bits_to_N_bits": 0.6354
+          },
+          {
+            "bits": 128,
+            "factor_base_size_n": 28,
+            "p_n": 107,
+            "trials": 20,
+            "unique_candidates": 78,
+            "unique_smooth_relations": 0,
+            "smooth_yield_per_candidate": 0.0,
+            "smooth_yield_per_trial": 0.0,
+            "best_diff_bits": 98,
+            "median_trial_best_bits": 115,
+            "empirical_dickman_u": 14.4138,
+            "dickman_rho_at_best_u": 8.7443e-19,
+            "ratio_best_diff_bits_to_N_bits": 0.7656
+          }
+        ]
+      },
+      "minkowski_volume_smoothness_barrier": {
+        "gnfs_constant_c": 1.922999,
+        "proof_steps": [
+          "1. Lattice determinant: In Schnorr's (n+1)-dimensional prime-logarithm lattice L with diagonal weights w_i and scaling K on ln(p_i), ln(N), det(L) = K * ln(N) * prod_{i=1}^n w_i.",
+          "2. Approximation error vs. denominator trade-off: Any relation u = prod_{e_i>0} p_i^{e_i}, v = prod_{e_i<0} p_i^{-e_i} satisfies |u - vN| = v*N*|exp(delta) - 1| ~ v*N*|delta|, where delta = sum_{i=1}^n e_i*ln(p_i) - ln(N). Scaling K ~ N/ln(N) sets det(L)^{1/(n+1)} ~ N^{1/(n+1)} * (prod w_i)^{1/(n+1)}, yielding N*|delta| >= N^{1/(n+1)} (or ln(N*|delta|) >= ln(N)/(n+1)).",
+          "3. Stirling bound on prod_{i=1}^n p_i: For balanced nontrivial vectors with |e_i| = O(1), ln(v) >= (1/2) * sum_{i=1}^n ln(p_i) - O(n). By p_i >= i and PNT (p_i ~ i ln i), sum_{i=1}^n ln(p_i) >= ln(n!) = n ln n - n + O(ln n), and more tightly sum_{i=1}^n ln(p_i) = n ln p_n - n + o(n).",
+          "4. Dickman parameter lower bound: Dividing ln|u - vN| >= ln(N)/(n+1) + (1/2)*sum_{i=1}^n ln(p_i) by ln(p_n) gives u(N, n) >= ln(N)/((n+1)*ln(p_n)) + n/2 - O(n / ln n).",
+          "5. Subexponential L_N[1/2] barrier: Balancing the two terms minimizes u(N, n) at n* = Theta(sqrt(ln N / ln ln N)), giving u(N, n*) = Omega(sqrt(ln N / ln ln N)). By Dickman's rho(u) = u^{-(1+o(1))u}, the relation yield 1/rho(u) = exp(Theta(sqrt(ln N * ln ln N))) = L_N[1/2], strictly slower than GNFS L_N[1/3, (64/9)^(1/3)] even with an O(1) exact SVP/CVP oracle."
+        ],
+        "barrier_evaluations_64b_to_2048b": [
+          {
+            "bits": 64,
+            "ln_N": 44.361,
+            "optimal_dim_n": 7,
+            "p_n": 17,
+            "det_term_lnN_over_np1_lnpn": 1.9572,
+            "prime_prod_term_half_theta_over_lnpn": 2.3195,
+            "u_minkowski_exact_primes": 4.2767,
+            "u_stirling_lower_bound": 3.4596,
+            "sqrt_lnN_over_lnlnN": 3.4202,
+            "ratio_u_to_sqrt_lnN_over_lnlnN": 1.2504,
+            "dickman_rho_at_u_opt": 0.0024553,
+            "log2_inv_rho_per_trial": 8.67,
+            "log2_min_svp_oracle_calls_for_n_rels": 11.48,
+            "log2_L_half_asymptotic": 18.71,
+            "log2_L_third_gnfs": 23.88,
+            "schnorr_slower_than_gnfs_bits": -5.17
+          },
+          {
+            "bits": 128,
+            "ln_N": 88.723,
+            "optimal_dim_n": 10,
+            "p_n": 29,
+            "det_term_lnN_over_np1_lnpn": 2.3953,
+            "prime_prod_term_half_theta_over_lnpn": 3.3544,
+            "u_minkowski_exact_primes": 5.7497,
+            "u_stirling_lower_bound": 4.6369,
+            "sqrt_lnN_over_lnlnN": 4.4475,
+            "ratio_u_to_sqrt_lnN_over_lnlnN": 1.2928,
+            "dickman_rho_at_u_opt": 4.162e-05,
+            "log2_inv_rho_per_trial": 14.55,
+            "log2_min_svp_oracle_calls_for_n_rels": 17.87,
+            "log2_L_half_asymptotic": 28.78,
+            "log2_L_third_gnfs": 33.65,
+            "schnorr_slower_than_gnfs_bits": -4.87
+          },
+          {
+            "bits": 256,
+            "ln_N": 177.446,
+            "optimal_dim_n": 12,
+            "p_n": 37,
+            "det_term_lnN_over_np1_lnpn": 3.7801,
+            "prime_prod_term_half_theta_over_lnpn": 4.1036,
+            "u_minkowski_exact_primes": 7.8837,
+            "u_stirling_lower_bound": 6.5468,
+            "sqrt_lnN_over_lnlnN": 5.8536,
+            "ratio_u_to_sqrt_lnN_over_lnlnN": 1.3468,
+            "dickman_rho_at_u_opt": 4.8111e-08,
+            "log2_inv_rho_per_trial": 24.31,
+            "log2_min_svp_oracle_calls_for_n_rels": 27.89,
+            "log2_L_half_asymptotic": 43.73,
+            "log2_L_third_gnfs": 46.66,
+            "schnorr_slower_than_gnfs_bits": -2.93
+          },
+          {
+            "bits": 512,
+            "ln_N": 354.891,
+            "optimal_dim_n": 17,
+            "p_n": 59,
+            "det_term_lnN_over_np1_lnpn": 4.8353,
+            "prime_prod_term_half_theta_over_lnpn": 6.0095,
+            "u_minkowski_exact_primes": 10.8448,
+            "u_stirling_lower_bound": 8.9432,
+            "sqrt_lnN_over_lnlnN": 7.7743,
+            "ratio_u_to_sqrt_lnN_over_lnlnN": 1.395,
+            "dickman_rho_at_u_opt": 1.2026e-12,
+            "log2_inv_rho_per_trial": 39.6,
+            "log2_min_svp_oracle_calls_for_n_rels": 43.68,
+            "log2_L_half_asymptotic": 65.86,
+            "log2_L_third_gnfs": 63.93,
+            "schnorr_slower_than_gnfs_bits": 1.93
+          },
+          {
+            "bits": 768,
+            "ln_N": 532.337,
+            "optimal_dim_n": 19,
+            "p_n": 67,
+            "det_term_lnN_over_np1_lnpn": 6.3303,
+            "prime_prod_term_half_theta_over_lnpn": 6.8166,
+            "u_minkowski_exact_primes": 13.1469,
+            "u_stirling_lower_bound": 11.0078,
+            "sqrt_lnN_over_lnlnN": 9.2089,
+            "ratio_u_to_sqrt_lnN_over_lnlnN": 1.4276,
+            "dickman_rho_at_u_opt": 1.5258e-16,
+            "log2_inv_rho_per_trial": 52.54,
+            "log2_min_svp_oracle_calls_for_n_rels": 56.79,
+            "log2_L_half_asymptotic": 83.4,
+            "log2_L_third_gnfs": 76.51,
+            "schnorr_slower_than_gnfs_bits": 6.89
+          },
+          {
+            "bits": 896,
+            "ln_N": 621.06,
+            "optimal_dim_n": 20,
+            "p_n": 71,
+            "det_term_lnN_over_np1_lnpn": 6.938,
+            "prime_prod_term_half_theta_over_lnpn": 7.2239,
+            "u_minkowski_exact_primes": 14.1618,
+            "u_stirling_lower_bound": 11.9033,
+            "sqrt_lnN_over_lnlnN": 9.8268,
+            "ratio_u_to_sqrt_lnN_over_lnlnN": 1.4411,
+            "dickman_rho_at_u_opt": 2.4697e-18,
+            "log2_inv_rho_per_trial": 58.49,
+            "log2_min_svp_oracle_calls_for_n_rels": 62.81,
+            "log2_L_half_asymptotic": 91.18,
+            "log2_L_third_gnfs": 81.86,
+            "schnorr_slower_than_gnfs_bits": 9.32
+          },
+          {
+            "bits": 1024,
+            "ln_N": 709.783,
+            "optimal_dim_n": 22,
+            "p_n": 79,
+            "det_term_lnN_over_np1_lnpn": 7.0627,
+            "prime_prod_term_half_theta_over_lnpn": 8.0383,
+            "u_minkowski_exact_primes": 15.101,
+            "u_stirling_lower_bound": 12.6089,
+            "sqrt_lnN_over_lnlnN": 10.3979,
+            "ratio_u_to_sqrt_lnN_over_lnlnN": 1.4523,
+            "dickman_rho_at_u_opt": 5.0115e-20,
+            "log2_inv_rho_per_trial": 64.11,
+            "log2_min_svp_oracle_calls_for_n_rels": 68.57,
+            "log2_L_half_asymptotic": 98.48,
+            "log2_L_third_gnfs": 86.77,
+            "schnorr_slower_than_gnfs_bits": 11.72
+          },
+          {
+            "bits": 1536,
+            "ln_N": 1064.674,
+            "optimal_dim_n": 25,
+            "p_n": 97,
+            "det_term_lnN_over_np1_lnpn": 8.9512,
+            "prime_prod_term_half_theta_over_lnpn": 9.1512,
+            "u_minkowski_exact_primes": 18.1024,
+            "u_stirling_lower_bound": 15.2904,
+            "sqrt_lnN_over_lnlnN": 12.3589,
+            "ratio_u_to_sqrt_lnN_over_lnlnN": 1.4647,
+            "dickman_rho_at_u_opt": 1.2206e-25,
+            "log2_inv_rho_per_trial": 82.76,
+            "log2_min_svp_oracle_calls_for_n_rels": 87.4,
+            "log2_L_half_asymptotic": 124.28,
+            "log2_L_third_gnfs": 103.37,
+            "schnorr_slower_than_gnfs_bits": 20.91
+          },
+          {
+            "bits": 2048,
+            "ln_N": 1419.565,
+            "optimal_dim_n": 31,
+            "p_n": 127,
+            "det_term_lnN_over_np1_lnpn": 9.1577,
+            "prime_prod_term_half_theta_over_lnpn": 11.5514,
+            "u_minkowski_exact_primes": 20.709,
+            "u_stirling_lower_bound": 17.2178,
+            "sqrt_lnN_over_lnlnN": 13.9851,
+            "ratio_u_to_sqrt_lnN_over_lnlnN": 1.4808,
+            "dickman_rho_at_u_opt": 9.783e-31,
+            "log2_inv_rho_per_trial": 99.69,
+            "log2_min_svp_oracle_calls_for_n_rels": 104.64,
+            "log2_L_half_asymptotic": 146.44,
+            "log2_L_third_gnfs": 116.88,
+            "schnorr_slower_than_gnfs_bits": 29.56
+          }
+        ]
+      },
+      "lattices_papers_1_to_4_audit": {
+        "rumor_origin_and_misconception": "In lattices/README.md, the authors note that the four lattice papers were discovered by an internal research Claude model and formalized in Lean 4 by AI models. Public commentary conflated 'AI discovered/formalized quasi-polynomial quantum lattice algorithms (Paper 1)' with 'AI broke RSA-2048 via Schnorr's lattice factoring'.",
+        "papers_audited": [
+          {
+            "paper": "Paper 1: Galactic quasi-polynomial quantum algorithms for integral and module lattices",
+            "lean_files": [
+              "lattices/PaperDefs/P01.lean",
+              "lattices/PaperDefs/P01/Cases.lean",
+              "lattices/PaperDefs/P01/PartOne.lean",
+              "lattices/PaperDefs/P01/PartTwo.lean",
+              "lattices/PaperDefs/P01/PartThree.lean",
+              "lattices/PaperDefs/P01/PartFour.lean",
+              "lattices/PaperDefs/P01/PartFive.lean"
+            ],
+            "formalized_theorems": {
+              "PartOne": "Theorem_1_1 (Z^m orthonormal basis), Theorem_1_4a..d & Corollary_1_5 (short dual set <= 12m, decoding <= 1/2, dual Gaussian sampler) in quantum time m^(4 log m + 4 log log 4m) * beta^C.",
+              "PartTwo": "Theorem_9_1, Theorem_C, Abstract_moduleLWE (quantum search Module-LWE in time 2^(C (k^2 log n + k^4)^2) * beta^C for bounded rank k <= log^O(1) n, large powers of two n, and all-but-2^(-n/(240*rank)) matrices A); Theorem_Da/Db/D_NTRU (Module-SIS & densest rank-1 submodule in NTRU).",
+              "Cases_lean": "MLKEMLike.KeyRecoveryInFamiliesTheorem requires n >= 2^29 (MessageRecovery requires n >= 2^30); MLDSALike.KeyRecoveryInFamiliesTheorem requires n >= 2^30 and q >= 32736*n (standard FIPS 203/204 use n = 256).",
+              "PartThree_to_Five": "Theorem_14_1, Theorem_25_1 (canonical filtrations over E_N), Theorem_26_1/26_3 (list decoding radius 1, ideal lattices Galois over totally real subfield), Theorem_31_1/31_5/31_7 (orthogonal decompositions & isometries on modules/Barnes-Wall lattices)."
+            },
+            "why_irrelevant_to_rsa2048": [
+              "Quantum word-RAM algorithms, NOT classical AI/RL basis search.",
+              "Galactic quasi-polynomial runtime (m^(4 log m + 4 log log 4m), 2^(c rank^8 log^2 n)) \u2014 lattices/README.md explicitly states 'the algorithms are not practical for the parameter sets of ML-KEM and ML-DSA' (thresholds n >= 2^29..2^30 vs standard n = 256).",
+              "Applies to integral lattices (rotations of Z^m, short dual vectors <= 12m), power-of-two cyclotomic modules, or Galois ideal lattices \u2014 NOT general worst-case SVP on Schnorr's prime-logarithm factoring lattice, and even an O(1) SVP oracle cannot bypass the L_N[1/2] Minkowski barrier."
+            ]
+          },
+          {
+            "paper": "Paper 2: Approximate search SVP reduces to SIS and SIVP and, quantumly, to LWE and GapSVP",
+            "lean_files": [
+              "lattices/PaperDefs/P02.lean"
+            ],
+            "formalized_theorems": {
+              "Theorem_A_Abstract_SIS": "Classical worst-case reduction from SVP_gamma, SIVP_gamma, SMP_gamma, SAP_gamma, CVP_gamma to SIS_(n,m,q,beta) with gamma = C * beta * sqrt(n * log(n*m/delta)).",
+              "Theorem_B_Abstract_random_lattices": "Classical reduction from SIVP (factor C*sqrt(n)*g) and SVP (factor C*n^(3/2)*sqrt(log(n/delta))*g^2) to Hermite-SVP within g on random lattices (Haar-random up to 2^(-4n) by Proposition_13_5).",
+              "Theorem_C_Abstract_LWE": "Quantum reduction from SVP within C*n*sqrt(log(n*m*ln(2/alpha)/delta))/alpha to search/decision LWE_(k,m,q,alpha) with alpha*q >= 2*sqrt(n), n <= k.",
+              "Corollary_18_2_Abstract_GapSVP": "Quantum reduction from SVP within O_c(n^(3/2)*sqrt(log n)*gamma) to GapSVP_gamma in rank m+1 = O_c(n)."
+            },
+            "why_irrelevant_to_rsa2048": [
+              "Purely worst-case-to-average-case complexity reductions between lattice problems (SVP <= SIS / LWE / GapSVP / random HSVP); gives NO algorithm to solve SVP, LWE, or integer factoring.",
+              "Approximation factors are polynomial (O~(n) to O~(n^(3/2))/alpha), whereas Schnorr factoring requires O(1)-SVP and still hits L_N[1/2]."
+            ]
+          },
+          {
+            "paper": "Paper 3: A converse of the dual attack, and a quantum equivalence of SIVP and LWE at small noise rates",
+            "lean_files": [
+              "lattices/PaperDefs/P03.lean"
+            ],
+            "formalized_theorems": {
+              "Theorem_A_Abstract_converse": "Quantum equivalence between distinguishing Gaussian noise mod L at width tau and finding short dual vectors of norm O~(sqrt(n))/tau.",
+              "Abstract_Regev": "IND-CPA security of Regev's encryption rests quantumly on search CVP within O~(n^(3/2) ln^4 n).",
+              "Theorem_B_C_20_1": "Quantum equivalence of LWE_(k,m,q,alpha) and SIVP within 2^((1+-eps)*theta*n) at small noise rates, where theta = log^2(1/alpha)/(4*k*log q).",
+              "Theorem_21_2_Corollary_21_3": "Conditional result: any linear-in-gates reduction improving the SVP/SIVP exponent (theta < 2 or theta < 1/2) implies QuasiPolynomialTime quantum algorithms for SVP/SIVP."
+            },
+            "why_irrelevant_to_rsa2048": [
+              "Structural quantum reductions and equivalences linking LWE, SIVP, SVP, and Regev PKE.",
+              "Contains zero factoring algorithms and zero classical or AI/RL lattice solvers."
+            ]
+          },
+          {
+            "paper": "Paper 4: Public-key encryption from GapSVP within O~(n), classically: an adaptive reduction to decision LWE in dimension kn with exponential modulus",
+            "lean_files": [
+              "lattices/PaperDefs/P04.lean"
+            ],
+            "formalized_theorems": {
+              "Theorem_1_2_1_3": "Classical adaptive reduction from GapSVP within O~(k*n*alpha^(-1/k)) and nd_min within O~(k*sqrt(n)*alpha^(-1/k)) to decision LWE_(kn,m,q,alpha) with q >= 2^(n/2)/alpha.",
+              "Corollary_1_4a_1_4b": "Regev's encryption in dimension kn with modulus 2^n is IND-CPA secure against classical PPT adversaries assuming GapSVP is hard within n^(1+1/k+o(1)) (fixed k) or n*(ln n)^(3/2+delta) (k = Theta(ln n / ln ln n)).",
+              "Corollary_8_3_Abstract_polynomialModuli": "Decision LWE in dimension Theta(n^2 ln n / ln ln n) with polynomial moduli is classically at least as hard as GapSVP within n*(ln n)^(3/2+delta)."
+            },
+            "why_irrelevant_to_rsa2048": [
+              "A classical security / hardness proof establishing that breaking Regev PKE or polynomial-modulus LWE is at least as hard as worst-case O~(n)-GapSVP.",
+              "Proves cryptographic hardness rather than attacking any cryptosystem; completely unrelated to integer factorization or RSA-2048."
+            ]
+          }
+        ],
+        "four_independent_barriers_against_rumor": [
+          "1. Problem mismatch: Papers 1-4 study lattice problems (Module-LWE, Module-SIS, NTRU, GapSVP, SIVP, LIP), not integer factorization.",
+          "2. Model & scale mismatch: Paper 1's algorithms are quantum (not classical AI) with galactic quasi-polynomial complexity requiring n >= 2^29..2^30 for ML-KEM/ML-DSA families.",
+          "3. Direction of reductions: Papers 2-4 are complexity reductions and classical hardness proofs (Paper 4 proves LWE/Regev IND-CPA security from GapSVP), not attacks.",
+          "4. Fundamental Schnorr barrier: Even if an O(1) exact SVP/CVP oracle existed, Minkowski's determinant bound + Stirling's bound on prod p_i force Schnorr's smooth-relation yield to L_N[1/2] (2^146.4 asymptotic / >= 2^104.5 oracle calls at RSA-2048), strictly slower than GNFS L_N[1/3]."
+        ]
+      }
+    },
+    "script_04_coppersmith_and_deployed_rsa": {
+      "module": "04_coppersmith_and_deployed_rsa",
+      "status": "PASSED",
+      "seed": 42,
+      "elapsed_sec": 10.036,
+      "prime_pool_generation_sec": 4.604,
+      "break1_coppersmith_partial_prime": {
+        "N_bit_length": 2048,
+        "N_hex_prefix": "0xef98755911ed361af20e40cc2193e3cc...",
+        "unimodular_4d_de_weger_verified": true,
+        "dimension_runs": [
+          {
+            "lattice_dim_d": 5,
+            "m": 2,
+            "t": 2,
+            "unknown_bits": 410,
+            "leaked_msb_bits": 614,
+            "leaked_pct_of_p": 59.96,
+            "howgrave_graham_beta_exact": "1/5",
+            "howgrave_graham_unknown_bits_asym": 409.6,
+            "max_lattice_entry_bits": 4096,
+            "lll_algorithm": "de_weger_integral_gs",
+            "lll_verified_exact": true,
+            "basis_row_used": 0,
+            "elapsed_sec": 0.5101,
+            "recovered_exact_pq": true,
+            "brute_force_log2_ops_without_coppersmith": 410
+          },
+          {
+            "lattice_dim_d": 7,
+            "m": 3,
+            "t": 3,
+            "unknown_bits": 440,
+            "leaked_msb_bits": 584,
+            "leaked_pct_of_p": 57.03,
+            "howgrave_graham_beta_exact": "3/14",
+            "howgrave_graham_unknown_bits_asym": 438.86,
+            "max_lattice_entry_bits": 6144,
+            "lll_algorithm": "nguyen_stehle_l2_exact_verified",
+            "lll_verified_exact": true,
+            "basis_row_used": 1,
+            "elapsed_sec": 1.4186,
+            "recovered_exact_pq": true,
+            "brute_force_log2_ops_without_coppersmith": 440
+          },
+          {
+            "lattice_dim_d": 8,
+            "m": 3,
+            "t": 4,
+            "unknown_bits": 440,
+            "leaked_msb_bits": 584,
+            "leaked_pct_of_p": 57.03,
+            "howgrave_graham_beta_exact": "3/14",
+            "howgrave_graham_unknown_bits_asym": 438.86,
+            "max_lattice_entry_bits": 6144,
+            "lll_algorithm": "nguyen_stehle_l2_exact_verified",
+            "lll_verified_exact": true,
+            "basis_row_used": 1,
+            "elapsed_sec": 1.7932,
+            "recovered_exact_pq": true,
+            "brute_force_log2_ops_without_coppersmith": 440
+          }
+        ],
+        "howgrave_graham_asymptotic_curve": [
+          {
+            "d": 3,
+            "m": 1,
+            "t": 1,
+            "beta_float": 0.166667,
+            "unknown_bits_max": 341.33,
+            "required_leaked_msbs": 682.67,
+            "required_leak_pct_of_p": 66.67,
+            "ai_side_channel_synergy": "AI leaks 66.7% MSBs -> Coppersmith collapses 2^341 brute force to poly(d)"
+          },
+          {
+            "d": 5,
+            "m": 2,
+            "t": 2,
+            "beta_float": 0.2,
+            "unknown_bits_max": 409.6,
+            "required_leaked_msbs": 614.4,
+            "required_leak_pct_of_p": 60.0,
+            "ai_side_channel_synergy": "AI leaks 60.0% MSBs -> Coppersmith collapses 2^410 brute force to poly(d)"
+          },
+          {
+            "d": 7,
+            "m": 3,
+            "t": 3,
+            "beta_float": 0.214286,
+            "unknown_bits_max": 438.86,
+            "required_leaked_msbs": 585.14,
+            "required_leak_pct_of_p": 57.14,
+            "ai_side_channel_synergy": "AI leaks 57.1% MSBs -> Coppersmith collapses 2^439 brute force to poly(d)"
+          },
+          {
+            "d": 8,
+            "m": 3,
+            "t": 4,
+            "beta_float": 0.214286,
+            "unknown_bits_max": 438.86,
+            "required_leaked_msbs": 585.14,
+            "required_leak_pct_of_p": 57.14,
+            "ai_side_channel_synergy": "AI leaks 57.1% MSBs -> Coppersmith collapses 2^439 brute force to poly(d)"
+          },
+          {
+            "d": 9,
+            "m": 4,
+            "t": 4,
+            "beta_float": 0.222222,
+            "unknown_bits_max": 455.11,
+            "required_leaked_msbs": 568.89,
+            "required_leak_pct_of_p": 55.56,
+            "ai_side_channel_synergy": "AI leaks 55.6% MSBs -> Coppersmith collapses 2^455 brute force to poly(d)"
+          },
+          {
+            "d": 11,
+            "m": 5,
+            "t": 5,
+            "beta_float": 0.227273,
+            "unknown_bits_max": 465.45,
+            "required_leaked_msbs": 558.55,
+            "required_leak_pct_of_p": 54.55,
+            "ai_side_channel_synergy": "AI leaks 54.5% MSBs -> Coppersmith collapses 2^465 brute force to poly(d)"
+          },
+          {
+            "d": 15,
+            "m": 7,
+            "t": 7,
+            "beta_float": 0.233333,
+            "unknown_bits_max": 477.87,
+            "required_leaked_msbs": 546.13,
+            "required_leak_pct_of_p": 53.33,
+            "ai_side_channel_synergy": "AI leaks 53.3% MSBs -> Coppersmith collapses 2^478 brute force to poly(d)"
+          },
+          {
+            "d": 21,
+            "m": 10,
+            "t": 10,
+            "beta_float": 0.238095,
+            "unknown_bits_max": 487.62,
+            "required_leaked_msbs": 536.38,
+            "required_leak_pct_of_p": 52.38,
+            "ai_side_channel_synergy": "AI leaks 52.4% MSBs -> Coppersmith collapses 2^488 brute force to poly(d)"
+          },
+          {
+            "d": 31,
+            "m": 15,
+            "t": 15,
+            "beta_float": 0.241935,
+            "unknown_bits_max": 495.48,
+            "required_leaked_msbs": 528.52,
+            "required_leak_pct_of_p": 51.61,
+            "ai_side_channel_synergy": "AI leaks 51.6% MSBs -> Coppersmith collapses 2^495 brute force to poly(d)"
+          },
+          {
+            "d": 51,
+            "m": 25,
+            "t": 25,
+            "beta_float": 0.245098,
+            "unknown_bits_max": 501.96,
+            "required_leaked_msbs": 522.04,
+            "required_leak_pct_of_p": 50.98,
+            "ai_side_channel_synergy": "AI leaks 51.0% MSBs -> Coppersmith collapses 2^502 brute force to poly(d)"
+          },
+          {
+            "d": 101,
+            "m": 50,
+            "t": 50,
+            "beta_float": 0.247525,
+            "unknown_bits_max": 506.93,
+            "required_leaked_msbs": 517.07,
+            "required_leak_pct_of_p": 50.5,
+            "ai_side_channel_synergy": "AI leaks 50.5% MSBs -> Coppersmith collapses 2^507 brute force to poly(d)"
+          },
+          {
+            "d": 1001,
+            "m": 500,
+            "t": 500,
+            "beta_float": 0.24975,
+            "unknown_bits_max": 511.49,
+            "required_leaked_msbs": 512.51,
+            "required_leak_pct_of_p": 50.05,
+            "ai_side_channel_synergy": "AI leaks 50.0% MSBs -> Coppersmith collapses 2^511 brute force to poly(d)"
+          },
+          {
+            "d": "infinity",
+            "m": "d/2",
+            "t": "d/2",
+            "beta_float": 0.25,
+            "unknown_bits_max": 512.0,
+            "required_leaked_msbs": 512.0,
+            "required_leak_pct_of_p": 50.0,
+            "ai_side_channel_synergy": "Asymptotic Coppersmith limit: 50.0% MSB leak breaks 2^512 remaining entropy"
+          }
+        ]
+      },
+      "break2_wiener_and_boneh_durfee": {
+        "N_bit_length": 2048,
+        "e_bit_length": 2048,
+        "d_secret_bit_length": 500,
+        "wiener_limit_bits": 510.4,
+        "convergents_checked": 294,
+        "elapsed_sec": 0.00071,
+        "recovered_d_matches": true,
+        "recovered_pq_equals_N": true,
+        "rsa_roundtrip_verified": true,
+        "boneh_durfee_sublattice_curve": [
+          {
+            "m": 2,
+            "t_opt": 0,
+            "sublattice_dim": 6,
+            "delta_bound": 0.25,
+            "max_d_bits_at_2048": 512.0
+          },
+          {
+            "m": 3,
+            "t_opt": 1,
+            "sublattice_dim": 11,
+            "delta_bound": 0.26087,
+            "max_d_bits_at_2048": 534.26
+          },
+          {
+            "m": 5,
+            "t_opt": 2,
+            "sublattice_dim": 25,
+            "delta_bound": 0.270115,
+            "max_d_bits_at_2048": 553.2
+          },
+          {
+            "m": 10,
+            "t_opt": 4,
+            "sublattice_dim": 84,
+            "delta_bound": 0.279617,
+            "max_d_bits_at_2048": 572.66
+          },
+          {
+            "m": 20,
+            "t_opt": 8,
+            "sublattice_dim": 307,
+            "delta_bound": 0.28568,
+            "max_d_bits_at_2048": 585.07
+          },
+          {
+            "m": 50,
+            "t_opt": 21,
+            "sublattice_dim": 1837,
+            "delta_bound": 0.28989,
+            "max_d_bits_at_2048": 593.69
+          },
+          {
+            "m": 100,
+            "t_opt": 42,
+            "sublattice_dim": 7223,
+            "delta_bound": 0.291365,
+            "max_d_bits_at_2048": 596.71
+          },
+          {
+            "m": "infinity",
+            "t_opt": "(sqrt(2)-1)*m",
+            "sublattice_dim": "O(m^2)",
+            "delta_bound": 0.292893,
+            "max_d_bits_at_2048": 599.85
+          }
+        ]
+      },
+      "break3_fermat_and_roca": {
+        "fermat_break": {
+          "N_bit_length": 2048,
+          "delta_abs_bit_length": 515,
+          "delta_strictly_lt_2_515": true,
+          "fermat_steps": 4,
+          "elapsed_sec": 1.9e-05,
+          "recovered_pq_equals_N": true
+        },
+        "roca_cve_2017_15361_entropy_collapse": [
+          {
+            "key_size": "RSA-512",
+            "modulus_bits": 512,
+            "primorial_n": 39,
+            "p_max": 167,
+            "M_full_bits": 219.19,
+            "ord_M_full_log2": 61.09,
+            "M_prime_primes_used": 25,
+            "M_prime_bits": 130.04,
+            "ord_M_prime": 2948400,
+            "ord_M_prime_log2": 21.49,
+            "effective_search_space_log2_with_pq_symmetry": 20.49
+          },
+          {
+            "key_size": "RSA-1024",
+            "modulus_bits": 1024,
+            "primorial_n": 71,
+            "p_max": 353,
+            "M_full_bits": 474.92,
+            "ord_M_full_log2": 133.73,
+            "M_prime_primes_used": 42,
+            "M_prime_bits": 258.8,
+            "ord_M_prime": 2270268000,
+            "ord_M_prime_log2": 31.08,
+            "effective_search_space_log2_with_pq_symmetry": 30.08
+          },
+          {
+            "key_size": "RSA-2048",
+            "modulus_bits": 2048,
+            "primorial_n": 126,
+            "p_max": 701,
+            "M_full_bits": 970.96,
+            "ord_M_full_log2": 254.78,
+            "M_prime_primes_used": 71,
+            "M_prime_bits": 513.67,
+            "ord_M_prime": 2006916912000,
+            "ord_M_prime_log2": 40.87,
+            "effective_search_space_log2_with_pq_symmetry": 39.87
+          }
+        ]
+      },
+      "break4_batch_gcd_corpus": {
+        "corpus_size": 200,
+        "all_moduli_2048bit": true,
+        "healthy_keys": 192,
+        "compromised_keys_planted": 8,
+        "compromised_indices": [
+          5,
+          11,
+          61,
+          63,
+          83,
+          84,
+          106,
+          163
+        ],
+        "factored_count": 8,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "all_recovered_pq_verified": true,
+        "batch_gcd_elapsed_sec": 0.3975,
+        "under_0_5s": true
+      },
+      "break5_hastad_and_bleichenbacher": {
+        "hastad_e3_broadcast": {
+          "moduli_count": 3,
+          "moduli_bit_lengths": [
+            2048,
+            2048,
+            2048
+          ],
+          "exponent_e": 3,
+          "plaintext_bit_length": 1901,
+          "single_modulus_wrapping_confirmed": true,
+          "elapsed_sec": 0.01465,
+          "recovered_exact_message": true
+        },
+        "bleichenbacher_pkcs1v15_live_2048bit": {
+          "N_bit_length": 2048,
+          "B_bit_length": 2033,
+          "step2a_queries": 70676,
+          "total_queries_from_valid_ct": 104597,
+          "expected_step1_queries_from_random_ct": 61336.5,
+          "narrowing_rounds": 2017,
+          "elapsed_sec": 0.1569,
+          "recovered_exact_pkcs1_message": true,
+          "rsa_decrypt_oracle_cross_verified": true
+        },
+        "pkcs1v15_marvin_complexity_audit": [
+          {
+            "attack": "Bleichenbacher (1998) Padding Oracle",
+            "oracle_predicate": "2B <= m' < 3B (0x00 0x02 check)",
+            "expected_queries_rsa2048": "~61,336 (Step 1) + ~104,597 (Steps 2-3)",
+            "noise_multiplier": 1,
+            "defense": "Deprecate PKCS#1 v1.5 encryption; mandate RFC 8017 RSA-OAEP"
+          },
+          {
+            "attack": "Manger (2001) OAEP-MSB Oracle",
+            "oracle_predicate": "m' < B (0x00 first-byte check)",
+            "expected_queries_rsa2048": "~2,048 - 4,096 (binary search on B)",
+            "noise_multiplier": 1,
+            "defense": "Constant-time I2OSP/EME-OAEP decoding with uniform error reporting"
+          },
+          {
+            "attack": "Marvin (2023, CVE-2022-4304) Timing Oracle",
+            "oracle_predicate": "Microsecond branch/cache timing leak on PKCS#1 v1.5 unpadding",
+            "expected_queries_rsa2048": "~10^6 - 10^7 (repeated timing samples per probe)",
+            "noise_multiplier": "50x - 200x statistical averaging",
+            "defense": "Constant-time implicit rejection (PRF-derived synthetic plaintext)"
+          }
+        ]
+      }
+    },
+    "script_05_quantum_hndl_and_pqc_urgency": {
+      "module": "05_quantum_hndl_and_pqc_urgency",
+      "status": "PASSED",
+      "elapsed_sec": 0.01,
+      "seed": 42,
+      "proof1_classical_rsa1024_collapse": {
+        "calibration_records_sept_2026": {
+          "RSA-260_862b_gpu_yr": 13.5,
+          "RSA-896_896b_gpu_yr": 30.0,
+          "empirical_ratio_896_over_862": 2.2222,
+          "theoretical_gnfs_ratio_896_over_862": 2.5904,
+          "empirical_log_slope_alpha": 0.8389
+        },
+        "rsa_1024_projections": {
+          "gnfs_ratio_1024_over_896": 29.992,
+          "theoretical_gnfs_baseline": {
+            "gpu_years": 899.75,
+            "gpu_hours": 7887214.0,
+            "clusters": {
+              "10000_gpus": {
+                "gpus": 10000,
+                "wall_clock_days": 32.86,
+                "wall_clock_hours": 788.7
+              },
+              "25000_gpus": {
+                "gpus": 25000,
+                "wall_clock_days": 13.15,
+                "wall_clock_hours": 315.5
+              },
+              "50000_gpus": {
+                "gpus": 50000,
+                "wall_clock_days": 6.57,
+                "wall_clock_hours": 157.7
+              }
+            },
+            "cost_usd": {
+              "owned_amortized_0_80": 6309771.0,
+              "reserved_spot_1_50": 11830821.0,
+              "ondemand_cloud_2_50": 19718035.0
+            }
+          },
+          "empirical_slope_fit": {
+            "gpu_years": 520.26,
+            "gpu_hours": 4560577.0,
+            "clusters": {
+              "10000_gpus": {
+                "gpus": 10000,
+                "wall_clock_days": 19.0,
+                "wall_clock_hours": 456.1
+              },
+              "25000_gpus": {
+                "gpus": 25000,
+                "wall_clock_days": 7.6,
+                "wall_clock_hours": 182.4
+              },
+              "50000_gpus": {
+                "gpus": 50000,
+                "wall_clock_days": 3.8,
+                "wall_clock_hours": 91.2
+              }
+            },
+            "cost_usd": {
+              "owned_amortized_0_80": 3648462.0,
+              "reserved_spot_1_50": 6840866.0,
+              "ondemand_cloud_2_50": 11401443.0
+            }
+          },
+          "conservative_la_memory_wall_1_5x": {
+            "gpu_years": 1349.63,
+            "gpu_hours": 11830821.0,
+            "clusters": {
+              "10000_gpus": {
+                "gpus": 10000,
+                "wall_clock_days": 49.3,
+                "wall_clock_hours": 1183.1
+              },
+              "25000_gpus": {
+                "gpus": 25000,
+                "wall_clock_days": 19.72,
+                "wall_clock_hours": 473.2
+              },
+              "50000_gpus": {
+                "gpus": 50000,
+                "wall_clock_days": 9.86,
+                "wall_clock_hours": 236.6
+              }
+            },
+            "cost_usd": {
+              "owned_amortized_0_80": 9464657.0,
+              "reserved_spot_1_50": 17746231.0,
+              "ondemand_cloud_2_50": 29577052.0
+            }
+          }
+        },
+        "rsa_2048_classical_contrast": {
+          "gnfs_ratio_2048_over_896": 34941000000.0,
+          "projected_gpu_years": 1048200000000.0,
+          "log2_gpu_years": 39.93,
+          "cost_usd_at_1_50_per_gpu_hr": 1.3783e+16,
+          "ratio_rsa2048_over_rsa1024": 1165000000.0
+        },
+        "bit_length_ladder": [
+          {
+            "bits": 768,
+            "log2_L_N": 76.51,
+            "gnfs_ratio_vs_896": 0.0246,
+            "projected_gpu_years": 0.74
+          },
+          {
+            "bits": 795,
+            "log2_L_N": 77.68,
+            "gnfs_ratio_vs_896": 0.0553,
+            "projected_gpu_years": 1.66
+          },
+          {
+            "bits": 829,
+            "log2_L_N": 79.12,
+            "gnfs_ratio_vs_896": 0.15,
+            "projected_gpu_years": 4.5
+          },
+          {
+            "bits": 862,
+            "log2_L_N": 80.49,
+            "gnfs_ratio_vs_896": 0.386,
+            "projected_gpu_years": 11.58
+          },
+          {
+            "bits": 896,
+            "log2_L_N": 81.86,
+            "gnfs_ratio_vs_896": 1.0,
+            "projected_gpu_years": 30.0
+          },
+          {
+            "bits": 1024,
+            "log2_L_N": 86.77,
+            "gnfs_ratio_vs_896": 29.9917,
+            "projected_gpu_years": 899.75
+          },
+          {
+            "bits": 1536,
+            "log2_L_N": 103.37,
+            "gnfs_ratio_vs_896": 2989300.0,
+            "projected_gpu_years": 89679000.0
+          },
+          {
+            "bits": 2048,
+            "log2_L_N": 116.88,
+            "gnfs_ratio_vs_896": 34941000000.0,
+            "projected_gpu_years": 1048200000000.0
+          },
+          {
+            "bits": 3072,
+            "log2_L_N": 138.74,
+            "gnfs_ratio_vs_896": 1.3231e+17,
+            "projected_gpu_years": 3.9692e+18
+          },
+          {
+            "bits": 4096,
+            "log2_L_N": 156.5,
+            "gnfs_ratio_vs_896": 2.9381e+22,
+            "projected_gpu_years": 8.8144e+23
+          }
+        ],
+        "conclusion": "RSA-1024 collapses to ~900 GPU-yr (32.9 days on 10k GPUs, 6.6 days on 50k GPUs; $6.3M-$19.7M) post-RSA-896, making legacy 1024-bit moduli immediately breakable; uniform RSA-2048 remains 1.05e12 GPU-yr classically infeasible."
+      },
+      "proof2_shor_circuit_compression": {
+        "milestones": [
+          {
+            "id": "fowler_2012",
+            "year": 2012.8,
+            "label": "Fowler et al. (2012) Baseline Surface Code",
+            "architecture": "2D Surface Code + standard magic-state distillation (2n+O(1) mod-exp)",
+            "physical_error_rate": 0.001,
+            "physical_qubits": 1000000000,
+            "logical_qubits": 4096,
+            "toffoli_count": 40000000000.0,
+            "runtime_hours": 26.7,
+            "runtime_days": 1.11,
+            "shots_required": 1,
+            "notes": "Pioneering fault-tolerant surface-code baseline (~10^9 physical qubits, ~1 day).",
+            "space_time_qubit_hours": 26700000000.0,
+            "phys_per_logical_ratio": 244140.6,
+            "phys_compression_vs_2012": 1.0,
+            "volume_compression_vs_2012": 1.0
+          },
+          {
+            "id": "gidney_ekera_2021",
+            "year": 2021.3,
+            "label": "Gidney & Ekera (2021) Windowed Surface Code",
+            "architecture": "2D Surface Code + windowed arithmetic + coset rep + CCZ distillation",
+            "physical_error_rate": 0.001,
+            "physical_qubits": 20000000,
+            "logical_qubits": 6189,
+            "toffoli_count": 2700000000.0,
+            "runtime_hours": 8.0,
+            "runtime_days": 0.333,
+            "shots_required": 1,
+            "notes": "Landmark 50x physical qubit reduction (20M physical qubits, 2.7e9 Toffolis, 8h).",
+            "space_time_qubit_hours": 160000000.0,
+            "phys_per_logical_ratio": 3231.5,
+            "phys_compression_vs_2012": 50.0,
+            "volume_compression_vs_2012": 166.9
+          },
+          {
+            "id": "chevignard_et_al_2024",
+            "year": 2024.2,
+            "label": "Chevignard-Fouque-Schrottenloher (2024/2025) RNS",
+            "architecture": "Eker\u00e5-H\u00e5stad + RNS + May-Schlieper truncation (n/2 + o(n) logical qubits)",
+            "physical_error_rate": 0.001,
+            "physical_qubits": 4500000,
+            "logical_qubits": 1730,
+            "toffoli_count": 10000000000.0,
+            "runtime_hours": 360.0,
+            "runtime_days": 15.0,
+            "shots_required": 40,
+            "notes": "Shrank logical footprint to 1,730 qubits via RNS truncation (~40 multi-shot runs).",
+            "space_time_qubit_hours": 1620000000.0,
+            "phys_per_logical_ratio": 2601.2,
+            "phys_compression_vs_2012": 222.2,
+            "volume_compression_vs_2012": 16.5
+          },
+          {
+            "id": "gidney_2025_cultivation",
+            "year": 2025.4,
+            "label": "Gidney (May 2025) Cultivation + Yoked Surface Codes",
+            "architecture": "Yoked surface codes + Magic-State Cultivation + approximate RNS",
+            "physical_error_rate": 0.001,
+            "physical_qubits": 980000,
+            "logical_qubits": 1399,
+            "toffoli_count": 6500000000.0,
+            "runtime_hours": 120.0,
+            "runtime_days": 5.0,
+            "shots_required": 1,
+            "notes": "Broke the 1M noisy-qubit barrier (<1M physical qubits, ~1,399 logical qubits, ~5 days).",
+            "space_time_qubit_hours": 117600000.0,
+            "phys_per_logical_ratio": 700.5,
+            "phys_compression_vs_2012": 1020.4,
+            "volume_compression_vs_2012": 227.0
+          },
+          {
+            "id": "pinnacle_qldpc_2026",
+            "year": 2026.1,
+            "label": "Pinnacle qLDPC (Feb 2026, arXiv:2602.11457)",
+            "architecture": "High-rate bivariate-bicycle qLDPC + cultivation + 10us real-time decoding",
+            "physical_error_rate": 0.001,
+            "physical_qubits": 95000,
+            "logical_qubits": 1399,
+            "toffoli_count": 6500000000.0,
+            "runtime_hours": 672.0,
+            "runtime_days": 28.0,
+            "shots_required": 1,
+            "notes": "10x qLDPC encoding-rate leap drops RSA-2048 below 100k physical qubits.",
+            "space_time_qubit_hours": 63840000.0,
+            "phys_per_logical_ratio": 67.9,
+            "phys_compression_vs_2012": 10526.3,
+            "volume_compression_vs_2012": 418.2
+          },
+          {
+            "id": "ai_sub_billion_qldpc_2026",
+            "year": 2026.9,
+            "label": "AI-Synthesized Sub-Billion Toffoli + qLDPC + Cultivation (Dec 2026 Model)",
+            "architecture": "AI/RL ZX-calculus Toffoli compression + Magic-State Cultivation + qLDPC",
+            "physical_error_rate": 0.001,
+            "physical_qubits": 88000,
+            "logical_qubits": 1180,
+            "toffoli_count": 750000000.0,
+            "runtime_hours": 168.0,
+            "runtime_days": 7.0,
+            "shots_required": 1,
+            "notes": "Sub-billion Toffoli synthesis (~3.6x below GE21) + cultivation + neural qLDPC decoding.",
+            "space_time_qubit_hours": 14784000.0,
+            "phys_per_logical_ratio": 74.6,
+            "phys_compression_vs_2012": 11363.6,
+            "volume_compression_vs_2012": 1806.0
+          }
+        ],
+        "compression_trajectory_fit": {
+          "log10_slope_per_year": -0.2792,
+          "r_squared": 0.9076,
+          "physical_qubit_halving_time_years": 1.08,
+          "years_per_10x_reduction": 3.58,
+          "cumulative_physical_qubit_compression_2012_to_2026": 11363.6,
+          "compression_2021_to_2026": 227.3
+        },
+        "ai_acceleration_vectors": {
+          "zx_calculus_and_rl_toffoli_synthesis": "RL/ZX-calculus peephole optimization compresses modular arithmetic Toffolis from 2.7e9 (GE21) into the sub-billion (~7.5e8) regime.",
+          "magic_state_cultivation": "Replaces multi-level 15-to-1 distillation factories with compact post-selected cultivation patches (~10x factory footprint reduction).",
+          "qldpc_and_neural_decoding": "Bivariate-bicycle qLDPC codes deliver ~10x encoding rate over 2D surface codes, paired with neural syndrome decoders meeting the 10us real-time reaction window.",
+          "contrast_with_classical_ai": "Classical AI cannot escape Dickman rho(u) or L_N[1/3], whereas AI circuit synthesis and neural QEC decoding directly shrink Shor physical qubit requirements by >10^4x."
+        },
+        "parametric_architecture_check": [
+          {
+            "regime": "SurfaceCode_Distillation_GE21",
+            "logical_qubits": 6189,
+            "toffoli_count": 2700000000.0,
+            "effective_phys_per_logical": 3231.5,
+            "effective_toffoli_cycle_us": 10.67,
+            "modeled_physical_qubits": 19999754,
+            "modeled_runtime_hours": 8.0,
+            "modeled_runtime_days": 0.33
+          },
+          {
+            "regime": "Cultivation_Yoked_Gidney25",
+            "logical_qubits": 1399,
+            "toffoli_count": 6500000000.0,
+            "effective_phys_per_logical": 700.5,
+            "effective_toffoli_cycle_us": 66.46,
+            "modeled_physical_qubits": 980000,
+            "modeled_runtime_hours": 120.0,
+            "modeled_runtime_days": 5.0
+          },
+          {
+            "regime": "qLDPC_10x_Pinnacle26",
+            "logical_qubits": 1399,
+            "toffoli_count": 6500000000.0,
+            "effective_phys_per_logical": 67.9,
+            "effective_toffoli_cycle_us": 372.18,
+            "modeled_physical_qubits": 94992,
+            "modeled_runtime_hours": 671.99,
+            "modeled_runtime_days": 28.0
+          },
+          {
+            "regime": "AI_SubBillion_qLDPC_2026_seq",
+            "logical_qubits": 1180,
+            "toffoli_count": 750000000.0,
+            "effective_phys_per_logical": 74.6,
+            "effective_toffoli_cycle_us": 372.18,
+            "modeled_physical_qubits": 88028,
+            "modeled_runtime_hours": 77.54,
+            "modeled_runtime_days": 3.23
+          },
+          {
+            "regime": "AI_SubBillion_qLDPC_2026_opt",
+            "logical_qubits": 1180,
+            "toffoli_count": 750000000.0,
+            "effective_phys_per_logical": 74.6,
+            "effective_toffoli_cycle_us": 100.0,
+            "modeled_physical_qubits": 88028,
+            "modeled_runtime_hours": 20.83,
+            "modeled_runtime_days": 0.87
+          }
+        ]
+      },
+      "proof3_mosca_hndl_risk_matrix": {
+        "reference_date": "December 2026 (t = 0)",
+        "monte_carlo_trials": 100000,
+        "max_mc_vs_analytical_abs_error": 0.00139,
+        "crqc_distributions": {
+          "accelerated_qldpc": {
+            "description": "Post-2026 <100k-qubit qLDPC & AI-compiled Shor trajectory (median 2034.5)",
+            "median_years_post_2026": 7.5,
+            "median_calendar_year": 2034.5,
+            "p10_years": 4.49,
+            "p90_years": 12.52,
+            "mixture_weight": 0.35
+          },
+          "baseline_consensus": {
+            "description": "GRI / Mosca expert consensus trajectory (median 2037.5)",
+            "median_years_post_2026": 10.5,
+            "median_calendar_year": 2037.5,
+            "p10_years": 5.97,
+            "p90_years": 18.45,
+            "mixture_weight": 0.45
+          },
+          "conservative_hardware": {
+            "description": "Hardware-bottleneck delayed CRQC trajectory (median 2041.0)",
+            "median_years_post_2026": 14.0,
+            "median_calendar_year": 2041.0,
+            "p10_years": 8.17,
+            "p90_years": 23.98,
+            "mixture_weight": 0.2
+          }
+        },
+        "composite_summary_stats": {
+          "mean_crqc_years": 11.1,
+          "median_crqc_years": 9.81,
+          "p_crqc_by_2035_z_le_8": 0.3364,
+          "p_crqc_by_2037_z_le_10": 0.5148,
+          "p_crqc_by_2042_z_le_15": 0.8045
+        },
+        "risk_matrix": {
+          "X_3yr": {
+            "shelf_life_x": 3,
+            "sector_profile": "Ephemeral / PCI-Tokens (3y)",
+            "p_today_data_breached_even_if_y0_composite": 0.0049,
+            "migrations": {
+              "Y_3yr": {
+                "migration_years_y": 3,
+                "exposure_horizon_x_plus_y": 6,
+                "target_protection_until_year": 2033.0,
+                "p_breach_accelerated": 0.2885,
+                "p_breach_baseline": 0.1017,
+                "p_breach_conservative": 0.0218,
+                "p_breach_composite_exact": 0.1511,
+                "p_breach_composite_mc": 0.15,
+                "severity": "MODERATE"
+              },
+              "Y_5yr": {
+                "migration_years_y": 5,
+                "exposure_horizon_x_plus_y": 8,
+                "target_protection_until_year": 2035.0,
+                "p_breach_accelerated": 0.5641,
+                "p_breach_baseline": 0.2683,
+                "p_breach_conservative": 0.0914,
+                "p_breach_composite_exact": 0.3364,
+                "p_breach_composite_mc": 0.337,
+                "severity": "ELEVATED"
+              },
+              "Y_7yr": {
+                "migration_years_y": 7,
+                "exposure_horizon_x_plus_y": 10,
+                "target_protection_until_year": 2037.0,
+                "p_breach_accelerated": 0.764,
+                "p_breach_baseline": 0.4559,
+                "p_breach_conservative": 0.2115,
+                "p_breach_composite_exact": 0.5148,
+                "p_breach_composite_mc": 0.5152,
+                "severity": "HIGH_RISK"
+              },
+              "Y_10yr": {
+                "migration_years_y": 10,
+                "exposure_horizon_x_plus_y": 13,
+                "target_protection_until_year": 2040.0,
+                "p_breach_accelerated": 0.9155,
+                "p_breach_baseline": 0.6863,
+                "p_breach_conservative": 0.43,
+                "p_breach_composite_exact": 0.7152,
+                "p_breach_composite_mc": 0.7152,
+                "severity": "HIGH_RISK"
+              }
+            }
+          },
+          "X_5yr": {
+            "shelf_life_x": 5,
+            "sector_profile": "Corporate M&A / Financial (5y)",
+            "p_today_data_breached_even_if_y0_composite": 0.0764,
+            "migrations": {
+              "Y_3yr": {
+                "migration_years_y": 3,
+                "exposure_horizon_x_plus_y": 8,
+                "target_protection_until_year": 2035.0,
+                "p_breach_accelerated": 0.5641,
+                "p_breach_baseline": 0.2683,
+                "p_breach_conservative": 0.0914,
+                "p_breach_composite_exact": 0.3364,
+                "p_breach_composite_mc": 0.337,
+                "severity": "ELEVATED"
+              },
+              "Y_5yr": {
+                "migration_years_y": 5,
+                "exposure_horizon_x_plus_y": 10,
+                "target_protection_until_year": 2037.0,
+                "p_breach_accelerated": 0.764,
+                "p_breach_baseline": 0.4559,
+                "p_breach_conservative": 0.2115,
+                "p_breach_composite_exact": 0.5148,
+                "p_breach_composite_mc": 0.5152,
+                "severity": "HIGH_RISK"
+              },
+              "Y_7yr": {
+                "migration_years_y": 7,
+                "exposure_horizon_x_plus_y": 12,
+                "target_protection_until_year": 2039.0,
+                "p_breach_accelerated": 0.88,
+                "p_breach_baseline": 0.6192,
+                "p_breach_conservative": 0.3568,
+                "p_breach_composite_exact": 0.658,
+                "p_breach_composite_mc": 0.6566,
+                "severity": "HIGH_RISK"
+              },
+              "Y_10yr": {
+                "migration_years_y": 10,
+                "exposure_horizon_x_plus_y": 15,
+                "target_protection_until_year": 2042.0,
+                "p_breach_accelerated": 0.9584,
+                "p_breach_baseline": 0.7912,
+                "p_breach_conservative": 0.5652,
+                "p_breach_composite_exact": 0.8045,
+                "p_breach_composite_mc": 0.8053,
+                "severity": "CRITICAL_ALREADY_COMPROMISED"
+              }
+            }
+          },
+          "X_10yr": {
+            "shelf_life_x": 10,
+            "sector_profile": "Healthcare / Enterprise IP (10y)",
+            "p_today_data_breached_even_if_y0_composite": 0.5148,
+            "migrations": {
+              "Y_3yr": {
+                "migration_years_y": 3,
+                "exposure_horizon_x_plus_y": 13,
+                "target_protection_until_year": 2040.0,
+                "p_breach_accelerated": 0.9155,
+                "p_breach_baseline": 0.6863,
+                "p_breach_conservative": 0.43,
+                "p_breach_composite_exact": 0.7152,
+                "p_breach_composite_mc": 0.7152,
+                "severity": "HIGH_RISK"
+              },
+              "Y_5yr": {
+                "migration_years_y": 5,
+                "exposure_horizon_x_plus_y": 15,
+                "target_protection_until_year": 2042.0,
+                "p_breach_accelerated": 0.9584,
+                "p_breach_baseline": 0.7912,
+                "p_breach_conservative": 0.5652,
+                "p_breach_composite_exact": 0.8045,
+                "p_breach_composite_mc": 0.8053,
+                "severity": "CRITICAL_ALREADY_COMPROMISED"
+              },
+              "Y_7yr": {
+                "migration_years_y": 7,
+                "exposure_horizon_x_plus_y": 17,
+                "target_protection_until_year": 2044.0,
+                "p_breach_accelerated": 0.9796,
+                "p_breach_baseline": 0.8633,
+                "p_breach_conservative": 0.6781,
+                "p_breach_composite_exact": 0.8669,
+                "p_breach_composite_mc": 0.8672,
+                "severity": "CRITICAL_ALREADY_COMPROMISED"
+              },
+              "Y_10yr": {
+                "migration_years_y": 10,
+                "exposure_horizon_x_plus_y": 20,
+                "target_protection_until_year": 2047.0,
+                "p_breach_accelerated": 0.9929,
+                "p_breach_baseline": 0.9285,
+                "p_breach_conservative": 0.8021,
+                "p_breach_composite_exact": 0.9257,
+                "p_breach_composite_mc": 0.9262,
+                "severity": "CRITICAL_ALREADY_COMPROMISED"
+              }
+            }
+          },
+          "X_15yr": {
+            "shelf_life_x": 15,
+            "sector_profile": "Critical Infra / Aerospace (15y)",
+            "p_today_data_breached_even_if_y0_composite": 0.8045,
+            "migrations": {
+              "Y_3yr": {
+                "migration_years_y": 3,
+                "exposure_horizon_x_plus_y": 18,
+                "target_protection_until_year": 2045.0,
+                "p_breach_accelerated": 0.9857,
+                "p_breach_baseline": 0.8897,
+                "p_breach_conservative": 0.7252,
+                "p_breach_composite_exact": 0.8904,
+                "p_breach_composite_mc": 0.891,
+                "severity": "CRITICAL_ALREADY_COMPROMISED"
+              },
+              "Y_5yr": {
+                "migration_years_y": 5,
+                "exposure_horizon_x_plus_y": 20,
+                "target_protection_until_year": 2047.0,
+                "p_breach_accelerated": 0.9929,
+                "p_breach_baseline": 0.9285,
+                "p_breach_conservative": 0.8021,
+                "p_breach_composite_exact": 0.9257,
+                "p_breach_composite_mc": 0.9262,
+                "severity": "CRITICAL_ALREADY_COMPROMISED"
+              },
+              "Y_7yr": {
+                "migration_years_y": 7,
+                "exposure_horizon_x_plus_y": 22,
+                "target_protection_until_year": 2048.9,
+                "p_breach_accelerated": 0.9964,
+                "p_breach_baseline": 0.9536,
+                "p_breach_conservative": 0.8591,
+                "p_breach_composite_exact": 0.9497,
+                "p_breach_composite_mc": 0.95,
+                "severity": "CRITICAL_ALREADY_COMPROMISED"
+              },
+              "Y_10yr": {
+                "migration_years_y": 10,
+                "exposure_horizon_x_plus_y": 25,
+                "target_protection_until_year": 2051.9,
+                "p_breach_accelerated": 0.9987,
+                "p_breach_baseline": 0.9757,
+                "p_breach_conservative": 0.9163,
+                "p_breach_composite_exact": 0.9719,
+                "p_breach_composite_mc": 0.9717,
+                "severity": "CRITICAL_ALREADY_COMPROMISED"
+              }
+            }
+          },
+          "X_25yr": {
+            "shelf_life_x": 25,
+            "sector_profile": "Classified / Genomic / State (25y)",
+            "p_today_data_breached_even_if_y0_composite": 0.9719,
+            "migrations": {
+              "Y_3yr": {
+                "migration_years_y": 3,
+                "exposure_horizon_x_plus_y": 28,
+                "target_protection_until_year": 2054.9,
+                "p_breach_accelerated": 0.9995,
+                "p_breach_baseline": 0.9871,
+                "p_breach_conservative": 0.9506,
+                "p_breach_composite_exact": 0.9841,
+                "p_breach_composite_mc": 0.9841,
+                "severity": "CRITICAL_ALREADY_COMPROMISED"
+              },
+              "Y_5yr": {
+                "migration_years_y": 5,
+                "exposure_horizon_x_plus_y": 30,
+                "target_protection_until_year": 2056.9,
+                "p_breach_accelerated": 0.9997,
+                "p_breach_baseline": 0.9915,
+                "p_breach_conservative": 0.9652,
+                "p_breach_composite_exact": 0.9891,
+                "p_breach_composite_mc": 0.989,
+                "severity": "CRITICAL_ALREADY_COMPROMISED"
+              },
+              "Y_7yr": {
+                "migration_years_y": 7,
+                "exposure_horizon_x_plus_y": 32,
+                "target_protection_until_year": 2058.9,
+                "p_breach_accelerated": 0.9999,
+                "p_breach_baseline": 0.9943,
+                "p_breach_conservative": 0.9755,
+                "p_breach_composite_exact": 0.9925,
+                "p_breach_composite_mc": 0.9925,
+                "severity": "CRITICAL_ALREADY_COMPROMISED"
+              },
+              "Y_10yr": {
+                "migration_years_y": 10,
+                "exposure_horizon_x_plus_y": 35,
+                "target_protection_until_year": 2061.9,
+                "p_breach_accelerated": 0.9999,
+                "p_breach_baseline": 0.9969,
+                "p_breach_conservative": 0.9854,
+                "p_breach_composite_exact": 0.9957,
+                "p_breach_composite_mc": 0.9958,
+                "severity": "CRITICAL_ALREADY_COMPROMISED"
+              }
+            }
+          }
+        },
+        "hndl_proof_dec_2026": "For standard 10-year data (X=10) with a 5-year migration (Y=5, completing late 2031), HNDL breach probability is 80.5% composite (95.8% accelerated qLDPC). For 15-year data, it is 92.6%. Thus HNDL already compromises RSA-2048 confidentiality in Dec 2026."
+      },
+      "proof4_nist_ir_8547_and_deployment_matrix": {
+        "nist_ir_8547_milestones": {
+          "publication": "NIST IR 8547 (Transition to Post-Quantum Cryptography Standards)",
+          "dec_31_2030": "All quantum-vulnerable asymmetric algorithms (RSA-2048, RSA-3072, RSA-4096, ECDSA, ECDH, DH) DEPRECATED regardless of key size.",
+          "dec_31_2035": "All quantum-vulnerable asymmetric algorithms DISALLOWED across NIST-conformant systems.",
+          "years_remaining_from_dec_2026_to_deprecation": 4.0,
+          "years_remaining_from_dec_2026_to_disallowance": 9.0,
+          "why_larger_rsa_fails": "Doubling RSA-2048 -> RSA-4096 adds 39.6 bits of classical GNFS work but only 2.50 bits of quantum Shor work (2x logical qubits)."
+        },
+        "mldsa_summary_cross_ref": "/Users/chamodanethra/Learning/Mathematics/formal-math/mldsa_cryptanalysis/results/summary.json",
+        "deployment_comparison_matrix": {
+          "RSA-2048": {
+            "family": "Classical Integer Factorization (PKCS#1 / FIPS 186-5)",
+            "role": "Key Transport / Digital Signatures (Legacy)",
+            "pk_bytes": 256,
+            "ct_or_sig_bytes": 256,
+            "total_wire_bytes": 512,
+            "classical_security_bits": 112,
+            "classical_gnfs_log2_L": 116.88,
+            "quantum_security_bits": 0,
+            "shor_logical_qubits_baseline": 1399,
+            "nist_ir_8547_status": "Deprecated after Dec 31, 2030; Disallowed after Dec 31, 2035",
+            "hndl_safe_dec_2026": false,
+            "recommendation": "MIGRATE IMMEDIATELY \u2014 vulnerable to HNDL today; hard 2030/2035 sunset."
+          },
+          "RSA-3072": {
+            "family": "Classical Integer Factorization (PKCS#1 / FIPS 186-5)",
+            "role": "Key Transport / Digital Signatures (Legacy 128b classical)",
+            "pk_bytes": 384,
+            "ct_or_sig_bytes": 384,
+            "total_wire_bytes": 768,
+            "classical_security_bits": 128,
+            "classical_gnfs_log2_L": 138.74,
+            "quantum_security_bits": 0,
+            "shor_qubit_multiplier_vs_2048": 1.5,
+            "shor_gate_log2_overhead_vs_2048": 1.46,
+            "nist_ir_8547_status": "Deprecated after Dec 31, 2030; Disallowed after Dec 31, 2035",
+            "hndl_safe_dec_2026": false,
+            "recommendation": "DO NOT UPGRADE TO RSA-3072 \u2014 NIST IR 8547 removed >2030 exemption; zero PQ defense."
+          },
+          "RSA-4096": {
+            "family": "Classical Integer Factorization (PKCS#1 / FIPS 186-5)",
+            "role": "Key Transport / Digital Signatures (Legacy high-bit)",
+            "pk_bytes": 512,
+            "ct_or_sig_bytes": 512,
+            "total_wire_bytes": 1024,
+            "classical_security_bits": 140,
+            "classical_gnfs_log2_L": 156.5,
+            "quantum_security_bits": 0,
+            "shor_qubit_multiplier_vs_2048": 2.0,
+            "shor_gate_log2_overhead_vs_2048": 2.5,
+            "nist_ir_8547_status": "Deprecated after Dec 31, 2030; Disallowed after Dec 31, 2035",
+            "hndl_safe_dec_2026": false,
+            "recommendation": "DEAD END \u2014 adds 8x private-op latency and only ~2.5 bits Shor cost; banned post-2035."
+          },
+          "X25519MLKEM768": {
+            "family": "Hybrid ECDH + Module-LWE KEM (RFC 10024 / FIPS 203)",
+            "role": "TLS 1.3 / Key Establishment (Confidentiality)",
+            "pk_bytes": 1216,
+            "ct_or_sig_bytes": 1120,
+            "total_wire_bytes": 2336,
+            "mlkem768_ek_bytes": 1184,
+            "mlkem768_ct_bytes": 1088,
+            "mlkem768_dk_bytes": 2400,
+            "shared_secret_bytes": 32,
+            "classical_security_bits": 128,
+            "quantum_security_bits": 192,
+            "nist_category": 3,
+            "nist_ir_8547_status": "APPROVED & RECOMMENDED immediately (2025-2035+)",
+            "hndl_safe_dec_2026": true,
+            "recommendation": "PRIMARY TLS 1.3 / VPN / KEX DEPLOYMENT TARGET to stop HNDL immediately."
+          },
+          "Ed25519 + ML-DSA-65": {
+            "family": "Hybrid EdDSA + Module-LWE/SIS Signature (RFC 8032 + FIPS 204)",
+            "role": "Authentication / TLS Certs / API Signing",
+            "pk_bytes": 1984,
+            "ct_or_sig_bytes": 3373,
+            "total_wire_bytes": 5357,
+            "mldsa65_standalone_pk_bytes": 1952,
+            "mldsa65_standalone_sig_bytes": 3309,
+            "mldsa65_c_core_svp_bits": 182.51,
+            "mldsa65_c_agps20_gates": 198.91,
+            "mldsa65_q_core_svp_bits": 165.55,
+            "mldsa65_q_maxdepth64_gates": 176.33,
+            "mldsa65_msis_linf_c_svp": 184.55,
+            "mldsa65_dims": {
+              "k": 6,
+              "l": 5,
+              "n": 256,
+              "q": 8380417,
+              "eta": 4
+            },
+            "mldsa65_honest_t0_log2_sigs": 32.8,
+            "mldsa65_paper3_sivp_dual_rhf": 1.00243,
+            "classical_security_bits": 128,
+            "quantum_security_bits": 176.33,
+            "nist_category": 3,
+            "nist_ir_8547_status": "APPROVED & RECOMMENDED (2026-2035+)",
+            "hndl_safe_dec_2026": true,
+            "recommendation": "RECOMMENDED default for TLS, API auth, and general enterprise PQC migration."
+          },
+          "SLH-DSA-SHA2-128s": {
+            "family": "Stateless Hash-Based Signature (FIPS 205)",
+            "role": "Offline Root CA / Firmware Trust Anchor (Cat 1)",
+            "pk_bytes": 32,
+            "ct_or_sig_bytes": 7856,
+            "total_wire_bytes": 7888,
+            "classical_security_bits": 128,
+            "quantum_security_bits": 64,
+            "nist_category": 1,
+            "nist_ir_8547_status": "APPROVED (FIPS 205) \u2014 Zero lattice assumptions",
+            "hndl_safe_dec_2026": true,
+            "recommendation": "RECOMMENDED offline trust anchors / Root CA certificates / firmware fallback."
+          },
+          "SLH-DSA-SHA2-192s": {
+            "family": "Stateless Hash-Based Signature (FIPS 205)",
+            "role": "Long-Lived Root CA / High-Assurance Firmware (Cat 3)",
+            "pk_bytes": 48,
+            "ct_or_sig_bytes": 16224,
+            "total_wire_bytes": 16272,
+            "classical_security_bits": 192,
+            "quantum_security_bits": 96,
+            "nist_category": 3,
+            "nist_ir_8547_status": "APPROVED (FIPS 205) \u2014 Zero lattice assumptions",
+            "hndl_safe_dec_2026": true,
+            "recommendation": "RECOMMENDED high-assurance long-lived root certificates (>= 20-year lifetime)."
+          }
+        },
+        "fast_forward_roadmap": [
+          "1. Immediately eliminate all RSA-1024 keys (classically breakable in 6.6-32.9 days on 10k-50k GPUs).",
+          "2. Prioritize confidentiality first (HNDL): deploy X25519MLKEM768 (FIPS 203 hybrid) across TLS 1.3, VPNs, and data-in-transit today.",
+          "3. Skip RSA-3072/4096 intermediate migrations: NIST IR 8547 deprecates all RSA key sizes after Dec 31, 2030 and disallows them after Dec 31, 2035.",
+          "4. Migrate interactive authentication to Composite Ed25519 + ML-DSA-65 (176.33b Q-gates, 182.51b C-Core-SVP) with FIPS 204 hedged signing.",
+          "5. Anchor offline Root CAs & immutable firmware in SLH-DSA-SHA2-192s (FIPS 205) for zero-lattice 20+ year resilience."
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,372 @@
+{
+  "script": "03_schnorr_lattice_and_svp.py",
+  "status": "PASSED",
+  "elapsed_seconds": 3.503,
+  "seed": 42,
+  "empirical_schnorr_lll": {
+    "lll_verified_samples": "7/7",
+    "all_lll_verified": true,
+    "semiprime_experiments": [
+      {
+        "bits": 24,
+        "factor_base_size_n": 15,
+        "p_n": 47,
+        "trials": 45,
+        "unique_candidates": 307,
+        "unique_smooth_relations": 9,
+        "smooth_yield_per_candidate": 0.029316,
+        "smooth_yield_per_trial": 0.2,
+        "best_diff_bits": 5,
+        "median_trial_best_bits": 11,
+        "empirical_dickman_u": 0.7359,
+        "dickman_rho_at_best_u": 1.0,
+        "ratio_best_diff_bits_to_N_bits": 0.2083
+      },
+      {
+        "bits": 32,
+        "factor_base_size_n": 20,
+        "p_n": 71,
+        "trials": 45,
+        "unique_candidates": 424,
+        "unique_smooth_relations": 5,
+        "smooth_yield_per_candidate": 0.011792,
+        "smooth_yield_per_trial": 0.111111,
+        "best_diff_bits": 6,
+        "median_trial_best_bits": 19,
+        "empirical_dickman_u": 0.8824,
+        "dickman_rho_at_best_u": 1.0,
+        "ratio_best_diff_bits_to_N_bits": 0.1875
+      },
+      {
+        "bits": 40,
+        "factor_base_size_n": 24,
+        "p_n": 89,
+        "trials": 40,
+        "unique_candidates": 389,
+        "unique_smooth_relations": 0,
+        "smooth_yield_per_candidate": 0.0,
+        "smooth_yield_per_trial": 0.0,
+        "best_diff_bits": 19,
+        "median_trial_best_bits": 28,
+        "empirical_dickman_u": 2.7874,
+        "dickman_rho_at_best_u": 0.075405,
+        "ratio_best_diff_bits_to_N_bits": 0.475
+      },
+      {
+        "bits": 48,
+        "factor_base_size_n": 28,
+        "p_n": 107,
+        "trials": 35,
+        "unique_candidates": 389,
+        "unique_smooth_relations": 0,
+        "smooth_yield_per_candidate": 0.0,
+        "smooth_yield_per_trial": 0.0,
+        "best_diff_bits": 21,
+        "median_trial_best_bits": 37,
+        "empirical_dickman_u": 3.0084,
+        "dickman_rho_at_best_u": 0.047865,
+        "ratio_best_diff_bits_to_N_bits": 0.4375
+      },
+      {
+        "bits": 64,
+        "factor_base_size_n": 24,
+        "p_n": 89,
+        "trials": 30,
+        "unique_candidates": 298,
+        "unique_smooth_relations": 0,
+        "smooth_yield_per_candidate": 0.0,
+        "smooth_yield_per_trial": 0.0,
+        "best_diff_bits": 37,
+        "median_trial_best_bits": 48,
+        "empirical_dickman_u": 5.6573,
+        "dickman_rho_at_best_u": 5.4615e-05,
+        "ratio_best_diff_bits_to_N_bits": 0.5781
+      },
+      {
+        "bits": 96,
+        "factor_base_size_n": 26,
+        "p_n": 101,
+        "trials": 25,
+        "unique_candidates": 152,
+        "unique_smooth_relations": 0,
+        "smooth_yield_per_candidate": 0.0,
+        "smooth_yield_per_trial": 0.0,
+        "best_diff_bits": 61,
+        "median_trial_best_bits": 76,
+        "empirical_dickman_u": 9.018,
+        "dickman_rho_at_best_u": 9.5932e-10,
+        "ratio_best_diff_bits_to_N_bits": 0.6354
+      },
+      {
+        "bits": 128,
+        "factor_base_size_n": 28,
+        "p_n": 107,
+        "trials": 20,
+        "unique_candidates": 78,
+        "unique_smooth_relations": 0,
+        "smooth_yield_per_candidate": 0.0,
+        "smooth_yield_per_trial": 0.0,
+        "best_diff_bits": 98,
+        "median_trial_best_bits": 115,
+        "empirical_dickman_u": 14.4138,
+        "dickman_rho_at_best_u": 8.7443e-19,
+        "ratio_best_diff_bits_to_N_bits": 0.7656
+      }
+    ]
+  },
+  "minkowski_volume_smoothness_barrier": {
+    "gnfs_constant_c": 1.922999,
+    "proof_steps": [
+      "1. Lattice determinant: In Schnorr's (n+1)-dimensional prime-logarithm lattice L with diagonal weights w_i and scaling K on ln(p_i), ln(N), det(L) = K * ln(N) * prod_{i=1}^n w_i.",
+      "2. Approximation error vs. denominator trade-off: Any relation u = prod_{e_i>0} p_i^{e_i}, v = prod_{e_i<0} p_i^{-e_i} satisfies |u - vN| = v*N*|exp(delta) - 1| ~ v*N*|delta|, where delta = sum_{i=1}^n e_i*ln(p_i) - ln(N). Scaling K ~ N/ln(N) sets det(L)^{1/(n+1)} ~ N^{1/(n+1)} * (prod w_i)^{1/(n+1)}, yielding N*|delta| >= N^{1/(n+1)} (or ln(N*|delta|) >= ln(N)/(n+1)).",
+      "3. Stirling bound on prod_{i=1}^n p_i: For balanced nontrivial vectors with |e_i| = O(1), ln(v) >= (1/2) * sum_{i=1}^n ln(p_i) - O(n). By p_i >= i and PNT (p_i ~ i ln i), sum_{i=1}^n ln(p_i) >= ln(n!) = n ln n - n + O(ln n), and more tightly sum_{i=1}^n ln(p_i) = n ln p_n - n + o(n).",
+      "4. Dickman parameter lower bound: Dividing ln|u - vN| >= ln(N)/(n+1) + (1/2)*sum_{i=1}^n ln(p_i) by ln(p_n) gives u(N, n) >= ln(N)/((n+1)*ln(p_n)) + n/2 - O(n / ln n).",
+      "5. Subexponential L_N[1/2] barrier: Balancing the two terms minimizes u(N, n) at n* = Theta(sqrt(ln N / ln ln N)), giving u(N, n*) = Omega(sqrt(ln N / ln ln N)). By Dickman's rho(u) = u^{-(1+o(1))u}, the relation yield 1/rho(u) = exp(Theta(sqrt(ln N * ln ln N))) = L_N[1/2], strictly slower than GNFS L_N[1/3, (64/9)^(1/3)] even with an O(1) exact SVP/CVP oracle."
+    ],
+    "barrier_evaluations_64b_to_2048b": [
+      {
+        "bits": 64,
+        "ln_N": 44.361,
+        "optimal_dim_n": 7,
+        "p_n": 17,
+        "det_term_lnN_over_np1_lnpn": 1.9572,
+        "prime_prod_term_half_theta_over_lnpn": 2.3195,
+        "u_minkowski_exact_primes": 4.2767,
+        "u_stirling_lower_bound": 3.4596,
+        "sqrt_lnN_over_lnlnN": 3.4202,
+        "ratio_u_to_sqrt_lnN_over_lnlnN": 1.2504,
+        "dickman_rho_at_u_opt": 0.0024553,
+        "log2_inv_rho_per_trial": 8.67,
+        "log2_min_svp_oracle_calls_for_n_rels": 11.48,
+        "log2_L_half_asymptotic": 18.71,
+        "log2_L_third_gnfs": 23.88,
+        "schnorr_slower_than_gnfs_bits": -5.17
+      },
+      {
+        "bits": 128,
+        "ln_N": 88.723,
+        "optimal_dim_n": 10,
+        "p_n": 29,
+        "det_term_lnN_over_np1_lnpn": 2.3953,
+        "prime_prod_term_half_theta_over_lnpn": 3.3544,
+        "u_minkowski_exact_primes": 5.7497,
+        "u_stirling_lower_bound": 4.6369,
+        "sqrt_lnN_over_lnlnN": 4.4475,
+        "ratio_u_to_sqrt_lnN_over_lnlnN": 1.2928,
+        "dickman_rho_at_u_opt": 4.162e-05,
+        "log2_inv_rho_per_trial": 14.55,
+        "log2_min_svp_oracle_calls_for_n_rels": 17.87,
+        "log2_L_half_asymptotic": 28.78,
+        "log2_L_third_gnfs": 33.65,
+        "schnorr_slower_than_gnfs_bits": -4.87
+      },
+      {
+        "bits": 256,
+        "ln_N": 177.446,
+        "optimal_dim_n": 12,
+        "p_n": 37,
+        "det_term_lnN_over_np1_lnpn": 3.7801,
+        "prime_prod_term_half_theta_over_lnpn": 4.1036,
+        "u_minkowski_exact_primes": 7.8837,
+        "u_stirling_lower_bound": 6.5468,
+        "sqrt_lnN_over_lnlnN": 5.8536,
+        "ratio_u_to_sqrt_lnN_over_lnlnN": 1.3468,
+        "dickman_rho_at_u_opt": 4.8111e-08,
+        "log2_inv_rho_per_trial": 24.31,
+        "log2_min_svp_oracle_calls_for_n_rels": 27.89,
+        "log2_L_half_asymptotic": 43.73,
+        "log2_L_third_gnfs": 46.66,
+        "schnorr_slower_than_gnfs_bits": -2.93
+      },
+      {
+        "bits": 512,
+        "ln_N": 354.891,
+        "optimal_dim_n": 17,
+        "p_n": 59,
+        "det_term_lnN_over_np1_lnpn": 4.8353,
+        "prime_prod_term_half_theta_over_lnpn": 6.0095,
+        "u_minkowski_exact_primes": 10.8448,
+        "u_stirling_lower_bound": 8.9432,
+        "sqrt_lnN_over_lnlnN": 7.7743,
+        "ratio_u_to_sqrt_lnN_over_lnlnN": 1.395,
+        "dickman_rho_at_u_opt": 1.2026e-12,
+        "log2_inv_rho_per_trial": 39.6,
+        "log2_min_svp_oracle_calls_for_n_rels": 43.68,
+        "log2_L_half_asymptotic": 65.86,
+        "log2_L_third_gnfs": 63.93,
+        "schnorr_slower_than_gnfs_bits": 1.93
+      },
+      {
+        "bits": 768,
+        "ln_N": 532.337,
+        "optimal_dim_n": 19,
+        "p_n": 67,
+        "det_term_lnN_over_np1_lnpn": 6.3303,
+        "prime_prod_term_half_theta_over_lnpn": 6.8166,
+        "u_minkowski_exact_primes": 13.1469,
+        "u_stirling_lower_bound": 11.0078,
+        "sqrt_lnN_over_lnlnN": 9.2089,
+        "ratio_u_to_sqrt_lnN_over_lnlnN": 1.4276,
+        "dickman_rho_at_u_opt": 1.5258e-16,
+        "log2_inv_rho_per_trial": 52.54,
+        "log2_min_svp_oracle_calls_for_n_rels": 56.79,
+        "log2_L_half_asymptotic": 83.4,
+        "log2_L_third_gnfs": 76.51,
+        "schnorr_slower_than_gnfs_bits": 6.89
+      },
+      {
+        "bits": 896,
+        "ln_N": 621.06,
+        "optimal_dim_n": 20,
+        "p_n": 71,
+        "det_term_lnN_over_np1_lnpn": 6.938,
+        "prime_prod_term_half_theta_over_lnpn": 7.2239,
+        "u_minkowski_exact_primes": 14.1618,
+        "u_stirling_lower_bound": 11.9033,
+        "sqrt_lnN_over_lnlnN": 9.8268,
+        "ratio_u_to_sqrt_lnN_over_lnlnN": 1.4411,
+        "dickman_rho_at_u_opt": 2.4697e-18,
+        "log2_inv_rho_per_trial": 58.49,
+        "log2_min_svp_oracle_calls_for_n_rels": 62.81,
+        "log2_L_half_asymptotic": 91.18,
+        "log2_L_third_gnfs": 81.86,
+        "schnorr_slower_than_gnfs_bits": 9.32
+      },
+      {
+        "bits": 1024,
+        "ln_N": 709.783,
+        "optimal_dim_n": 22,
+        "p_n": 79,
+        "det_term_lnN_over_np1_lnpn": 7.0627,
+        "prime_prod_term_half_theta_over_lnpn": 8.0383,
+        "u_minkowski_exact_primes": 15.101,
+        "u_stirling_lower_bound": 12.6089,
+        "sqrt_lnN_over_lnlnN": 10.3979,
+        "ratio_u_to_sqrt_lnN_over_lnlnN": 1.4523,
+        "dickman_rho_at_u_opt": 5.0115e-20,
+        "log2_inv_rho_per_trial": 64.11,
+        "log2_min_svp_oracle_calls_for_n_rels": 68.57,
+        "log2_L_half_asymptotic": 98.48,
+        "log2_L_third_gnfs": 86.77,
+        "schnorr_slower_than_gnfs_bits": 11.72
+      },
+      {
+        "bits": 1536,
+        "ln_N": 1064.674,
+        "optimal_dim_n": 25,
+        "p_n": 97,
+        "det_term_lnN_over_np1_lnpn": 8.9512,
+        "prime_prod_term_half_theta_over_lnpn": 9.1512,
+        "u_minkowski_exact_primes": 18.1024,
+        "u_stirling_lower_bound": 15.2904,
+        "sqrt_lnN_over_lnlnN": 12.3589,
+        "ratio_u_to_sqrt_lnN_over_lnlnN": 1.4647,
+        "dickman_rho_at_u_opt": 1.2206e-25,
+        "log2_inv_rho_per_trial": 82.76,
+        "log2_min_svp_oracle_calls_for_n_rels": 87.4,
+        "log2_L_half_asymptotic": 124.28,
+        "log2_L_third_gnfs": 103.37,
+        "schnorr_slower_than_gnfs_bits": 20.91
+      },
+      {
+        "bits": 2048,
+        "ln_N": 1419.565,
+        "optimal_dim_n": 31,
+        "p_n": 127,
+        "det_term_lnN_over_np1_lnpn": 9.1577,
+        "prime_prod_term_half_theta_over_lnpn": 11.5514,
+        "u_minkowski_exact_primes": 20.709,
+        "u_stirling_lower_bound": 17.2178,
+        "sqrt_lnN_over_lnlnN": 13.9851,
+        "ratio_u_to_sqrt_lnN_over_lnlnN": 1.4808,
+        "dickman_rho_at_u_opt": 9.783e-31,
+        "log2_inv_rho_per_trial": 99.69,
+        "log2_min_svp_oracle_calls_for_n_rels": 104.64,
+        "log2_L_half_asymptotic": 146.44,
+        "log2_L_third_gnfs": 116.88,
+        "schnorr_slower_than_gnfs_bits": 29.56
+      }
+    ]
+  },
+  "lattices_papers_1_to_4_audit": {
+    "rumor_origin_and_misconception": "In lattices/README.md, the authors note that the four lattice papers were discovered by an internal research Claude model and formalized in Lean 4 by AI models. Public commentary conflated 'AI discovered/formalized quasi-polynomial quantum lattice algorithms (Paper 1)' with 'AI broke RSA-2048 via Schnorr's lattice factoring'.",
+    "papers_audited": [
+      {
+        "paper": "Paper 1: Galactic quasi-polynomial quantum algorithms for integral and module lattices",
+        "lean_files": [
+          "lattices/PaperDefs/P01.lean",
+          "lattices/PaperDefs/P01/Cases.lean",
+          "lattices/PaperDefs/P01/PartOne.lean",
+          "lattices/PaperDefs/P01/PartTwo.lean",
+          "lattices/PaperDefs/P01/PartThree.lean",
+          "lattices/PaperDefs/P01/PartFour.lean",
+          "lattices/PaperDefs/P01/PartFive.lean"
+        ],
+        "formalized_theorems": {
+          "PartOne": "Theorem_1_1 (Z^m orthonormal basis), Theorem_1_4a..d & Corollary_1_5 (short dual set <= 12m, decoding <= 1/2, dual Gaussian sampler) in quantum time m^(4 log m + 4 log log 4m) * beta^C.",
+          "PartTwo": "Theorem_9_1, Theorem_C, Abstract_moduleLWE (quantum search Module-LWE in time 2^(C (k^2 log n + k^4)^2) * beta^C for bounded rank k <= log^O(1) n, large powers of two n, and all-but-2^(-n/(240*rank)) matrices A); Theorem_Da/Db/D_NTRU (Module-SIS & densest rank-1 submodule in NTRU).",
+          "Cases_lean": "MLKEMLike.KeyRecoveryInFamiliesTheorem requires n >= 2^29 (MessageRecovery requires n >= 2^30); MLDSALike.KeyRecoveryInFamiliesTheorem requires n >= 2^30 and q >= 32736*n (standard FIPS 203/204 use n = 256).",
+          "PartThree_to_Five": "Theorem_14_1, Theorem_25_1 (canonical filtrations over E_N), Theorem_26_1/26_3 (list decoding radius 1, ideal lattices Galois over totally real subfield), Theorem_31_1/31_5/31_7 (orthogonal decompositions & isometries on modules/Barnes-Wall lattices)."
+        },
+        "why_irrelevant_to_rsa2048": [
+          "Quantum word-RAM algorithms, NOT classical AI/RL basis search.",
+          "Galactic quasi-polynomial runtime (m^(4 log m + 4 log log 4m), 2^(c rank^8 log^2 n)) \u2014 lattices/README.md explicitly states 'the algorithms are not practical for the parameter sets of ML-KEM and ML-DSA' (thresholds n >= 2^29..2^30 vs standard n = 256).",
+          "Applies to integral lattices (rotations of Z^m, short dual vectors <= 12m), power-of-two cyclotomic modules, or Galois ideal lattices \u2014 NOT general worst-case SVP on Schnorr's prime-logarithm factoring lattice, and even an O(1) SVP oracle cannot bypass the L_N[1/2] Minkowski barrier."
+        ]
+      },
+      {
+        "paper": "Paper 2: Approximate search SVP reduces to SIS and SIVP and, quantumly, to LWE and GapSVP",
+        "lean_files": [
+          "lattices/PaperDefs/P02.lean"
+        ],
+        "formalized_theorems": {
+          "Theorem_A_Abstract_SIS": "Classical worst-case reduction from SVP_gamma, SIVP_gamma, SMP_gamma, SAP_gamma, CVP_gamma to SIS_(n,m,q,beta) with gamma = C * beta * sqrt(n * log(n*m/delta)).",
+          "Theorem_B_Abstract_random_lattices": "Classical reduction from SIVP (factor C*sqrt(n)*g) and SVP (factor C*n^(3/2)*sqrt(log(n/delta))*g^2) to Hermite-SVP within g on random lattices (Haar-random up to 2^(-4n) by Proposition_13_5).",
+          "Theorem_C_Abstract_LWE": "Quantum reduction from SVP within C*n*sqrt(log(n*m*ln(2/alpha)/delta))/alpha to search/decision LWE_(k,m,q,alpha) with alpha*q >= 2*sqrt(n), n <= k.",
+          "Corollary_18_2_Abstract_GapSVP": "Quantum reduction from SVP within O_c(n^(3/2)*sqrt(log n)*gamma) to GapSVP_gamma in rank m+1 = O_c(n)."
+        },
+        "why_irrelevant_to_rsa2048": [
+          "Purely worst-case-to-average-case complexity reductions between lattice problems (SVP <= SIS / LWE / GapSVP / random HSVP); gives NO algorithm to solve SVP, LWE, or integer factoring.",
+          "Approximation factors are polynomial (O~(n) to O~(n^(3/2))/alpha), whereas Schnorr factoring requires O(1)-SVP and still hits L_N[1/2]."
+        ]
+      },
+      {
+        "paper": "Paper 3: A converse of the dual attack, and a quantum equivalence of SIVP and LWE at small noise rates",
+        "lean_files": [
+          "lattices/PaperDefs/P03.lean"
+        ],
+        "formalized_theorems": {
+          "Theorem_A_Abstract_converse": "Quantum equivalence between distinguishing Gaussian noise mod L at width tau and finding short dual vectors of norm O~(sqrt(n))/tau.",
+          "Abstract_Regev": "IND-CPA security of Regev's encryption rests quantumly on search CVP within O~(n^(3/2) ln^4 n).",
+          "Theorem_B_C_20_1": "Quantum equivalence of LWE_(k,m,q,alpha) and SIVP within 2^((1+-eps)*theta*n) at small noise rates, where theta = log^2(1/alpha)/(4*k*log q).",
+          "Theorem_21_2_Corollary_21_3": "Conditional result: any linear-in-gates reduction improving the SVP/SIVP exponent (theta < 2 or theta < 1/2) implies QuasiPolynomialTime quantum algorithms for SVP/SIVP."
+        },
+        "why_irrelevant_to_rsa2048": [
+          "Structural quantum reductions and equivalences linking LWE, SIVP, SVP, and Regev PKE.",
+          "Contains zero factoring algorithms and zero classical or AI/RL lattice solvers."
+        ]
+      },
+      {
+        "paper": "Paper 4: Public-key encryption from GapSVP within O~(n), classically: an adaptive reduction to decision LWE in dimension kn with exponential modulus",
+        "lean_files": [
+          "lattices/PaperDefs/P04.lean"
+        ],
+        "formalized_theorems": {
+          "Theorem_1_2_1_3": "Classical adaptive reduction from GapSVP within O~(k*n*alpha^(-1/k)) and nd_min within O~(k*sqrt(n)*alpha^(-1/k)) to decision LWE_(kn,m,q,alpha) with q >= 2^(n/2)/alpha.",
+          "Corollary_1_4a_1_4b": "Regev's encryption in dimension kn with modulus 2^n is IND-CPA secure against classical PPT adversaries assuming GapSVP is hard within n^(1+1/k+o(1)) (fixed k) or n*(ln n)^(3/2+delta) (k = Theta(ln n / ln ln n)).",
+          "Corollary_8_3_Abstract_polynomialModuli": "Decision LWE in dimension Theta(n^2 ln n / ln ln n) with polynomial moduli is classically at least as hard as GapSVP within n*(ln n)^(3/2+delta)."
+        },
+        "why_irrelevant_to_rsa2048": [
+          "A classical security / hardness proof establishing that breaking Regev PKE or polynomial-modulus LWE is at least as hard as worst-case O~(n)-GapSVP.",
+          "Proves cryptographic hardness rather than attacking any cryptosystem; completely unrelated to integer factorization or RSA-2048."
+        ]
+      }
+    ],
+    "four_independent_barriers_against_rumor": [
+      "1. Problem mismatch: Papers 1-4 study lattice problems (Module-LWE, Module-SIS, NTRU, GapSVP, SIVP, LIP), not integer factorization.",
+      "2. Model & scale mismatch: Paper 1's algorithms are quantum (not classical AI) with galactic quasi-polynomial complexity requiring n >= 2^29..2^30 for ML-KEM/ML-DSA families.",
+      "3. Direction of reductions: Papers 2-4 are complexity reductions and classical hardness proofs (Paper 4 proves LWE/Regev IND-CPA security from GapSVP), not attacks.",
+      "4. Fundamental Schnorr barrier: Even if an O(1) exact SVP/CVP oracle existed, Minkowski's determinant bound + Stirling's bound on prod p_i force Schnorr's smooth-relation yield to L_N[1/2] (2^146.4 asymptotic / >= 2^104.5 oracle calls at RSA-2048), strictly slower than GNFS L_N[1/3]."
+    ]
+  }
+}

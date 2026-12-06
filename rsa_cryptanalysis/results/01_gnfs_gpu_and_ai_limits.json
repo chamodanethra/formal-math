@@ -1,0 +1,515 @@
+{
+  "module": "01_gnfs_gpu_and_ai_limits",
+  "seed": 42,
+  "elapsed_sec": 6.598,
+  "task_1_dickman_de_bruijn": {
+    "domain": [
+      0,
+      30
+    ],
+    "method": "Chebyshev-Gauss-Lobatto (N=44/interval) Volterra quadrature + scipy.integrate.quad cross-check",
+    "max_ode_relative_residual": 2.1755245712361917e-13,
+    "max_tabulated_relative_error_2_to_10": 1.068233079897085e-13,
+    "verification_rho_2_to_10": [
+      {
+        "u": 2,
+        "computed_rho": 0.3068528194400547,
+        "tabulated_rho": 0.3068528194400547,
+        "abs_error": 0.0,
+        "rel_error": 0.0,
+        "scipy_quad_crosscheck": 0.3068528194400547,
+        "quad_rel_diff": 0.0
+      },
+      {
+        "u": 3,
+        "computed_rho": 0.04860838829113148,
+        "tabulated_rho": 0.0486083882911316,
+        "abs_error": 1.1796119636642288e-16,
+        "rel_error": 2.4267662540036206e-15,
+        "scipy_quad_crosscheck": 0.04860838829113162,
+        "quad_rel_diff": 2.8550191223572077e-15
+      },
+      {
+        "u": 4,
+        "computed_rho": 0.004910925647760828,
+        "tabulated_rho": 0.0049109256477608,
+        "abs_error": 2.7755575615628914e-17,
+        "rel_error": 5.651801229832186e-15,
+        "scipy_quad_crosscheck": 0.004910925647760818,
+        "quad_rel_diff": 1.9428066727548028e-15
+      },
+      {
+        "u": 5,
+        "computed_rho": 0.0003547247004560379,
+        "tabulated_rho": 0.000354724700456,
+        "abs_error": 3.789286592836838e-17,
+        "rel_error": 1.068233079897085e-13
+      },
+      {
+        "u": 6,
+        "computed_rho": 1.964969635395516e-05,
+        "tabulated_rho": 1.96496963539554e-05,
+        "abs_error": 2.371692252312041e-19,
+        "rel_error": 1.2069867185681114e-14
+      },
+      {
+        "u": 7,
+        "computed_rho": 8.745669953293819e-07,
+        "tabulated_rho": 8.745669953294e-07,
+        "abs_error": 1.810532924756067e-20,
+        "rel_error": 2.0702049521936757e-14
+      },
+      {
+        "u": 8,
+        "computed_rho": 3.232069304226075e-08,
+        "tabulated_rho": 3.2320693042261e-08,
+        "abs_error": 2.514629062161204e-22,
+        "rel_error": 7.780244869357209e-15
+      },
+      {
+        "u": 9,
+        "computed_rho": 1.0162482827378277e-09,
+        "tabulated_rho": 1.0162482827378e-09,
+        "abs_error": 2.771055052052643e-23,
+        "rel_error": 2.7267500463443307e-14
+      },
+      {
+        "u": 10,
+        "computed_rho": 2.7701718377259094e-11,
+        "tabulated_rho": 2.770171837726e-11,
+        "abs_error": 9.04728794979874e-25,
+        "rel_error": 3.265966329809182e-14,
+        "scipy_quad_crosscheck": 2.77017183772591e-11,
+        "quad_rel_diff": 2.33283309272092e-16
+      }
+    ],
+    "selected_values": {
+      "1": 1.0,
+      "2": 0.3068528194400547,
+      "5": 0.0003547247004560379,
+      "10": 2.7701718377259094e-11,
+      "15": 7.589908004297732e-20,
+      "20": 2.4617828287647048e-29,
+      "25": 1.6658044236714017e-39,
+      "30": 3.269044325081375e-50
+    }
+  },
+  "task_2_gnfs_gpu_scaling": {
+    "gnfs_constant_c": 1.9229994270765445,
+    "calibration_records": {
+      "rsa260_862b_gpu_yr": 13.5,
+      "rsa896_896b_gpu_yr": 30.0,
+      "empirical_ratio_896_over_862": 2.2222,
+      "theoretical_L_ratio_896_over_862": 2.5919,
+      "dickman_ratio_896_over_862": 2.4033,
+      "relative_agreement_pct": 14.26
+    },
+    "assumptions": {
+      "sparse_matrix_bytes_per_row": 800,
+      "gpu_power_watts": 700,
+      "gpu_hourly_cost_usd": 2.0
+    },
+    "bit_length_table": [
+      {
+        "bits": 512,
+        "d_asymp": 5.66,
+        "d_opt": 5,
+        "log2_B_opt": 30.5,
+        "log2_matrix_dim_M": 27.1,
+        "matrix_dim_M_sci": "1.437e+8",
+        "matrix_memory_exabytes": 1.1492368683259669e-07,
+        "matrix_memory_tb": 0.11492368683259668,
+        "u_r": 3.706,
+        "u_a": 7.34,
+        "log2_W_dickman": 55.944,
+        "log2_L_N_gnfs": 63.929,
+        "proj_gpu_yr_L_calib": 0.00012004730158709882,
+        "proj_gpu_yr_dickman_calib": 0.0002044294400831823,
+        "energy_mwh_L_calib": 0.73613005333209,
+        "cost_usd_L_calib": 2.1032287238059713
+      },
+      {
+        "bits": 768,
+        "d_asymp": 6.336,
+        "d_opt": 5,
+        "log2_B_opt": 36.75,
+        "log2_matrix_dim_M": 33.08,
+        "matrix_dim_M_sci": "9.074e+9",
+        "matrix_memory_exabytes": 7.259212651871563e-06,
+        "matrix_memory_tb": 7.259212651871563,
+        "u_r": 4.4,
+        "u_a": 8.068,
+        "log2_W_dickman": 67.919,
+        "log2_L_N_gnfs": 76.512,
+        "proj_gpu_yr_L_calib": 0.7365679843758569,
+        "proj_gpu_yr_dickman_calib": 0.822957935258923,
+        "energy_mwh_L_calib": 4516.634880192754,
+        "cost_usd_L_calib": 12904.671086265012
+      },
+      {
+        "bits": 795,
+        "d_asymp": 6.398,
+        "d_opt": 5,
+        "log2_B_opt": 37.25,
+        "log2_matrix_dim_M": 33.56,
+        "matrix_dim_M_sci": "1.266e+10",
+        "matrix_memory_exabytes": 1.012827729336102e-05,
+        "matrix_memory_tb": 10.12827729336102,
+        "u_r": 4.478,
+        "u_a": 8.164,
+        "log2_W_dickman": 69.084,
+        "log2_L_N_gnfs": 77.682,
+        "proj_gpu_yr_L_calib": 1.6573641207443865,
+        "proj_gpu_yr_dickman_calib": 1.8453450413133803,
+        "energy_mwh_L_calib": 10162.95678840458,
+        "cost_usd_L_calib": 29037.019395441654
+      },
+      {
+        "bits": 829,
+        "d_asymp": 6.474,
+        "d_opt": 5,
+        "log2_B_opt": 38.0,
+        "log2_matrix_dim_M": 34.28,
+        "matrix_dim_M_sci": "2.087e+10",
+        "matrix_memory_exabytes": 1.6697473397812446e-05,
+        "matrix_memory_tb": 16.697473397812445,
+        "u_r": 4.558,
+        "u_a": 8.246,
+        "log2_W_dickman": 70.516,
+        "log2_L_N_gnfs": 79.122,
+        "proj_gpu_yr_L_calib": 4.496774676716674,
+        "proj_gpu_yr_dickman_calib": 4.979119343934163,
+        "energy_mwh_L_calib": 27574.222317626645,
+        "cost_usd_L_calib": 78783.49233607613
+      },
+      {
+        "bits": 862,
+        "d_asymp": 6.545,
+        "d_opt": 6,
+        "log2_B_opt": 38.75,
+        "log2_matrix_dim_M": 35.0,
+        "matrix_dim_M_sci": "3.442e+10",
+        "matrix_memory_exabytes": 2.7538174447099872e-05,
+        "matrix_memory_tb": 27.538174447099873,
+        "u_r": 4.098,
+        "u_a": 8.702,
+        "log2_W_dickman": 71.842,
+        "log2_L_N_gnfs": 80.486,
+        "proj_gpu_yr_L_calib": 11.57460131294205,
+        "proj_gpu_yr_dickman_calib": 12.482981020672863,
+        "energy_mwh_L_calib": 70975.45525096066,
+        "cost_usd_L_calib": 202787.0150027447
+      },
+      {
+        "bits": 896,
+        "d_asymp": 6.617,
+        "d_opt": 6,
+        "log2_B_opt": 39.5,
+        "log2_matrix_dim_M": 35.72,
+        "matrix_dim_M_sci": "5.679e+10",
+        "matrix_memory_exabytes": 4.543413401462844e-05,
+        "matrix_memory_tb": 45.43413401462844,
+        "u_r": 4.159,
+        "u_a": 8.75,
+        "log2_W_dickman": 73.107,
+        "log2_L_N_gnfs": 81.86,
+        "proj_gpu_yr_L_calib": 30.0,
+        "proj_gpu_yr_dickman_calib": 30.0,
+        "energy_mwh_L_calib": 183960.0,
+        "cost_usd_L_calib": 525600.0
+      },
+      {
+        "bits": 1024,
+        "d_asymp": 6.871,
+        "d_opt": 6,
+        "log2_B_opt": 41.75,
+        "log2_matrix_dim_M": 37.9,
+        "matrix_dim_M_sci": "2.556e+11",
+        "matrix_memory_exabytes": 0.00020447506775092143,
+        "matrix_memory_tb": 204.47506775092143,
+        "u_r": 4.429,
+        "u_a": 9.055,
+        "log2_W_dickman": 77.715,
+        "log2_L_N_gnfs": 86.766,
+        "proj_gpu_yr_L_calib": 899.4445889975323,
+        "proj_gpu_yr_dickman_calib": 731.5895185630914,
+        "energy_mwh_L_calib": 5515394.219732868,
+        "cost_usd_L_calib": 15758269.199236766
+      },
+      {
+        "bits": 1536,
+        "d_asymp": 7.71,
+        "d_opt": 7,
+        "log2_B_opt": 50.25,
+        "log2_matrix_dim_M": 46.13,
+        "matrix_dim_M_sci": "7.688e+13",
+        "matrix_memory_exabytes": 0.06150575268902929,
+        "matrix_memory_tb": 61505.75268902929,
+        "u_r": 4.75,
+        "u_a": 10.324,
+        "log2_W_dickman": 93.927,
+        "log2_L_N_gnfs": 103.371,
+        "proj_gpu_yr_L_calib": 89655614.47762026,
+        "proj_gpu_yr_dickman_calib": 55534870.62230847,
+        "energy_mwh_L_calib": 549768227976.7675,
+        "cost_usd_L_calib": 1570766365647.907
+      },
+      {
+        "bits": 2048,
+        "d_asymp": 8.372,
+        "d_opt": 7,
+        "log2_B_opt": 56.75,
+        "log2_matrix_dim_M": 52.45,
+        "matrix_dim_M_sci": "6.162e+15",
+        "matrix_memory_exabytes": 4.929250732821077,
+        "matrix_memory_tb": 4929250.732821077,
+        "u_r": 5.451,
+        "u_a": 11.089,
+        "log2_W_dickman": 107.042,
+        "log2_L_N_gnfs": 116.884,
+        "proj_gpu_yr_L_calib": 1048083352605.6095,
+        "proj_gpu_yr_dickman_calib": 492690465099.5355,
+        "energy_mwh_L_calib": 6426847118177597.0,
+        "cost_usd_L_calib": 1.836242033765028e+16
+      },
+      {
+        "bits": 3072,
+        "d_asymp": 9.411,
+        "d_opt": 8,
+        "log2_B_opt": 67.75,
+        "log2_matrix_dim_M": 63.2,
+        "matrix_dim_M_sci": "1.057e+19",
+        "matrix_memory_exabytes": 8456.047781127714,
+        "matrix_memory_tb": 8456047781.127714,
+        "u_r": 5.984,
+        "u_a": 12.604,
+        "log2_W_dickman": 128.541,
+        "log2_L_N_gnfs": 138.736,
+        "proj_gpu_yr_L_calib": 3.9673753267562327e+18,
+        "proj_gpu_yr_dickman_calib": 1.4602191320884518e+18,
+        "energy_mwh_L_calib": 2.4327945503669217e+22,
+        "cost_usd_L_calib": 6.95084157247692e+22
+      },
+      {
+        "bits": 4096,
+        "d_asymp": 10.232,
+        "d_opt": 9,
+        "log2_B_opt": 75.0,
+        "log2_matrix_dim_M": 70.3,
+        "matrix_dim_M_sci": "1.453e+21",
+        "matrix_memory_exabytes": 1162740.8565071027,
+        "matrix_memory_tb": 1162740856507.1028,
+        "u_r": 6.441,
+        "u_a": 14.276,
+        "log2_W_dickman": 146.999,
+        "log2_L_N_gnfs": 156.497,
+        "proj_gpu_yr_L_calib": 8.812457612975976e+23,
+        "proj_gpu_yr_dickman_calib": 5.258110326758051e+23,
+        "energy_mwh_L_calib": 5.403799008276869e+27,
+        "cost_usd_L_calib": 1.543942573793391e+28
+      }
+    ],
+    "rsa_1024_projection": {
+      "bits": 1024,
+      "d_opt": 6,
+      "log2_B_opt": 41.75,
+      "log2_matrix_dim_M": 37.9,
+      "matrix_dim_M_sci": "2.556e+11",
+      "matrix_memory_tb": 204.47506775092143,
+      "matrix_memory_exabytes": 0.00020447506775092143,
+      "gpu_years_L_calib_from_rsa896": 899.4445889975323,
+      "gpu_years_dickman_calib_from_rsa896": 731.5895185630914,
+      "days_on_10k_gpus_L_calib": 32.852213613134865,
+      "days_on_50k_gpus_L_calib": 6.570442722626973,
+      "energy_gwh_L_calib": 5515.394219732868,
+      "energy_joules_L_calib": 1.9855419191038324e+16,
+      "cost_usd_L_calib": 15758269.199236766
+    },
+    "rsa_2048_projection": {
+      "bits": 2048,
+      "d_opt": 7,
+      "log2_B_opt": 56.75,
+      "log2_matrix_dim_M": 52.45,
+      "matrix_dim_M_sci": "6.162e+15",
+      "matrix_memory_tb": 4929250.732821077,
+      "matrix_memory_exabytes": 4.929250732821077,
+      "gpu_years_L_calib_from_rsa896": 1048083352605.6095,
+      "gpu_years_dickman_calib_from_rsa896": 492690465099.5355,
+      "days_on_10k_gpus_L_calib": 38281244453.91988,
+      "days_on_50k_gpus_L_calib": 7656248890.783977,
+      "energy_gwh_L_calib": 6426847118177.597,
+      "energy_joules_L_calib": 2.3136649625439348e+25,
+      "cost_usd_L_calib": 1.836242033765028e+16
+    }
+  },
+  "task_3_qs_poly_and_ai_barrier": {
+    "mini_quadratic_sieve_factors": [
+      {
+        "bits": 44,
+        "N": 13506895156591,
+        "factors": [
+          3250631,
+          4155161
+        ],
+        "verified": true,
+        "fb_size": 86,
+        "relations": 106,
+        "elapsed_sec": 0.0031
+      },
+      {
+        "bits": 50,
+        "N": 918338073849167,
+        "factors": [
+          28202249,
+          32562583
+        ],
+        "verified": true,
+        "fb_size": 146,
+        "relations": 166,
+        "elapsed_sec": 0.0077
+      },
+      {
+        "bits": 56,
+        "N": 57403859420053121,
+        "factors": [
+          225288667,
+          254801363
+        ],
+        "verified": true,
+        "fb_size": 234,
+        "relations": 254,
+        "elapsed_sec": 0.0137
+      }
+    ],
+    "gnfs_poly_optimizer_2048b": {
+      "modulus_bits": 2048,
+      "degree": 6,
+      "baseline_monic_base_m": {
+        "m_bits": 342,
+        "coeff_bit_lengths": [
+          339,
+          339,
+          341,
+          337,
+          340,
+          1,
+          1
+        ],
+        "alpha": 0.5091,
+        "murphy_E": 2.0577021731138505e-18
+      },
+      "optimized_tilt": {
+        "a_d": 30,
+        "k1": -1,
+        "k0": 6,
+        "m_bits": 341,
+        "coeff_bit_lengths": [
+          344,
+          341,
+          340,
+          338,
+          338,
+          1,
+          5
+        ],
+        "alpha": -2.2331,
+        "murphy_E": 3.2930217467335992e-18,
+        "poly_eval_m_equals_N": true
+      },
+      "alpha_improvement": -2.7422,
+      "E_ratio_improvement": 1.6003393444204717
+    },
+    "ai_snfs_barrier_proof": {
+      "hadamard_sylvester_bound": "Res(f, g) = k*N implies ||f||_inf * ||g||_inf^d >= N / C_d, forcing M_f * M_g^d >= Omega(N)",
+      "gnfs_c": 1.922999,
+      "snfs_c": 1.526286,
+      "log2_ops_2048b_gnfs": 116.88,
+      "log2_ops_2048b_snfs_oracle_floor": 92.77,
+      "snfs_2048b_ops_approx": "2^92.8 (~2^93)",
+      "alpha_theoretical_floor_d6_p10k": -39.81,
+      "sparse_snfs_cunningham_log2_count": 109,
+      "sparse_snfs_cunningham_log2_density": -1938,
+      "sparse_snfs_density_below_2_minus_1900": true,
+      "general_sparse_monic_d6_log2_density": -1651.7,
+      "general_sparse_ax_minus_b_d6_log2_density": -1310.3
+    }
+  },
+  "task_4_sklearn_ml_limits": {
+    "exp_a_smoothness_prediction": {
+      "smoothness_bound_B": 700,
+      "sieve_cutoff_prime": 31,
+      "n_samples": 12000,
+      "raw_positive_count": 595,
+      "raw_roc_auc": 0.7425,
+      "post_sieve_positive_count": 170,
+      "post_sieve_conditioned_roc_auc": 0.4845,
+      "interpretation": "Conditioning out small-prime sieve divisibility eliminates all learnable signal (ROC-AUC -> ~0.50)."
+    },
+    "exp_b_middle_prime_bit_prediction": {
+      "n_samples_per_bitlength": 3000,
+      "bit_length_sweep": [
+        {
+          "N_bits": 24,
+          "p_bits": 12,
+          "middle_bit_index": 6,
+          "middle_bit_acc": 0.52,
+          "middle_bit_roc_auc": 0.5247,
+          "msb_minus_1_bit_index": 10,
+          "msb_minus_1_acc": 0.9344,
+          "msb_minus_1_roc_auc": 0.9857
+        },
+        {
+          "N_bits": 32,
+          "p_bits": 16,
+          "middle_bit_index": 8,
+          "middle_bit_acc": 0.5111,
+          "middle_bit_roc_auc": 0.5102,
+          "msb_minus_1_bit_index": 14,
+          "msb_minus_1_acc": 0.9156,
+          "msb_minus_1_roc_auc": 0.978
+        },
+        {
+          "N_bits": 40,
+          "p_bits": 20,
+          "middle_bit_index": 10,
+          "middle_bit_acc": 0.5322,
+          "middle_bit_roc_auc": 0.507,
+          "msb_minus_1_bit_index": 18,
+          "msb_minus_1_acc": 0.91,
+          "msb_minus_1_roc_auc": 0.9714
+        },
+        {
+          "N_bits": 48,
+          "p_bits": 24,
+          "middle_bit_index": 12,
+          "middle_bit_acc": 0.4667,
+          "middle_bit_roc_auc": 0.4751,
+          "msb_minus_1_bit_index": 22,
+          "msb_minus_1_acc": 0.9244,
+          "msb_minus_1_roc_auc": 0.9775
+        },
+        {
+          "N_bits": 56,
+          "p_bits": 28,
+          "middle_bit_index": 14,
+          "middle_bit_acc": 0.5044,
+          "middle_bit_roc_auc": 0.5128,
+          "msb_minus_1_bit_index": 26,
+          "msb_minus_1_acc": 0.9233,
+          "msb_minus_1_roc_auc": 0.9755
+        },
+        {
+          "N_bits": 64,
+          "p_bits": 32,
+          "middle_bit_index": 16,
+          "middle_bit_acc": 0.4989,
+          "middle_bit_roc_auc": 0.4994,
+          "msb_minus_1_bit_index": 30,
+          "msb_minus_1_acc": 0.9311,
+          "msb_minus_1_roc_auc": 0.9812
+        }
+      ],
+      "interpretation": "Carry propagation in p*q diffuses middle bits of p to ~0.50 random guessing, while magnitude ordering p<q leaves MSB-1 > 0.90."
+    }
+  }
+}

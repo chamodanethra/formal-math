@@ -1,0 +1,776 @@
+{
+  "module": "05_quantum_hndl_and_pqc_urgency",
+  "status": "PASSED",
+  "elapsed_sec": 0.009,
+  "seed": 42,
+  "proof1_classical_rsa1024_collapse": {
+    "calibration_records_sept_2026": {
+      "RSA-260_862b_gpu_yr": 13.5,
+      "RSA-896_896b_gpu_yr": 30.0,
+      "empirical_ratio_896_over_862": 2.2222,
+      "theoretical_gnfs_ratio_896_over_862": 2.5904,
+      "empirical_log_slope_alpha": 0.8389
+    },
+    "rsa_1024_projections": {
+      "gnfs_ratio_1024_over_896": 29.992,
+      "theoretical_gnfs_baseline": {
+        "gpu_years": 899.75,
+        "gpu_hours": 7887214.0,
+        "clusters": {
+          "10000_gpus": {
+            "gpus": 10000,
+            "wall_clock_days": 32.86,
+            "wall_clock_hours": 788.7
+          },
+          "25000_gpus": {
+            "gpus": 25000,
+            "wall_clock_days": 13.15,
+            "wall_clock_hours": 315.5
+          },
+          "50000_gpus": {
+            "gpus": 50000,
+            "wall_clock_days": 6.57,
+            "wall_clock_hours": 157.7
+          }
+        },
+        "cost_usd": {
+          "owned_amortized_0_80": 6309771.0,
+          "reserved_spot_1_50": 11830821.0,
+          "ondemand_cloud_2_50": 19718035.0
+        }
+      },
+      "empirical_slope_fit": {
+        "gpu_years": 520.26,
+        "gpu_hours": 4560577.0,
+        "clusters": {
+          "10000_gpus": {
+            "gpus": 10000,
+            "wall_clock_days": 19.0,
+            "wall_clock_hours": 456.1
+          },
+          "25000_gpus": {
+            "gpus": 25000,
+            "wall_clock_days": 7.6,
+            "wall_clock_hours": 182.4
+          },
+          "50000_gpus": {
+            "gpus": 50000,
+            "wall_clock_days": 3.8,
+            "wall_clock_hours": 91.2
+          }
+        },
+        "cost_usd": {
+          "owned_amortized_0_80": 3648462.0,
+          "reserved_spot_1_50": 6840866.0,
+          "ondemand_cloud_2_50": 11401443.0
+        }
+      },
+      "conservative_la_memory_wall_1_5x": {
+        "gpu_years": 1349.63,
+        "gpu_hours": 11830821.0,
+        "clusters": {
+          "10000_gpus": {
+            "gpus": 10000,
+            "wall_clock_days": 49.3,
+            "wall_clock_hours": 1183.1
+          },
+          "25000_gpus": {
+            "gpus": 25000,
+            "wall_clock_days": 19.72,
+            "wall_clock_hours": 473.2
+          },
+          "50000_gpus": {
+            "gpus": 50000,
+            "wall_clock_days": 9.86,
+            "wall_clock_hours": 236.6
+          }
+        },
+        "cost_usd": {
+          "owned_amortized_0_80": 9464657.0,
+          "reserved_spot_1_50": 17746231.0,
+          "ondemand_cloud_2_50": 29577052.0
+        }
+      }
+    },
+    "rsa_2048_classical_contrast": {
+      "gnfs_ratio_2048_over_896": 34941000000.0,
+      "projected_gpu_years": 1048200000000.0,
+      "log2_gpu_years": 39.93,
+      "cost_usd_at_1_50_per_gpu_hr": 1.3783e+16,
+      "ratio_rsa2048_over_rsa1024": 1165000000.0
+    },
+    "bit_length_ladder": [
+      {
+        "bits": 768,
+        "log2_L_N": 76.51,
+        "gnfs_ratio_vs_896": 0.0246,
+        "projected_gpu_years": 0.74
+      },
+      {
+        "bits": 795,
+        "log2_L_N": 77.68,
+        "gnfs_ratio_vs_896": 0.0553,
+        "projected_gpu_years": 1.66
+      },
+      {
+        "bits": 829,
+        "log2_L_N": 79.12,
+        "gnfs_ratio_vs_896": 0.15,
+        "projected_gpu_years": 4.5
+      },
+      {
+        "bits": 862,
+        "log2_L_N": 80.49,
+        "gnfs_ratio_vs_896": 0.386,
+        "projected_gpu_years": 11.58
+      },
+      {
+        "bits": 896,
+        "log2_L_N": 81.86,
+        "gnfs_ratio_vs_896": 1.0,
+        "projected_gpu_years": 30.0
+      },
+      {
+        "bits": 1024,
+        "log2_L_N": 86.77,
+        "gnfs_ratio_vs_896": 29.9917,
+        "projected_gpu_years": 899.75
+      },
+      {
+        "bits": 1536,
+        "log2_L_N": 103.37,
+        "gnfs_ratio_vs_896": 2989300.0,
+        "projected_gpu_years": 89679000.0
+      },
+      {
+        "bits": 2048,
+        "log2_L_N": 116.88,
+        "gnfs_ratio_vs_896": 34941000000.0,
+        "projected_gpu_years": 1048200000000.0
+      },
+      {
+        "bits": 3072,
+        "log2_L_N": 138.74,
+        "gnfs_ratio_vs_896": 1.3231e+17,
+        "projected_gpu_years": 3.9692e+18
+      },
+      {
+        "bits": 4096,
+        "log2_L_N": 156.5,
+        "gnfs_ratio_vs_896": 2.9381e+22,
+        "projected_gpu_years": 8.8144e+23
+      }
+    ],
+    "conclusion": "RSA-1024 collapses to ~900 GPU-yr (32.9 days on 10k GPUs, 6.6 days on 50k GPUs; $6.3M-$19.7M) post-RSA-896, making legacy 1024-bit moduli immediately breakable; uniform RSA-2048 remains 1.05e12 GPU-yr classically infeasible."
+  },
+  "proof2_shor_circuit_compression": {
+    "milestones": [
+      {
+        "id": "fowler_2012",
+        "year": 2012.8,
+        "label": "Fowler et al. (2012) Baseline Surface Code",
+        "architecture": "2D Surface Code + standard magic-state distillation (2n+O(1) mod-exp)",
+        "physical_error_rate": 0.001,
+        "physical_qubits": 1000000000,
+        "logical_qubits": 4096,
+        "toffoli_count": 40000000000.0,
+        "runtime_hours": 26.7,
+        "runtime_days": 1.11,
+        "shots_required": 1,
+        "notes": "Pioneering fault-tolerant surface-code baseline (~10^9 physical qubits, ~1 day).",
+        "space_time_qubit_hours": 26700000000.0,
+        "phys_per_logical_ratio": 244140.6,
+        "phys_compression_vs_2012": 1.0,
+        "volume_compression_vs_2012": 1.0
+      },
+      {
+        "id": "gidney_ekera_2021",
+        "year": 2021.3,
+        "label": "Gidney & Ekera (2021) Windowed Surface Code",
+        "architecture": "2D Surface Code + windowed arithmetic + coset rep + CCZ distillation",
+        "physical_error_rate": 0.001,
+        "physical_qubits": 20000000,
+        "logical_qubits": 6189,
+        "toffoli_count": 2700000000.0,
+        "runtime_hours": 8.0,
+        "runtime_days": 0.333,
+        "shots_required": 1,
+        "notes": "Landmark 50x physical qubit reduction (20M physical qubits, 2.7e9 Toffolis, 8h).",
+        "space_time_qubit_hours": 160000000.0,
+        "phys_per_logical_ratio": 3231.5,
+        "phys_compression_vs_2012": 50.0,
+        "volume_compression_vs_2012": 166.9
+      },
+      {
+        "id": "chevignard_et_al_2024",
+        "year": 2024.2,
+        "label": "Chevignard-Fouque-Schrottenloher (2024/2025) RNS",
+        "architecture": "Eker\u00e5-H\u00e5stad + RNS + May-Schlieper truncation (n/2 + o(n) logical qubits)",
+        "physical_error_rate": 0.001,
+        "physical_qubits": 4500000,
+        "logical_qubits": 1730,
+        "toffoli_count": 10000000000.0,
+        "runtime_hours": 360.0,
+        "runtime_days": 15.0,
+        "shots_required": 40,
+        "notes": "Shrank logical footprint to 1,730 qubits via RNS truncation (~40 multi-shot runs).",
+        "space_time_qubit_hours": 1620000000.0,
+        "phys_per_logical_ratio": 2601.2,
+        "phys_compression_vs_2012": 222.2,
+        "volume_compression_vs_2012": 16.5
+      },
+      {
+        "id": "gidney_2025_cultivation",
+        "year": 2025.4,
+        "label": "Gidney (May 2025) Cultivation + Yoked Surface Codes",
+        "architecture": "Yoked surface codes + Magic-State Cultivation + approximate RNS",
+        "physical_error_rate": 0.001,
+        "physical_qubits": 980000,
+        "logical_qubits": 1399,
+        "toffoli_count": 6500000000.0,
+        "runtime_hours": 120.0,
+        "runtime_days": 5.0,
+        "shots_required": 1,
+        "notes": "Broke the 1M noisy-qubit barrier (<1M physical qubits, ~1,399 logical qubits, ~5 days).",
+        "space_time_qubit_hours": 117600000.0,
+        "phys_per_logical_ratio": 700.5,
+        "phys_compression_vs_2012": 1020.4,
+        "volume_compression_vs_2012": 227.0
+      },
+      {
+        "id": "pinnacle_qldpc_2026",
+        "year": 2026.1,
+        "label": "Pinnacle qLDPC (Feb 2026, arXiv:2602.11457)",
+        "architecture": "High-rate bivariate-bicycle qLDPC + cultivation + 10us real-time decoding",
+        "physical_error_rate": 0.001,
+        "physical_qubits": 95000,
+        "logical_qubits": 1399,
+        "toffoli_count": 6500000000.0,
+        "runtime_hours": 672.0,
+        "runtime_days": 28.0,
+        "shots_required": 1,
+        "notes": "10x qLDPC encoding-rate leap drops RSA-2048 below 100k physical qubits.",
+        "space_time_qubit_hours": 63840000.0,
+        "phys_per_logical_ratio": 67.9,
+        "phys_compression_vs_2012": 10526.3,
+        "volume_compression_vs_2012": 418.2
+      },
+      {
+        "id": "ai_sub_billion_qldpc_2026",
+        "year": 2026.9,
+        "label": "AI-Synthesized Sub-Billion Toffoli + qLDPC + Cultivation (Dec 2026 Model)",
+        "architecture": "AI/RL ZX-calculus Toffoli compression + Magic-State Cultivation + qLDPC",
+        "physical_error_rate": 0.001,
+        "physical_qubits": 88000,
+        "logical_qubits": 1180,
+        "toffoli_count": 750000000.0,
+        "runtime_hours": 168.0,
+        "runtime_days": 7.0,
+        "shots_required": 1,
+        "notes": "Sub-billion Toffoli synthesis (~3.6x below GE21) + cultivation + neural qLDPC decoding.",
+        "space_time_qubit_hours": 14784000.0,
+        "phys_per_logical_ratio": 74.6,
+        "phys_compression_vs_2012": 11363.6,
+        "volume_compression_vs_2012": 1806.0
+      }
+    ],
+    "compression_trajectory_fit": {
+      "log10_slope_per_year": -0.2792,
+      "r_squared": 0.9076,
+      "physical_qubit_halving_time_years": 1.08,
+      "years_per_10x_reduction": 3.58,
+      "cumulative_physical_qubit_compression_2012_to_2026": 11363.6,
+      "compression_2021_to_2026": 227.3
+    },
+    "ai_acceleration_vectors": {
+      "zx_calculus_and_rl_toffoli_synthesis": "RL/ZX-calculus peephole optimization compresses modular arithmetic Toffolis from 2.7e9 (GE21) into the sub-billion (~7.5e8) regime.",
+      "magic_state_cultivation": "Replaces multi-level 15-to-1 distillation factories with compact post-selected cultivation patches (~10x factory footprint reduction).",
+      "qldpc_and_neural_decoding": "Bivariate-bicycle qLDPC codes deliver ~10x encoding rate over 2D surface codes, paired with neural syndrome decoders meeting the 10us real-time reaction window.",
+      "contrast_with_classical_ai": "Classical AI cannot escape Dickman rho(u) or L_N[1/3], whereas AI circuit synthesis and neural QEC decoding directly shrink Shor physical qubit requirements by >10^4x."
+    },
+    "parametric_architecture_check": [
+      {
+        "regime": "SurfaceCode_Distillation_GE21",
+        "logical_qubits": 6189,
+        "toffoli_count": 2700000000.0,
+        "effective_phys_per_logical": 3231.5,
+        "effective_toffoli_cycle_us": 10.67,
+        "modeled_physical_qubits": 19999754,
+        "modeled_runtime_hours": 8.0,
+        "modeled_runtime_days": 0.33
+      },
+      {
+        "regime": "Cultivation_Yoked_Gidney25",
+        "logical_qubits": 1399,
+        "toffoli_count": 6500000000.0,
+        "effective_phys_per_logical": 700.5,
+        "effective_toffoli_cycle_us": 66.46,
+        "modeled_physical_qubits": 980000,
+        "modeled_runtime_hours": 120.0,
+        "modeled_runtime_days": 5.0
+      },
+      {
+        "regime": "qLDPC_10x_Pinnacle26",
+        "logical_qubits": 1399,
+        "toffoli_count": 6500000000.0,
+        "effective_phys_per_logical": 67.9,
+        "effective_toffoli_cycle_us": 372.18,
+        "modeled_physical_qubits": 94992,
+        "modeled_runtime_hours": 671.99,
+        "modeled_runtime_days": 28.0
+      },
+      {
+        "regime": "AI_SubBillion_qLDPC_2026_seq",
+        "logical_qubits": 1180,
+        "toffoli_count": 750000000.0,
+        "effective_phys_per_logical": 74.6,
+        "effective_toffoli_cycle_us": 372.18,
+        "modeled_physical_qubits": 88028,
+        "modeled_runtime_hours": 77.54,
+        "modeled_runtime_days": 3.23
+      },
+      {
+        "regime": "AI_SubBillion_qLDPC_2026_opt",
+        "logical_qubits": 1180,
+        "toffoli_count": 750000000.0,
+        "effective_phys_per_logical": 74.6,
+        "effective_toffoli_cycle_us": 100.0,
+        "modeled_physical_qubits": 88028,
+        "modeled_runtime_hours": 20.83,
+        "modeled_runtime_days": 0.87
+      }
+    ]
+  },
+  "proof3_mosca_hndl_risk_matrix": {
+    "reference_date": "December 2026 (t = 0)",
+    "monte_carlo_trials": 100000,
+    "max_mc_vs_analytical_abs_error": 0.00139,
+    "crqc_distributions": {
+      "accelerated_qldpc": {
+        "description": "Post-2026 <100k-qubit qLDPC & AI-compiled Shor trajectory (median 2034.5)",
+        "median_years_post_2026": 7.5,
+        "median_calendar_year": 2034.5,
+        "p10_years": 4.49,
+        "p90_years": 12.52,
+        "mixture_weight": 0.35
+      },
+      "baseline_consensus": {
+        "description": "GRI / Mosca expert consensus trajectory (median 2037.5)",
+        "median_years_post_2026": 10.5,
+        "median_calendar_year": 2037.5,
+        "p10_years": 5.97,
+        "p90_years": 18.45,
+        "mixture_weight": 0.45
+      },
+      "conservative_hardware": {
+        "description": "Hardware-bottleneck delayed CRQC trajectory (median 2041.0)",
+        "median_years_post_2026": 14.0,
+        "median_calendar_year": 2041.0,
+        "p10_years": 8.17,
+        "p90_years": 23.98,
+        "mixture_weight": 0.2
+      }
+    },
+    "composite_summary_stats": {
+      "mean_crqc_years": 11.1,
+      "median_crqc_years": 9.81,
+      "p_crqc_by_2035_z_le_8": 0.3364,
+      "p_crqc_by_2037_z_le_10": 0.5148,
+      "p_crqc_by_2042_z_le_15": 0.8045
+    },
+    "risk_matrix": {
+      "X_3yr": {
+        "shelf_life_x": 3,
+        "sector_profile": "Ephemeral / PCI-Tokens (3y)",
+        "p_today_data_breached_even_if_y0_composite": 0.0049,
+        "migrations": {
+          "Y_3yr": {
+            "migration_years_y": 3,
+            "exposure_horizon_x_plus_y": 6,
+            "target_protection_until_year": 2033.0,
+            "p_breach_accelerated": 0.2885,
+            "p_breach_baseline": 0.1017,
+            "p_breach_conservative": 0.0218,
+            "p_breach_composite_exact": 0.1511,
+            "p_breach_composite_mc": 0.15,
+            "severity": "MODERATE"
+          },
+          "Y_5yr": {
+            "migration_years_y": 5,
+            "exposure_horizon_x_plus_y": 8,
+            "target_protection_until_year": 2035.0,
+            "p_breach_accelerated": 0.5641,
+            "p_breach_baseline": 0.2683,
+            "p_breach_conservative": 0.0914,
+            "p_breach_composite_exact": 0.3364,
+            "p_breach_composite_mc": 0.337,
+            "severity": "ELEVATED"
+          },
+          "Y_7yr": {
+            "migration_years_y": 7,
+            "exposure_horizon_x_plus_y": 10,
+            "target_protection_until_year": 2037.0,
+            "p_breach_accelerated": 0.764,
+            "p_breach_baseline": 0.4559,
+            "p_breach_conservative": 0.2115,
+            "p_breach_composite_exact": 0.5148,
+            "p_breach_composite_mc": 0.5152,
+            "severity": "HIGH_RISK"
+          },
+          "Y_10yr": {
+            "migration_years_y": 10,
+            "exposure_horizon_x_plus_y": 13,
+            "target_protection_until_year": 2040.0,
+            "p_breach_accelerated": 0.9155,
+            "p_breach_baseline": 0.6863,
+            "p_breach_conservative": 0.43,
+            "p_breach_composite_exact": 0.7152,
+            "p_breach_composite_mc": 0.7152,
+            "severity": "HIGH_RISK"
+          }
+        }
+      },
+      "X_5yr": {
+        "shelf_life_x": 5,
+        "sector_profile": "Corporate M&A / Financial (5y)",
+        "p_today_data_breached_even_if_y0_composite": 0.0764,
+        "migrations": {
+          "Y_3yr": {
+            "migration_years_y": 3,
+            "exposure_horizon_x_plus_y": 8,
+            "target_protection_until_year": 2035.0,
+            "p_breach_accelerated": 0.5641,
+            "p_breach_baseline": 0.2683,
+            "p_breach_conservative": 0.0914,
+            "p_breach_composite_exact": 0.3364,
+            "p_breach_composite_mc": 0.337,
+            "severity": "ELEVATED"
+          },
+          "Y_5yr": {
+            "migration_years_y": 5,
+            "exposure_horizon_x_plus_y": 10,
+            "target_protection_until_year": 2037.0,
+            "p_breach_accelerated": 0.764,
+            "p_breach_baseline": 0.4559,
+            "p_breach_conservative": 0.2115,
+            "p_breach_composite_exact": 0.5148,
+            "p_breach_composite_mc": 0.5152,
+            "severity": "HIGH_RISK"
+          },
+          "Y_7yr": {
+            "migration_years_y": 7,
+            "exposure_horizon_x_plus_y": 12,
+            "target_protection_until_year": 2039.0,
+            "p_breach_accelerated": 0.88,
+            "p_breach_baseline": 0.6192,
+            "p_breach_conservative": 0.3568,
+            "p_breach_composite_exact": 0.658,
+            "p_breach_composite_mc": 0.6566,
+            "severity": "HIGH_RISK"
+          },
+          "Y_10yr": {
+            "migration_years_y": 10,
+            "exposure_horizon_x_plus_y": 15,
+            "target_protection_until_year": 2042.0,
+            "p_breach_accelerated": 0.9584,
+            "p_breach_baseline": 0.7912,
+            "p_breach_conservative": 0.5652,
+            "p_breach_composite_exact": 0.8045,
+            "p_breach_composite_mc": 0.8053,
+            "severity": "CRITICAL_ALREADY_COMPROMISED"
+          }
+        }
+      },
+      "X_10yr": {
+        "shelf_life_x": 10,
+        "sector_profile": "Healthcare / Enterprise IP (10y)",
+        "p_today_data_breached_even_if_y0_composite": 0.5148,
+        "migrations": {
+          "Y_3yr": {
+            "migration_years_y": 3,
+            "exposure_horizon_x_plus_y": 13,
+            "target_protection_until_year": 2040.0,
+            "p_breach_accelerated": 0.9155,
+            "p_breach_baseline": 0.6863,
+            "p_breach_conservative": 0.43,
+            "p_breach_composite_exact": 0.7152,
+            "p_breach_composite_mc": 0.7152,
+            "severity": "HIGH_RISK"
+          },
+          "Y_5yr": {
+            "migration_years_y": 5,
+            "exposure_horizon_x_plus_y": 15,
+            "target_protection_until_year": 2042.0,
+            "p_breach_accelerated": 0.9584,
+            "p_breach_baseline": 0.7912,
+            "p_breach_conservative": 0.5652,
+            "p_breach_composite_exact": 0.8045,
+            "p_breach_composite_mc": 0.8053,
+            "severity": "CRITICAL_ALREADY_COMPROMISED"
+          },
+          "Y_7yr": {
+            "migration_years_y": 7,
+            "exposure_horizon_x_plus_y": 17,
+            "target_protection_until_year": 2044.0,
+            "p_breach_accelerated": 0.9796,
+            "p_breach_baseline": 0.8633,
+            "p_breach_conservative": 0.6781,
+            "p_breach_composite_exact": 0.8669,
+            "p_breach_composite_mc": 0.8672,
+            "severity": "CRITICAL_ALREADY_COMPROMISED"
+          },
+          "Y_10yr": {
+            "migration_years_y": 10,
+            "exposure_horizon_x_plus_y": 20,
+            "target_protection_until_year": 2047.0,
+            "p_breach_accelerated": 0.9929,
+            "p_breach_baseline": 0.9285,
+            "p_breach_conservative": 0.8021,
+            "p_breach_composite_exact": 0.9257,
+            "p_breach_composite_mc": 0.9262,
+            "severity": "CRITICAL_ALREADY_COMPROMISED"
+          }
+        }
+      },
+      "X_15yr": {
+        "shelf_life_x": 15,
+        "sector_profile": "Critical Infra / Aerospace (15y)",
+        "p_today_data_breached_even_if_y0_composite": 0.8045,
+        "migrations": {
+          "Y_3yr": {
+            "migration_years_y": 3,
+            "exposure_horizon_x_plus_y": 18,
+            "target_protection_until_year": 2045.0,
+            "p_breach_accelerated": 0.9857,
+            "p_breach_baseline": 0.8897,
+            "p_breach_conservative": 0.7252,
+            "p_breach_composite_exact": 0.8904,
+            "p_breach_composite_mc": 0.891,
+            "severity": "CRITICAL_ALREADY_COMPROMISED"
+          },
+          "Y_5yr": {
+            "migration_years_y": 5,
+            "exposure_horizon_x_plus_y": 20,
+            "target_protection_until_year": 2047.0,
+            "p_breach_accelerated": 0.9929,
+            "p_breach_baseline": 0.9285,
+            "p_breach_conservative": 0.8021,
+            "p_breach_composite_exact": 0.9257,
+            "p_breach_composite_mc": 0.9262,
+            "severity": "CRITICAL_ALREADY_COMPROMISED"
+          },
+          "Y_7yr": {
+            "migration_years_y": 7,
+            "exposure_horizon_x_plus_y": 22,
+            "target_protection_until_year": 2048.9,
+            "p_breach_accelerated": 0.9964,
+            "p_breach_baseline": 0.9536,
+            "p_breach_conservative": 0.8591,
+            "p_breach_composite_exact": 0.9497,
+            "p_breach_composite_mc": 0.95,
+            "severity": "CRITICAL_ALREADY_COMPROMISED"
+          },
+          "Y_10yr": {
+            "migration_years_y": 10,
+            "exposure_horizon_x_plus_y": 25,
+            "target_protection_until_year": 2051.9,
+            "p_breach_accelerated": 0.9987,
+            "p_breach_baseline": 0.9757,
+            "p_breach_conservative": 0.9163,
+            "p_breach_composite_exact": 0.9719,
+            "p_breach_composite_mc": 0.9717,
+            "severity": "CRITICAL_ALREADY_COMPROMISED"
+          }
+        }
+      },
+      "X_25yr": {
+        "shelf_life_x": 25,
+        "sector_profile": "Classified / Genomic / State (25y)",
+        "p_today_data_breached_even_if_y0_composite": 0.9719,
+        "migrations": {
+          "Y_3yr": {
+            "migration_years_y": 3,
+            "exposure_horizon_x_plus_y": 28,
+            "target_protection_until_year": 2054.9,
+            "p_breach_accelerated": 0.9995,
+            "p_breach_baseline": 0.9871,
+            "p_breach_conservative": 0.9506,
+            "p_breach_composite_exact": 0.9841,
+            "p_breach_composite_mc": 0.9841,
+            "severity": "CRITICAL_ALREADY_COMPROMISED"
+          },
+          "Y_5yr": {
+            "migration_years_y": 5,
+            "exposure_horizon_x_plus_y": 30,
+            "target_protection_until_year": 2056.9,
+            "p_breach_accelerated": 0.9997,
+            "p_breach_baseline": 0.9915,
+            "p_breach_conservative": 0.9652,
+            "p_breach_composite_exact": 0.9891,
+            "p_breach_composite_mc": 0.989,
+            "severity": "CRITICAL_ALREADY_COMPROMISED"
+          },
+          "Y_7yr": {
+            "migration_years_y": 7,
+            "exposure_horizon_x_plus_y": 32,
+            "target_protection_until_year": 2058.9,
+            "p_breach_accelerated": 0.9999,
+            "p_breach_baseline": 0.9943,
+            "p_breach_conservative": 0.9755,
+            "p_breach_composite_exact": 0.9925,
+            "p_breach_composite_mc": 0.9925,
+            "severity": "CRITICAL_ALREADY_COMPROMISED"
+          },
+          "Y_10yr": {
+            "migration_years_y": 10,
+            "exposure_horizon_x_plus_y": 35,
+            "target_protection_until_year": 2061.9,
+            "p_breach_accelerated": 0.9999,
+            "p_breach_baseline": 0.9969,
+            "p_breach_conservative": 0.9854,
+            "p_breach_composite_exact": 0.9957,
+            "p_breach_composite_mc": 0.9958,
+            "severity": "CRITICAL_ALREADY_COMPROMISED"
+          }
+        }
+      }
+    },
+    "hndl_proof_dec_2026": "For standard 10-year data (X=10) with a 5-year migration (Y=5, completing late 2031), HNDL breach probability is 80.5% composite (95.8% accelerated qLDPC). For 15-year data, it is 92.6%. Thus HNDL already compromises RSA-2048 confidentiality in Dec 2026."
+  },
+  "proof4_nist_ir_8547_and_deployment_matrix": {
+    "nist_ir_8547_milestones": {
+      "publication": "NIST IR 8547 (Transition to Post-Quantum Cryptography Standards)",
+      "dec_31_2030": "All quantum-vulnerable asymmetric algorithms (RSA-2048, RSA-3072, RSA-4096, ECDSA, ECDH, DH) DEPRECATED regardless of key size.",
+      "dec_31_2035": "All quantum-vulnerable asymmetric algorithms DISALLOWED across NIST-conformant systems.",
+      "years_remaining_from_dec_2026_to_deprecation": 4.0,
+      "years_remaining_from_dec_2026_to_disallowance": 9.0,
+      "why_larger_rsa_fails": "Doubling RSA-2048 -> RSA-4096 adds 39.6 bits of classical GNFS work but only 2.50 bits of quantum Shor work (2x logical qubits)."
+    },
+    "mldsa_summary_cross_ref": "/Users/chamodanethra/Learning/Mathematics/formal-math/mldsa_cryptanalysis/results/summary.json",
+    "deployment_comparison_matrix": {
+      "RSA-2048": {
+        "family": "Classical Integer Factorization (PKCS#1 / FIPS 186-5)",
+        "role": "Key Transport / Digital Signatures (Legacy)",
+        "pk_bytes": 256,
+        "ct_or_sig_bytes": 256,
+        "total_wire_bytes": 512,
+        "classical_security_bits": 112,
+        "classical_gnfs_log2_L": 116.88,
+        "quantum_security_bits": 0,
+        "shor_logical_qubits_baseline": 1399,
+        "nist_ir_8547_status": "Deprecated after Dec 31, 2030; Disallowed after Dec 31, 2035",
+        "hndl_safe_dec_2026": false,
+        "recommendation": "MIGRATE IMMEDIATELY \u2014 vulnerable to HNDL today; hard 2030/2035 sunset."
+      },
+      "RSA-3072": {
+        "family": "Classical Integer Factorization (PKCS#1 / FIPS 186-5)",
+        "role": "Key Transport / Digital Signatures (Legacy 128b classical)",
+        "pk_bytes": 384,
+        "ct_or_sig_bytes": 384,
+        "total_wire_bytes": 768,
+        "classical_security_bits": 128,
+        "classical_gnfs_log2_L": 138.74,
+        "quantum_security_bits": 0,
+        "shor_qubit_multiplier_vs_2048": 1.5,
+        "shor_gate_log2_overhead_vs_2048": 1.46,
+        "nist_ir_8547_status": "Deprecated after Dec 31, 2030; Disallowed after Dec 31, 2035",
+        "hndl_safe_dec_2026": false,
+        "recommendation": "DO NOT UPGRADE TO RSA-3072 \u2014 NIST IR 8547 removed >2030 exemption; zero PQ defense."
+      },
+      "RSA-4096": {
+        "family": "Classical Integer Factorization (PKCS#1 / FIPS 186-5)",
+        "role": "Key Transport / Digital Signatures (Legacy high-bit)",
+        "pk_bytes": 512,
+        "ct_or_sig_bytes": 512,
+        "total_wire_bytes": 1024,
+        "classical_security_bits": 140,
+        "classical_gnfs_log2_L": 156.5,
+        "quantum_security_bits": 0,
+        "shor_qubit_multiplier_vs_2048": 2.0,
+        "shor_gate_log2_overhead_vs_2048": 2.5,
+        "nist_ir_8547_status": "Deprecated after Dec 31, 2030; Disallowed after Dec 31, 2035",
+        "hndl_safe_dec_2026": false,
+        "recommendation": "DEAD END \u2014 adds 8x private-op latency and only ~2.5 bits Shor cost; banned post-2035."
+      },
+      "X25519MLKEM768": {
+        "family": "Hybrid ECDH + Module-LWE KEM (RFC 10024 / FIPS 203)",
+        "role": "TLS 1.3 / Key Establishment (Confidentiality)",
+        "pk_bytes": 1216,
+        "ct_or_sig_bytes": 1120,
+        "total_wire_bytes": 2336,
+        "mlkem768_ek_bytes": 1184,
+        "mlkem768_ct_bytes": 1088,
+        "mlkem768_dk_bytes": 2400,
+        "shared_secret_bytes": 32,
+        "classical_security_bits": 128,
+        "quantum_security_bits": 192,
+        "nist_category": 3,
+        "nist_ir_8547_status": "APPROVED & RECOMMENDED immediately (2025-2035+)",
+        "hndl_safe_dec_2026": true,
+        "recommendation": "PRIMARY TLS 1.3 / VPN / KEX DEPLOYMENT TARGET to stop HNDL immediately."
+      },
+      "Ed25519 + ML-DSA-65": {
+        "family": "Hybrid EdDSA + Module-LWE/SIS Signature (RFC 8032 + FIPS 204)",
+        "role": "Authentication / TLS Certs / API Signing",
+        "pk_bytes": 1984,
+        "ct_or_sig_bytes": 3373,
+        "total_wire_bytes": 5357,
+        "mldsa65_standalone_pk_bytes": 1952,
+        "mldsa65_standalone_sig_bytes": 3309,
+        "mldsa65_c_core_svp_bits": 182.51,
+        "mldsa65_c_agps20_gates": 198.91,
+        "mldsa65_q_core_svp_bits": 165.55,
+        "mldsa65_q_maxdepth64_gates": 176.33,
+        "mldsa65_msis_linf_c_svp": 184.55,
+        "mldsa65_dims": {
+          "k": 6,
+          "l": 5,
+          "n": 256,
+          "q": 8380417,
+          "eta": 4
+        },
+        "mldsa65_honest_t0_log2_sigs": 32.8,
+        "mldsa65_paper3_sivp_dual_rhf": 1.00243,
+        "classical_security_bits": 128,
+        "quantum_security_bits": 176.33,
+        "nist_category": 3,
+        "nist_ir_8547_status": "APPROVED & RECOMMENDED (2026-2035+)",
+        "hndl_safe_dec_2026": true,
+        "recommendation": "RECOMMENDED default for TLS, API auth, and general enterprise PQC migration."
+      },
+      "SLH-DSA-SHA2-128s": {
+        "family": "Stateless Hash-Based Signature (FIPS 205)",
+        "role": "Offline Root CA / Firmware Trust Anchor (Cat 1)",
+        "pk_bytes": 32,
+        "ct_or_sig_bytes": 7856,
+        "total_wire_bytes": 7888,
+        "classical_security_bits": 128,
+        "quantum_security_bits": 64,
+        "nist_category": 1,
+        "nist_ir_8547_status": "APPROVED (FIPS 205) \u2014 Zero lattice assumptions",
+        "hndl_safe_dec_2026": true,
+        "recommendation": "RECOMMENDED offline trust anchors / Root CA certificates / firmware fallback."
+      },
+      "SLH-DSA-SHA2-192s": {
+        "family": "Stateless Hash-Based Signature (FIPS 205)",
+        "role": "Long-Lived Root CA / High-Assurance Firmware (Cat 3)",
+        "pk_bytes": 48,
+        "ct_or_sig_bytes": 16224,
+        "total_wire_bytes": 16272,
+        "classical_security_bits": 192,
+        "quantum_security_bits": 96,
+        "nist_category": 3,
+        "nist_ir_8547_status": "APPROVED (FIPS 205) \u2014 Zero lattice assumptions",
+        "hndl_safe_dec_2026": true,
+        "recommendation": "RECOMMENDED high-assurance long-lived root certificates (>= 20-year lifetime)."
+      }
+    },
+    "fast_forward_roadmap": [
+      "1. Immediately eliminate all RSA-1024 keys (classically breakable in 6.6-32.9 days on 10k-50k GPUs).",
+      "2. Prioritize confidentiality first (HNDL): deploy X25519MLKEM768 (FIPS 203 hybrid) across TLS 1.3, VPNs, and data-in-transit today.",
+      "3. Skip RSA-3072/4096 intermediate migrations: NIST IR 8547 deprecates all RSA key sizes after Dec 31, 2030 and disallows them after Dec 31, 2035.",
+      "4. Migrate interactive authentication to Composite Ed25519 + ML-DSA-65 (176.33b Q-gates, 182.51b C-Core-SVP) with FIPS 204 hedged signing.",
+      "5. Anchor offline Root CAs & immutable firmware in SLH-DSA-SHA2-192s (FIPS 205) for zero-lattice 20+ year resilience."
+    ]
+  }
+}

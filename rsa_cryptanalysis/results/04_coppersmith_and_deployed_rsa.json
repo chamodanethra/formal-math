@@ -1,0 +1,388 @@
+{
+  "module": "04_coppersmith_and_deployed_rsa",
+  "status": "PASSED",
+  "seed": 42,
+  "elapsed_sec": 10.09,
+  "prime_pool_generation_sec": 4.639,
+  "break1_coppersmith_partial_prime": {
+    "N_bit_length": 2048,
+    "N_hex_prefix": "0xef98755911ed361af20e40cc2193e3cc...",
+    "unimodular_4d_de_weger_verified": true,
+    "dimension_runs": [
+      {
+        "lattice_dim_d": 5,
+        "m": 2,
+        "t": 2,
+        "unknown_bits": 410,
+        "leaked_msb_bits": 614,
+        "leaked_pct_of_p": 59.96,
+        "howgrave_graham_beta_exact": "1/5",
+        "howgrave_graham_unknown_bits_asym": 409.6,
+        "max_lattice_entry_bits": 4096,
+        "lll_algorithm": "de_weger_integral_gs",
+        "lll_verified_exact": true,
+        "basis_row_used": 0,
+        "elapsed_sec": 0.5095,
+        "recovered_exact_pq": true,
+        "brute_force_log2_ops_without_coppersmith": 410
+      },
+      {
+        "lattice_dim_d": 7,
+        "m": 3,
+        "t": 3,
+        "unknown_bits": 440,
+        "leaked_msb_bits": 584,
+        "leaked_pct_of_p": 57.03,
+        "howgrave_graham_beta_exact": "3/14",
+        "howgrave_graham_unknown_bits_asym": 438.86,
+        "max_lattice_entry_bits": 6144,
+        "lll_algorithm": "nguyen_stehle_l2_exact_verified",
+        "lll_verified_exact": true,
+        "basis_row_used": 1,
+        "elapsed_sec": 1.4239,
+        "recovered_exact_pq": true,
+        "brute_force_log2_ops_without_coppersmith": 440
+      },
+      {
+        "lattice_dim_d": 8,
+        "m": 3,
+        "t": 4,
+        "unknown_bits": 440,
+        "leaked_msb_bits": 584,
+        "leaked_pct_of_p": 57.03,
+        "howgrave_graham_beta_exact": "3/14",
+        "howgrave_graham_unknown_bits_asym": 438.86,
+        "max_lattice_entry_bits": 6144,
+        "lll_algorithm": "nguyen_stehle_l2_exact_verified",
+        "lll_verified_exact": true,
+        "basis_row_used": 1,
+        "elapsed_sec": 1.7901,
+        "recovered_exact_pq": true,
+        "brute_force_log2_ops_without_coppersmith": 440
+      }
+    ],
+    "howgrave_graham_asymptotic_curve": [
+      {
+        "d": 3,
+        "m": 1,
+        "t": 1,
+        "beta_float": 0.166667,
+        "unknown_bits_max": 341.33,
+        "required_leaked_msbs": 682.67,
+        "required_leak_pct_of_p": 66.67,
+        "ai_side_channel_synergy": "AI leaks 66.7% MSBs -> Coppersmith collapses 2^341 brute force to poly(d)"
+      },
+      {
+        "d": 5,
+        "m": 2,
+        "t": 2,
+        "beta_float": 0.2,
+        "unknown_bits_max": 409.6,
+        "required_leaked_msbs": 614.4,
+        "required_leak_pct_of_p": 60.0,
+        "ai_side_channel_synergy": "AI leaks 60.0% MSBs -> Coppersmith collapses 2^410 brute force to poly(d)"
+      },
+      {
+        "d": 7,
+        "m": 3,
+        "t": 3,
+        "beta_float": 0.214286,
+        "unknown_bits_max": 438.86,
+        "required_leaked_msbs": 585.14,
+        "required_leak_pct_of_p": 57.14,
+        "ai_side_channel_synergy": "AI leaks 57.1% MSBs -> Coppersmith collapses 2^439 brute force to poly(d)"
+      },
+      {
+        "d": 8,
+        "m": 3,
+        "t": 4,
+        "beta_float": 0.214286,
+        "unknown_bits_max": 438.86,
+        "required_leaked_msbs": 585.14,
+        "required_leak_pct_of_p": 57.14,
+        "ai_side_channel_synergy": "AI leaks 57.1% MSBs -> Coppersmith collapses 2^439 brute force to poly(d)"
+      },
+      {
+        "d": 9,
+        "m": 4,
+        "t": 4,
+        "beta_float": 0.222222,
+        "unknown_bits_max": 455.11,
+        "required_leaked_msbs": 568.89,
+        "required_leak_pct_of_p": 55.56,
+        "ai_side_channel_synergy": "AI leaks 55.6% MSBs -> Coppersmith collapses 2^455 brute force to poly(d)"
+      },
+      {
+        "d": 11,
+        "m": 5,
+        "t": 5,
+        "beta_float": 0.227273,
+        "unknown_bits_max": 465.45,
+        "required_leaked_msbs": 558.55,
+        "required_leak_pct_of_p": 54.55,
+        "ai_side_channel_synergy": "AI leaks 54.5% MSBs -> Coppersmith collapses 2^465 brute force to poly(d)"
+      },
+      {
+        "d": 15,
+        "m": 7,
+        "t": 7,
+        "beta_float": 0.233333,
+        "unknown_bits_max": 477.87,
+        "required_leaked_msbs": 546.13,
+        "required_leak_pct_of_p": 53.33,
+        "ai_side_channel_synergy": "AI leaks 53.3% MSBs -> Coppersmith collapses 2^478 brute force to poly(d)"
+      },
+      {
+        "d": 21,
+        "m": 10,
+        "t": 10,
+        "beta_float": 0.238095,
+        "unknown_bits_max": 487.62,
+        "required_leaked_msbs": 536.38,
+        "required_leak_pct_of_p": 52.38,
+        "ai_side_channel_synergy": "AI leaks 52.4% MSBs -> Coppersmith collapses 2^488 brute force to poly(d)"
+      },
+      {
+        "d": 31,
+        "m": 15,
+        "t": 15,
+        "beta_float": 0.241935,
+        "unknown_bits_max": 495.48,
+        "required_leaked_msbs": 528.52,
+        "required_leak_pct_of_p": 51.61,
+        "ai_side_channel_synergy": "AI leaks 51.6% MSBs -> Coppersmith collapses 2^495 brute force to poly(d)"
+      },
+      {
+        "d": 51,
+        "m": 25,
+        "t": 25,
+        "beta_float": 0.245098,
+        "unknown_bits_max": 501.96,
+        "required_leaked_msbs": 522.04,
+        "required_leak_pct_of_p": 50.98,
+        "ai_side_channel_synergy": "AI leaks 51.0% MSBs -> Coppersmith collapses 2^502 brute force to poly(d)"
+      },
+      {
+        "d": 101,
+        "m": 50,
+        "t": 50,
+        "beta_float": 0.247525,
+        "unknown_bits_max": 506.93,
+        "required_leaked_msbs": 517.07,
+        "required_leak_pct_of_p": 50.5,
+        "ai_side_channel_synergy": "AI leaks 50.5% MSBs -> Coppersmith collapses 2^507 brute force to poly(d)"
+      },
+      {
+        "d": 1001,
+        "m": 500,
+        "t": 500,
+        "beta_float": 0.24975,
+        "unknown_bits_max": 511.49,
+        "required_leaked_msbs": 512.51,
+        "required_leak_pct_of_p": 50.05,
+        "ai_side_channel_synergy": "AI leaks 50.0% MSBs -> Coppersmith collapses 2^511 brute force to poly(d)"
+      },
+      {
+        "d": "infinity",
+        "m": "d/2",
+        "t": "d/2",
+        "beta_float": 0.25,
+        "unknown_bits_max": 512.0,
+        "required_leaked_msbs": 512.0,
+        "required_leak_pct_of_p": 50.0,
+        "ai_side_channel_synergy": "Asymptotic Coppersmith limit: 50.0% MSB leak breaks 2^512 remaining entropy"
+      }
+    ]
+  },
+  "break2_wiener_and_boneh_durfee": {
+    "N_bit_length": 2048,
+    "e_bit_length": 2048,
+    "d_secret_bit_length": 500,
+    "wiener_limit_bits": 510.4,
+    "convergents_checked": 294,
+    "elapsed_sec": 0.00072,
+    "recovered_d_matches": true,
+    "recovered_pq_equals_N": true,
+    "rsa_roundtrip_verified": true,
+    "boneh_durfee_sublattice_curve": [
+      {
+        "m": 2,
+        "t_opt": 0,
+        "sublattice_dim": 6,
+        "delta_bound": 0.25,
+        "max_d_bits_at_2048": 512.0
+      },
+      {
+        "m": 3,
+        "t_opt": 1,
+        "sublattice_dim": 11,
+        "delta_bound": 0.26087,
+        "max_d_bits_at_2048": 534.26
+      },
+      {
+        "m": 5,
+        "t_opt": 2,
+        "sublattice_dim": 25,
+        "delta_bound": 0.270115,
+        "max_d_bits_at_2048": 553.2
+      },
+      {
+        "m": 10,
+        "t_opt": 4,
+        "sublattice_dim": 84,
+        "delta_bound": 0.279617,
+        "max_d_bits_at_2048": 572.66
+      },
+      {
+        "m": 20,
+        "t_opt": 8,
+        "sublattice_dim": 307,
+        "delta_bound": 0.28568,
+        "max_d_bits_at_2048": 585.07
+      },
+      {
+        "m": 50,
+        "t_opt": 21,
+        "sublattice_dim": 1837,
+        "delta_bound": 0.28989,
+        "max_d_bits_at_2048": 593.69
+      },
+      {
+        "m": 100,
+        "t_opt": 42,
+        "sublattice_dim": 7223,
+        "delta_bound": 0.291365,
+        "max_d_bits_at_2048": 596.71
+      },
+      {
+        "m": "infinity",
+        "t_opt": "(sqrt(2)-1)*m",
+        "sublattice_dim": "O(m^2)",
+        "delta_bound": 0.292893,
+        "max_d_bits_at_2048": 599.85
+      }
+    ]
+  },
+  "break3_fermat_and_roca": {
+    "fermat_break": {
+      "N_bit_length": 2048,
+      "delta_abs_bit_length": 515,
+      "delta_strictly_lt_2_515": true,
+      "fermat_steps": 4,
+      "elapsed_sec": 2e-05,
+      "recovered_pq_equals_N": true
+    },
+    "roca_cve_2017_15361_entropy_collapse": [
+      {
+        "key_size": "RSA-512",
+        "modulus_bits": 512,
+        "primorial_n": 39,
+        "p_max": 167,
+        "M_full_bits": 219.19,
+        "ord_M_full_log2": 61.09,
+        "M_prime_primes_used": 25,
+        "M_prime_bits": 130.04,
+        "ord_M_prime": 2948400,
+        "ord_M_prime_log2": 21.49,
+        "effective_search_space_log2_with_pq_symmetry": 20.49
+      },
+      {
+        "key_size": "RSA-1024",
+        "modulus_bits": 1024,
+        "primorial_n": 71,
+        "p_max": 353,
+        "M_full_bits": 474.92,
+        "ord_M_full_log2": 133.73,
+        "M_prime_primes_used": 42,
+        "M_prime_bits": 258.8,
+        "ord_M_prime": 2270268000,
+        "ord_M_prime_log2": 31.08,
+        "effective_search_space_log2_with_pq_symmetry": 30.08
+      },
+      {
+        "key_size": "RSA-2048",
+        "modulus_bits": 2048,
+        "primorial_n": 126,
+        "p_max": 701,
+        "M_full_bits": 970.96,
+        "ord_M_full_log2": 254.78,
+        "M_prime_primes_used": 71,
+        "M_prime_bits": 513.67,
+        "ord_M_prime": 2006916912000,
+        "ord_M_prime_log2": 40.87,
+        "effective_search_space_log2_with_pq_symmetry": 39.87
+      }
+    ]
+  },
+  "break4_batch_gcd_corpus": {
+    "corpus_size": 200,
+    "all_moduli_2048bit": true,
+    "healthy_keys": 192,
+    "compromised_keys_planted": 8,
+    "compromised_indices": [
+      5,
+      11,
+      61,
+      63,
+      83,
+      84,
+      106,
+      163
+    ],
+    "factored_count": 8,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "all_recovered_pq_verified": true,
+    "batch_gcd_elapsed_sec": 0.4034,
+    "under_0_5s": true
+  },
+  "break5_hastad_and_bleichenbacher": {
+    "hastad_e3_broadcast": {
+      "moduli_count": 3,
+      "moduli_bit_lengths": [
+        2048,
+        2048,
+        2048
+      ],
+      "exponent_e": 3,
+      "plaintext_bit_length": 1901,
+      "single_modulus_wrapping_confirmed": true,
+      "elapsed_sec": 0.01499,
+      "recovered_exact_message": true
+    },
+    "bleichenbacher_pkcs1v15_live_2048bit": {
+      "N_bit_length": 2048,
+      "B_bit_length": 2033,
+      "step2a_queries": 70676,
+      "total_queries_from_valid_ct": 104597,
+      "expected_step1_queries_from_random_ct": 61336.5,
+      "narrowing_rounds": 2017,
+      "elapsed_sec": 0.1595,
+      "recovered_exact_pkcs1_message": true,
+      "rsa_decrypt_oracle_cross_verified": true
+    },
+    "pkcs1v15_marvin_complexity_audit": [
+      {
+        "attack": "Bleichenbacher (1998) Padding Oracle",
+        "oracle_predicate": "2B <= m' < 3B (0x00 0x02 check)",
+        "expected_queries_rsa2048": "~61,336 (Step 1) + ~104,597 (Steps 2-3)",
+        "noise_multiplier": 1,
+        "defense": "Deprecate PKCS#1 v1.5 encryption; mandate RFC 8017 RSA-OAEP"
+      },
+      {
+        "attack": "Manger (2001) OAEP-MSB Oracle",
+        "oracle_predicate": "m' < B (0x00 first-byte check)",
+        "expected_queries_rsa2048": "~2,048 - 4,096 (binary search on B)",
+        "noise_multiplier": 1,
+        "defense": "Constant-time I2OSP/EME-OAEP decoding with uniform error reporting"
+      },
+      {
+        "attack": "Marvin (2023, CVE-2022-4304) Timing Oracle",
+        "oracle_predicate": "Microsecond branch/cache timing leak on PKCS#1 v1.5 unpadding",
+        "expected_queries_rsa2048": "~10^6 - 10^7 (repeated timing samples per probe)",
+        "noise_multiplier": "50x - 200x statistical averaging",
+        "defense": "Constant-time implicit rejection (PRF-derived synthetic plaintext)"
+      }
+    ]
+  }
+}
